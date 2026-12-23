@@ -1,0 +1,3915 @@
+{
+  "machine": {
+    "cpu": "Apple M2",
+    "node": "v23.11.0",
+    "files": {
+      "v2/test": "23d1ac3aa833df552d105fec2e5a01f58a03e10cb9eb8d6342e35e713a6b4939",
+      "v2/nemotron-fresh": "1b00154daad10fd02976c524b85f049e334ab7938265a9d8ec846b4b4f31b3f2",
+      "test": "a20305f6ecdda35a1093b2b14f95d1d7c4ccf0729529a7aa4a2f04dedf4bf84f",
+      "nemotron": "aeb329cb58f900ea90c5b472a658cc9785ab6b3ef751e45f6aca28550a69ff30",
+      "screenleak": "a1e7124ed6eb42ad3813e85a906c42ffbdd661dc0e3b45cfd92f1bf7dacbd9ef"
+    }
+  },
+  "datasets": {
+    "v2/test": {
+      "rules": {
+        "rows": 3000,
+        "positiveRows": 1889,
+        "positiveRowsCovered": 509,
+        "clean": 1111,
+        "falseAlarms": 37,
+        "covered": 818,
+        "total": 2416,
+        "precision": 0.9898457401641664,
+        "recall": 0.4957472445688769,
+        "f1": 0.6606295308035609,
+        "benignMasked": 0.0030506600905631496,
+        "p50": 0.0017079999999936035,
+        "p95": 0.004165999999997894,
+        "labels": {
+          "otp": {
+            "covered": 21,
+            "total": 142
+          },
+          "email": {
+            "covered": 333,
+            "total": 398
+          },
+          "api_key": {
+            "covered": 21,
+            "total": 129
+          },
+          "phone": {
+            "covered": 0,
+            "total": 140
+          },
+          "connection": {
+            "covered": 151,
+            "total": 151
+          },
+          "cookie": {
+            "covered": 0,
+            "total": 130
+          },
+          "link": {
+            "covered": 115,
+            "total": 115
+          },
+          "password": {
+            "covered": 22,
+            "total": 252
+          },
+          "finance": {
+            "covered": 0,
+            "total": 124
+          },
+          "bearer": {
+            "covered": 155,
+            "total": 155
+          },
+          "person": {
+            "covered": 0,
+            "total": 543
+          },
+          "address": {
+            "covered": 0,
+            "total": 137
+          }
+        }
+      },
+      "v1": {
+        "rows": 3000,
+        "positiveRows": 1889,
+        "positiveRowsCovered": 1364,
+        "clean": 1111,
+        "falseAlarms": 256,
+        "covered": 1889,
+        "total": 2416,
+        "precision": 0.9467336134912405,
+        "recall": 0.9221568557961513,
+        "f1": 0.9342836368859008,
+        "benignMasked": 0.031123110610344607,
+        "p50": 0.07945899999998574,
+        "p95": 0.18274999999999864,
+        "labels": {
+          "otp": {
+            "covered": 139,
+            "total": 142
+          },
+          "email": {
+            "covered": 398,
+            "total": 398
+          },
+          "api_key": {
+            "covered": 129,
+            "total": 129
+          },
+          "phone": {
+            "covered": 140,
+            "total": 140
+          },
+          "connection": {
+            "covered": 0,
+            "total": 151
+          },
+          "cookie": {
+            "covered": 0,
+            "total": 130
+          },
+          "link": {
+            "covered": 0,
+            "total": 115
+          },
+          "password": {
+            "covered": 147,
+            "total": 252
+          },
+          "finance": {
+            "covered": 122,
+            "total": 124
+          },
+          "bearer": {
+            "covered": 155,
+            "total": 155
+          },
+          "person": {
+            "covered": 522,
+            "total": 543
+          },
+          "address": {
+            "covered": 137,
+            "total": 137
+          }
+        }
+      },
+      "nano": {
+        "rows": 3000,
+        "positiveRows": 1889,
+        "positiveRowsCovered": 1579,
+        "clean": 1111,
+        "falseAlarms": 473,
+        "covered": 2105,
+        "total": 2416,
+        "precision": 0.7801388405753263,
+        "recall": 0.9140234610341283,
+        "f1": 0.8417908986316125,
+        "benignMasked": 0.15452071685197388,
+        "p50": 7.712916000000405,
+        "p95": 16.25458400000025,
+        "labels": {
+          "otp": {
+            "covered": 136,
+            "total": 142
+          },
+          "email": {
+            "covered": 398,
+            "total": 398
+          },
+          "api_key": {
+            "covered": 123,
+            "total": 129
+          },
+          "phone": {
+            "covered": 140,
+            "total": 140
+          },
+          "connection": {
+            "covered": 151,
+            "total": 151
+          },
+          "cookie": {
+            "covered": 0,
+            "total": 130
+          },
+          "link": {
+            "covered": 59,
+            "total": 115
+          },
+          "password": {
+            "covered": 187,
+            "total": 252
+          },
+          "finance": {
+            "covered": 93,
+            "total": 124
+          },
+          "bearer": {
+            "covered": 146,
+            "total": 155
+          },
+          "person": {
+            "covered": 538,
+            "total": 543
+          },
+          "address": {
+            "covered": 134,
+            "total": 137
+          }
+        }
+      },
+      "parser": {
+        "rows": 3000,
+        "positiveRows": 1889,
+        "positiveRowsCovered": 936,
+        "clean": 1111,
+        "falseAlarms": 1,
+        "covered": 1354,
+        "total": 2416,
+        "precision": 0.9887720008092251,
+        "recall": 0.6928447389871354,
+        "f1": 0.8147700514701286,
+        "benignMasked": 0.004719488084355535,
+        "p50": 0.00708300000000861,
+        "p95": 0.02808399999999267,
+        "labels": {
+          "otp": {
+            "covered": 109,
+            "total": 142
+          },
+          "email": {
+            "covered": 398,
+            "total": 398
+          },
+          "api_key": {
+            "covered": 102,
+            "total": 129
+          },
+          "phone": {
+            "covered": 0,
+            "total": 140
+          },
+          "connection": {
+            "covered": 151,
+            "total": 151
+          },
+          "cookie": {
+            "covered": 130,
+            "total": 130
+          },
+          "link": {
+            "covered": 115,
+            "total": 115
+          },
+          "password": {
+            "covered": 191,
+            "total": 252
+          },
+          "finance": {
+            "covered": 0,
+            "total": 124
+          },
+          "bearer": {
+            "covered": 155,
+            "total": 155
+          },
+          "person": {
+            "covered": 3,
+            "total": 543
+          },
+          "address": {
+            "covered": 0,
+            "total": 137
+          }
+        }
+      },
+      "v2": {
+        "rows": 3000,
+        "positiveRows": 1889,
+        "positiveRowsCovered": 1854,
+        "clean": 1111,
+        "falseAlarms": 41,
+        "covered": 2381,
+        "total": 2416,
+        "precision": 0.9808326211695764,
+        "recall": 0.9965269163979161,
+        "f1": 0.9886174860025841,
+        "benignMasked": 0.011681795956546696,
+        "p50": 0.3348750000000109,
+        "p95": 0.656167000000039,
+        "labels": {
+          "otp": {
+            "covered": 142,
+            "total": 142
+          },
+          "email": {
+            "covered": 398,
+            "total": 398
+          },
+          "api_key": {
+            "covered": 129,
+            "total": 129
+          },
+          "phone": {
+            "covered": 140,
+            "total": 140
+          },
+          "connection": {
+            "covered": 151,
+            "total": 151
+          },
+          "cookie": {
+            "covered": 130,
+            "total": 130
+          },
+          "link": {
+            "covered": 115,
+            "total": 115
+          },
+          "password": {
+            "covered": 252,
+            "total": 252
+          },
+          "finance": {
+            "covered": 124,
+            "total": 124
+          },
+          "bearer": {
+            "covered": 155,
+            "total": 155
+          },
+          "person": {
+            "covered": 508,
+            "total": 543
+          },
+          "address": {
+            "covered": 137,
+            "total": 137
+          }
+        }
+      }
+    },
+    "en": {
+      "rules": {
+        "rows": 1500,
+        "positiveRows": 958,
+        "positiveRowsCovered": 263,
+        "clean": 542,
+        "falseAlarms": 28,
+        "covered": 413,
+        "total": 1219,
+        "precision": 0.9850618864703372,
+        "recall": 0.4934083944986817,
+        "f1": 0.657487418098946,
+        "benignMasked": 0.004514866811429063,
+        "p50": 0.0017079999999936035,
+        "p95": 0.004084000000005972,
+        "labels": {
+          "otp": {
+            "covered": 18,
+            "total": 74
+          },
+          "email": {
+            "covered": 160,
+            "total": 190
+          },
+          "connection": {
+            "covered": 71,
+            "total": 71
+          },
+          "api_key": {
+            "covered": 15,
+            "total": 75
+          },
+          "link": {
+            "covered": 57,
+            "total": 57
+          },
+          "password": {
+            "covered": 17,
+            "total": 127
+          },
+          "bearer": {
+            "covered": 75,
+            "total": 75
+          },
+          "cookie": {
+            "covered": 0,
+            "total": 63
+          },
+          "person": {
+            "covered": 0,
+            "total": 276
+          },
+          "phone": {
+            "covered": 0,
+            "total": 73
+          },
+          "finance": {
+            "covered": 0,
+            "total": 65
+          },
+          "address": {
+            "covered": 0,
+            "total": 73
+          }
+        }
+      },
+      "v1": {
+        "rows": 1500,
+        "positiveRows": 958,
+        "positiveRowsCovered": 694,
+        "clean": 542,
+        "falseAlarms": 128,
+        "covered": 955,
+        "total": 1219,
+        "precision": 0.9460924338973119,
+        "recall": 0.9204731703840946,
+        "f1": 0.933106985480026,
+        "benignMasked": 0.03164706641154086,
+        "p50": 0.08091699999999946,
+        "p95": 0.19045899999997573,
+        "labels": {
+          "otp": {
+            "covered": 71,
+            "total": 74
+          },
+          "email": {
+            "covered": 190,
+            "total": 190
+          },
+          "connection": {
+            "covered": 0,
+            "total": 71
+          },
+          "api_key": {
+            "covered": 75,
+            "total": 75
+          },
+          "link": {
+            "covered": 0,
+            "total": 57
+          },
+          "password": {
+            "covered": 69,
+            "total": 127
+          },
+          "bearer": {
+            "covered": 75,
+            "total": 75
+          },
+          "cookie": {
+            "covered": 0,
+            "total": 63
+          },
+          "person": {
+            "covered": 265,
+            "total": 276
+          },
+          "phone": {
+            "covered": 73,
+            "total": 73
+          },
+          "finance": {
+            "covered": 64,
+            "total": 65
+          },
+          "address": {
+            "covered": 73,
+            "total": 73
+          }
+        }
+      },
+      "nano": {
+        "rows": 1500,
+        "positiveRows": 958,
+        "positiveRowsCovered": 800,
+        "clean": 542,
+        "falseAlarms": 226,
+        "covered": 1060,
+        "total": 1219,
+        "precision": 0.7917860553963706,
+        "recall": 0.9156630798831327,
+        "f1": 0.8492308709085802,
+        "benignMasked": 0.145292713864941,
+        "p50": 7.650000000001455,
+        "p95": 16.062832999999955,
+        "labels": {
+          "otp": {
+            "covered": 69,
+            "total": 74
+          },
+          "email": {
+            "covered": 190,
+            "total": 190
+          },
+          "connection": {
+            "covered": 71,
+            "total": 71
+          },
+          "api_key": {
+            "covered": 74,
+            "total": 75
+          },
+          "link": {
+            "covered": 29,
+            "total": 57
+          },
+          "password": {
+            "covered": 89,
+            "total": 127
+          },
+          "bearer": {
+            "covered": 72,
+            "total": 75
+          },
+          "cookie": {
+            "covered": 0,
+            "total": 63
+          },
+          "person": {
+            "covered": 273,
+            "total": 276
+          },
+          "phone": {
+            "covered": 73,
+            "total": 73
+          },
+          "finance": {
+            "covered": 50,
+            "total": 65
+          },
+          "address": {
+            "covered": 70,
+            "total": 73
+          }
+        }
+      },
+      "parser": {
+        "rows": 1500,
+        "positiveRows": 958,
+        "positiveRowsCovered": 467,
+        "clean": 542,
+        "falseAlarms": 0,
+        "covered": 668,
+        "total": 1219,
+        "precision": 0.9849135726705534,
+        "recall": 0.6862039478372408,
+        "f1": 0.8088618227635447,
+        "benignMasked": 0.006342312901769398,
+        "p50": 0.00708300000000861,
+        "p95": 0.027000000000001023,
+        "labels": {
+          "otp": {
+            "covered": 56,
+            "total": 74
+          },
+          "email": {
+            "covered": 190,
+            "total": 190
+          },
+          "connection": {
+            "covered": 71,
+            "total": 71
+          },
+          "api_key": {
+            "covered": 60,
+            "total": 75
+          },
+          "link": {
+            "covered": 57,
+            "total": 57
+          },
+          "password": {
+            "covered": 94,
+            "total": 127
+          },
+          "bearer": {
+            "covered": 75,
+            "total": 75
+          },
+          "cookie": {
+            "covered": 63,
+            "total": 63
+          },
+          "person": {
+            "covered": 2,
+            "total": 276
+          },
+          "phone": {
+            "covered": 0,
+            "total": 73
+          },
+          "finance": {
+            "covered": 0,
+            "total": 65
+          },
+          "address": {
+            "covered": 0,
+            "total": 73
+          }
+        }
+      },
+      "v2": {
+        "rows": 1500,
+        "positiveRows": 958,
+        "positiveRowsCovered": 942,
+        "clean": 542,
+        "falseAlarms": 23,
+        "covered": 1203,
+        "total": 1219,
+        "precision": 0.9771568285015718,
+        "recall": 0.9967932729993586,
+        "f1": 0.9868773811203613,
+        "benignMasked": 0.014060585212736225,
+        "p50": 0.3354580000000169,
+        "p95": 0.666499999999985,
+        "labels": {
+          "otp": {
+            "covered": 74,
+            "total": 74
+          },
+          "email": {
+            "covered": 190,
+            "total": 190
+          },
+          "connection": {
+            "covered": 71,
+            "total": 71
+          },
+          "api_key": {
+            "covered": 75,
+            "total": 75
+          },
+          "link": {
+            "covered": 57,
+            "total": 57
+          },
+          "password": {
+            "covered": 127,
+            "total": 127
+          },
+          "bearer": {
+            "covered": 75,
+            "total": 75
+          },
+          "cookie": {
+            "covered": 63,
+            "total": 63
+          },
+          "person": {
+            "covered": 260,
+            "total": 276
+          },
+          "phone": {
+            "covered": 73,
+            "total": 73
+          },
+          "finance": {
+            "covered": 65,
+            "total": 65
+          },
+          "address": {
+            "covered": 73,
+            "total": 73
+          }
+        }
+      }
+    },
+    "de": {
+      "rules": {
+        "rows": 1500,
+        "positiveRows": 931,
+        "positiveRowsCovered": 246,
+        "clean": 569,
+        "falseAlarms": 9,
+        "covered": 405,
+        "total": 1197,
+        "precision": 0.9945797550330846,
+        "recall": 0.49806119571347995,
+        "f1": 0.6637384319067976,
+        "benignMasked": 0.0016188373804267844,
+        "p50": 0.0016670000000118534,
+        "p95": 0.0041660000000121045,
+        "labels": {
+          "otp": {
+            "covered": 3,
+            "total": 68
+          },
+          "email": {
+            "covered": 173,
+            "total": 208
+          },
+          "api_key": {
+            "covered": 6,
+            "total": 54
+          },
+          "phone": {
+            "covered": 0,
+            "total": 67
+          },
+          "cookie": {
+            "covered": 0,
+            "total": 67
+          },
+          "connection": {
+            "covered": 80,
+            "total": 80
+          },
+          "finance": {
+            "covered": 0,
+            "total": 59
+          },
+          "person": {
+            "covered": 0,
+            "total": 267
+          },
+          "password": {
+            "covered": 5,
+            "total": 125
+          },
+          "link": {
+            "covered": 58,
+            "total": 58
+          },
+          "bearer": {
+            "covered": 80,
+            "total": 80
+          },
+          "address": {
+            "covered": 0,
+            "total": 64
+          }
+        }
+      },
+      "v1": {
+        "rows": 1500,
+        "positiveRows": 931,
+        "positiveRowsCovered": 670,
+        "clean": 569,
+        "falseAlarms": 128,
+        "covered": 934,
+        "total": 1197,
+        "precision": 0.947366518454253,
+        "recall": 0.923822617033277,
+        "f1": 0.9354464492870018,
+        "benignMasked": 0.03061074319352465,
+        "p50": 0.07787500000000591,
+        "p95": 0.1780409999999506,
+        "labels": {
+          "otp": {
+            "covered": 68,
+            "total": 68
+          },
+          "email": {
+            "covered": 208,
+            "total": 208
+          },
+          "api_key": {
+            "covered": 54,
+            "total": 54
+          },
+          "phone": {
+            "covered": 67,
+            "total": 67
+          },
+          "cookie": {
+            "covered": 0,
+            "total": 67
+          },
+          "connection": {
+            "covered": 0,
+            "total": 80
+          },
+          "finance": {
+            "covered": 58,
+            "total": 59
+          },
+          "person": {
+            "covered": 257,
+            "total": 267
+          },
+          "password": {
+            "covered": 78,
+            "total": 125
+          },
+          "link": {
+            "covered": 0,
+            "total": 58
+          },
+          "bearer": {
+            "covered": 80,
+            "total": 80
+          },
+          "address": {
+            "covered": 64,
+            "total": 64
+          }
+        }
+      },
+      "nano": {
+        "rows": 1500,
+        "positiveRows": 931,
+        "positiveRowsCovered": 779,
+        "clean": 569,
+        "falseAlarms": 247,
+        "covered": 1045,
+        "total": 1197,
+        "precision": 0.7689085615827936,
+        "recall": 0.9124012972363226,
+        "f1": 0.834531678220216,
+        "benignMasked": 0.16354462314727217,
+        "p50": 7.763458999997965,
+        "p95": 16.402000000000044,
+        "labels": {
+          "otp": {
+            "covered": 67,
+            "total": 68
+          },
+          "email": {
+            "covered": 208,
+            "total": 208
+          },
+          "api_key": {
+            "covered": 49,
+            "total": 54
+          },
+          "phone": {
+            "covered": 67,
+            "total": 67
+          },
+          "cookie": {
+            "covered": 0,
+            "total": 67
+          },
+          "connection": {
+            "covered": 80,
+            "total": 80
+          },
+          "finance": {
+            "covered": 43,
+            "total": 59
+          },
+          "person": {
+            "covered": 265,
+            "total": 267
+          },
+          "password": {
+            "covered": 98,
+            "total": 125
+          },
+          "link": {
+            "covered": 30,
+            "total": 58
+          },
+          "bearer": {
+            "covered": 74,
+            "total": 80
+          },
+          "address": {
+            "covered": 64,
+            "total": 64
+          }
+        }
+      },
+      "parser": {
+        "rows": 1500,
+        "positiveRows": 931,
+        "positiveRowsCovered": 469,
+        "clean": 569,
+        "falseAlarms": 1,
+        "covered": 686,
+        "total": 1197,
+        "precision": 0.9925462731365683,
+        "recall": 0.6994148336153412,
+        "f1": 0.820588113652343,
+        "benignMasked": 0.003132555450436245,
+        "p50": 0.007041999999998438,
+        "p95": 0.029208000000011225,
+        "labels": {
+          "otp": {
+            "covered": 53,
+            "total": 68
+          },
+          "email": {
+            "covered": 208,
+            "total": 208
+          },
+          "api_key": {
+            "covered": 42,
+            "total": 54
+          },
+          "phone": {
+            "covered": 0,
+            "total": 67
+          },
+          "cookie": {
+            "covered": 67,
+            "total": 67
+          },
+          "connection": {
+            "covered": 80,
+            "total": 80
+          },
+          "finance": {
+            "covered": 0,
+            "total": 59
+          },
+          "person": {
+            "covered": 1,
+            "total": 267
+          },
+          "password": {
+            "covered": 97,
+            "total": 125
+          },
+          "link": {
+            "covered": 58,
+            "total": 58
+          },
+          "bearer": {
+            "covered": 80,
+            "total": 80
+          },
+          "address": {
+            "covered": 0,
+            "total": 64
+          }
+        }
+      },
+      "v2": {
+        "rows": 1500,
+        "positiveRows": 931,
+        "positiveRowsCovered": 912,
+        "clean": 569,
+        "falseAlarms": 18,
+        "covered": 1178,
+        "total": 1197,
+        "precision": 0.9844985543595639,
+        "recall": 0.9962633953750705,
+        "f1": 0.9903460359176522,
+        "benignMasked": 0.009355618627141807,
+        "p50": 0.3345000000000482,
+        "p95": 0.6473750000000109,
+        "labels": {
+          "otp": {
+            "covered": 68,
+            "total": 68
+          },
+          "email": {
+            "covered": 208,
+            "total": 208
+          },
+          "api_key": {
+            "covered": 54,
+            "total": 54
+          },
+          "phone": {
+            "covered": 67,
+            "total": 67
+          },
+          "cookie": {
+            "covered": 67,
+            "total": 67
+          },
+          "connection": {
+            "covered": 80,
+            "total": 80
+          },
+          "finance": {
+            "covered": 59,
+            "total": 59
+          },
+          "person": {
+            "covered": 248,
+            "total": 267
+          },
+          "password": {
+            "covered": 125,
+            "total": 125
+          },
+          "link": {
+            "covered": 58,
+            "total": 58
+          },
+          "bearer": {
+            "covered": 80,
+            "total": 80
+          },
+          "address": {
+            "covered": 64,
+            "total": 64
+          }
+        }
+      }
+    },
+    "v2/nemotron-fresh": {
+      "rules": {
+        "rows": 500,
+        "positiveRows": 500,
+        "positiveRowsCovered": 0,
+        "clean": 0,
+        "falseAlarms": 0,
+        "covered": 243,
+        "total": 4319,
+        "precision": 0.9945388349514563,
+        "recall": 0.10828846090317465,
+        "f1": 0.19531087079572199,
+        "benignMasked": 0.00008914907210674116,
+        "p50": 0.012000000000000455,
+        "p95": 0.041209000000009155,
+        "labels": {
+          "date": {
+            "covered": 0,
+            "total": 352
+          },
+          "state": {
+            "covered": 0,
+            "total": 117
+          },
+          "county": {
+            "covered": 0,
+            "total": 72
+          },
+          "time": {
+            "covered": 0,
+            "total": 166
+          },
+          "url": {
+            "covered": 0,
+            "total": 188
+          },
+          "credit_debit_card": {
+            "covered": 0,
+            "total": 59
+          },
+          "cvv": {
+            "covered": 0,
+            "total": 21
+          },
+          "customer_id": {
+            "covered": 0,
+            "total": 96
+          },
+          "account_number": {
+            "covered": 0,
+            "total": 98
+          },
+          "ipv4": {
+            "covered": 0,
+            "total": 26
+          },
+          "company_name": {
+            "covered": 0,
+            "total": 263
+          },
+          "mac_address": {
+            "covered": 0,
+            "total": 15
+          },
+          "device_identifier": {
+            "covered": 0,
+            "total": 19
+          },
+          "ipv6": {
+            "covered": 0,
+            "total": 9
+          },
+          "password": {
+            "covered": 11,
+            "total": 42
+          },
+          "employee_id": {
+            "covered": 0,
+            "total": 48
+          },
+          "first_name": {
+            "covered": 0,
+            "total": 449
+          },
+          "last_name": {
+            "covered": 0,
+            "total": 327
+          },
+          "email": {
+            "covered": 225,
+            "total": 228
+          },
+          "bank_routing_number": {
+            "covered": 0,
+            "total": 30
+          },
+          "swift_bic": {
+            "covered": 0,
+            "total": 24
+          },
+          "coordinate": {
+            "covered": 0,
+            "total": 35
+          },
+          "phone_number": {
+            "covered": 0,
+            "total": 119
+          },
+          "health_plan_beneficiary_number": {
+            "covered": 0,
+            "total": 54
+          },
+          "date_time": {
+            "covered": 0,
+            "total": 48
+          },
+          "date_of_birth": {
+            "covered": 0,
+            "total": 95
+          },
+          "medical_record_number": {
+            "covered": 0,
+            "total": 75
+          },
+          "license_plate": {
+            "covered": 0,
+            "total": 13
+          },
+          "vehicle_identifier": {
+            "covered": 0,
+            "total": 13
+          },
+          "occupation": {
+            "covered": 0,
+            "total": 190
+          },
+          "street_address": {
+            "covered": 0,
+            "total": 104
+          },
+          "political_view": {
+            "covered": 0,
+            "total": 22
+          },
+          "blood_type": {
+            "covered": 0,
+            "total": 33
+          },
+          "pin": {
+            "covered": 0,
+            "total": 32
+          },
+          "city": {
+            "covered": 0,
+            "total": 85
+          },
+          "postcode": {
+            "covered": 0,
+            "total": 43
+          },
+          "religious_belief": {
+            "covered": 0,
+            "total": 40
+          },
+          "user_name": {
+            "covered": 0,
+            "total": 64
+          },
+          "api_key": {
+            "covered": 7,
+            "total": 23
+          },
+          "http_cookie": {
+            "covered": 0,
+            "total": 28
+          },
+          "employment_status": {
+            "covered": 0,
+            "total": 52
+          },
+          "biometric_identifier": {
+            "covered": 0,
+            "total": 86
+          },
+          "education_level": {
+            "covered": 0,
+            "total": 38
+          },
+          "country": {
+            "covered": 0,
+            "total": 106
+          },
+          "race_ethnicity": {
+            "covered": 0,
+            "total": 32
+          },
+          "tax_id": {
+            "covered": 0,
+            "total": 8
+          },
+          "certificate_license_number": {
+            "covered": 0,
+            "total": 27
+          },
+          "fax_number": {
+            "covered": 0,
+            "total": 42
+          },
+          "age": {
+            "covered": 0,
+            "total": 39
+          },
+          "gender": {
+            "covered": 0,
+            "total": 34
+          },
+          "sexuality": {
+            "covered": 0,
+            "total": 15
+          },
+          "ssn": {
+            "covered": 0,
+            "total": 42
+          },
+          "language": {
+            "covered": 0,
+            "total": 25
+          },
+          "unique_id": {
+            "covered": 0,
+            "total": 8
+          }
+        }
+      },
+      "v1": {
+        "rows": 500,
+        "positiveRows": 500,
+        "positiveRowsCovered": 53,
+        "clean": 0,
+        "falseAlarms": 0,
+        "covered": 2769,
+        "total": 4319,
+        "precision": 0.47617819611888335,
+        "recall": 0.7319877110105382,
+        "f1": 0.5770011978542784,
+        "benignMasked": 0.12072270181121199,
+        "p50": 2.013500000000022,
+        "p95": 6.988207999999986,
+        "labels": {
+          "date": {
+            "covered": 295,
+            "total": 352
+          },
+          "state": {
+            "covered": 77,
+            "total": 117
+          },
+          "county": {
+            "covered": 56,
+            "total": 72
+          },
+          "time": {
+            "covered": 19,
+            "total": 166
+          },
+          "url": {
+            "covered": 0,
+            "total": 188
+          },
+          "credit_debit_card": {
+            "covered": 59,
+            "total": 59
+          },
+          "cvv": {
+            "covered": 21,
+            "total": 21
+          },
+          "customer_id": {
+            "covered": 92,
+            "total": 96
+          },
+          "account_number": {
+            "covered": 97,
+            "total": 98
+          },
+          "ipv4": {
+            "covered": 26,
+            "total": 26
+          },
+          "company_name": {
+            "covered": 94,
+            "total": 263
+          },
+          "mac_address": {
+            "covered": 0,
+            "total": 15
+          },
+          "device_identifier": {
+            "covered": 19,
+            "total": 19
+          },
+          "ipv6": {
+            "covered": 0,
+            "total": 9
+          },
+          "password": {
+            "covered": 10,
+            "total": 42
+          },
+          "employee_id": {
+            "covered": 44,
+            "total": 48
+          },
+          "first_name": {
+            "covered": 307,
+            "total": 449
+          },
+          "last_name": {
+            "covered": 270,
+            "total": 327
+          },
+          "email": {
+            "covered": 226,
+            "total": 228
+          },
+          "bank_routing_number": {
+            "covered": 30,
+            "total": 30
+          },
+          "swift_bic": {
+            "covered": 24,
+            "total": 24
+          },
+          "coordinate": {
+            "covered": 22,
+            "total": 35
+          },
+          "phone_number": {
+            "covered": 117,
+            "total": 119
+          },
+          "health_plan_beneficiary_number": {
+            "covered": 52,
+            "total": 54
+          },
+          "date_time": {
+            "covered": 1,
+            "total": 48
+          },
+          "date_of_birth": {
+            "covered": 91,
+            "total": 95
+          },
+          "medical_record_number": {
+            "covered": 71,
+            "total": 75
+          },
+          "license_plate": {
+            "covered": 11,
+            "total": 13
+          },
+          "vehicle_identifier": {
+            "covered": 13,
+            "total": 13
+          },
+          "occupation": {
+            "covered": 24,
+            "total": 190
+          },
+          "street_address": {
+            "covered": 67,
+            "total": 104
+          },
+          "political_view": {
+            "covered": 2,
+            "total": 22
+          },
+          "blood_type": {
+            "covered": 1,
+            "total": 33
+          },
+          "pin": {
+            "covered": 32,
+            "total": 32
+          },
+          "city": {
+            "covered": 68,
+            "total": 85
+          },
+          "postcode": {
+            "covered": 42,
+            "total": 43
+          },
+          "religious_belief": {
+            "covered": 11,
+            "total": 40
+          },
+          "user_name": {
+            "covered": 37,
+            "total": 64
+          },
+          "api_key": {
+            "covered": 23,
+            "total": 23
+          },
+          "http_cookie": {
+            "covered": 0,
+            "total": 28
+          },
+          "employment_status": {
+            "covered": 0,
+            "total": 52
+          },
+          "biometric_identifier": {
+            "covered": 85,
+            "total": 86
+          },
+          "education_level": {
+            "covered": 2,
+            "total": 38
+          },
+          "country": {
+            "covered": 56,
+            "total": 106
+          },
+          "race_ethnicity": {
+            "covered": 4,
+            "total": 32
+          },
+          "tax_id": {
+            "covered": 8,
+            "total": 8
+          },
+          "certificate_license_number": {
+            "covered": 27,
+            "total": 27
+          },
+          "fax_number": {
+            "covered": 42,
+            "total": 42
+          },
+          "age": {
+            "covered": 38,
+            "total": 39
+          },
+          "gender": {
+            "covered": 4,
+            "total": 34
+          },
+          "sexuality": {
+            "covered": 2,
+            "total": 15
+          },
+          "ssn": {
+            "covered": 38,
+            "total": 42
+          },
+          "language": {
+            "covered": 5,
+            "total": 25
+          },
+          "unique_id": {
+            "covered": 7,
+            "total": 8
+          }
+        }
+      },
+      "nano": {
+        "rows": 500,
+        "positiveRows": 500,
+        "positiveRowsCovered": 59,
+        "clean": 0,
+        "falseAlarms": 0,
+        "covered": 2610,
+        "total": 4319,
+        "precision": 0.838273563947953,
+        "recall": 0.6544382412209706,
+        "f1": 0.735035758345933,
+        "benignMasked": 0.01892931964399804,
+        "p50": 68.66416700000264,
+        "p95": 290.43270800000755,
+        "labels": {
+          "date": {
+            "covered": 29,
+            "total": 352
+          },
+          "state": {
+            "covered": 62,
+            "total": 117
+          },
+          "county": {
+            "covered": 33,
+            "total": 72
+          },
+          "time": {
+            "covered": 1,
+            "total": 166
+          },
+          "url": {
+            "covered": 138,
+            "total": 188
+          },
+          "credit_debit_card": {
+            "covered": 57,
+            "total": 59
+          },
+          "cvv": {
+            "covered": 16,
+            "total": 21
+          },
+          "customer_id": {
+            "covered": 91,
+            "total": 96
+          },
+          "account_number": {
+            "covered": 95,
+            "total": 98
+          },
+          "ipv4": {
+            "covered": 26,
+            "total": 26
+          },
+          "company_name": {
+            "covered": 46,
+            "total": 263
+          },
+          "mac_address": {
+            "covered": 14,
+            "total": 15
+          },
+          "device_identifier": {
+            "covered": 19,
+            "total": 19
+          },
+          "ipv6": {
+            "covered": 9,
+            "total": 9
+          },
+          "password": {
+            "covered": 35,
+            "total": 42
+          },
+          "employee_id": {
+            "covered": 47,
+            "total": 48
+          },
+          "first_name": {
+            "covered": 403,
+            "total": 449
+          },
+          "last_name": {
+            "covered": 303,
+            "total": 327
+          },
+          "email": {
+            "covered": 225,
+            "total": 228
+          },
+          "bank_routing_number": {
+            "covered": 30,
+            "total": 30
+          },
+          "swift_bic": {
+            "covered": 22,
+            "total": 24
+          },
+          "coordinate": {
+            "covered": 28,
+            "total": 35
+          },
+          "phone_number": {
+            "covered": 119,
+            "total": 119
+          },
+          "health_plan_beneficiary_number": {
+            "covered": 53,
+            "total": 54
+          },
+          "date_time": {
+            "covered": 2,
+            "total": 48
+          },
+          "date_of_birth": {
+            "covered": 87,
+            "total": 95
+          },
+          "medical_record_number": {
+            "covered": 75,
+            "total": 75
+          },
+          "license_plate": {
+            "covered": 12,
+            "total": 13
+          },
+          "vehicle_identifier": {
+            "covered": 13,
+            "total": 13
+          },
+          "occupation": {
+            "covered": 2,
+            "total": 190
+          },
+          "street_address": {
+            "covered": 88,
+            "total": 104
+          },
+          "political_view": {
+            "covered": 0,
+            "total": 22
+          },
+          "blood_type": {
+            "covered": 0,
+            "total": 33
+          },
+          "pin": {
+            "covered": 27,
+            "total": 32
+          },
+          "city": {
+            "covered": 52,
+            "total": 85
+          },
+          "postcode": {
+            "covered": 40,
+            "total": 43
+          },
+          "religious_belief": {
+            "covered": 12,
+            "total": 40
+          },
+          "user_name": {
+            "covered": 54,
+            "total": 64
+          },
+          "api_key": {
+            "covered": 23,
+            "total": 23
+          },
+          "http_cookie": {
+            "covered": 0,
+            "total": 28
+          },
+          "employment_status": {
+            "covered": 0,
+            "total": 52
+          },
+          "biometric_identifier": {
+            "covered": 86,
+            "total": 86
+          },
+          "education_level": {
+            "covered": 0,
+            "total": 38
+          },
+          "country": {
+            "covered": 7,
+            "total": 106
+          },
+          "race_ethnicity": {
+            "covered": 1,
+            "total": 32
+          },
+          "tax_id": {
+            "covered": 8,
+            "total": 8
+          },
+          "certificate_license_number": {
+            "covered": 25,
+            "total": 27
+          },
+          "fax_number": {
+            "covered": 42,
+            "total": 42
+          },
+          "age": {
+            "covered": 2,
+            "total": 39
+          },
+          "gender": {
+            "covered": 2,
+            "total": 34
+          },
+          "sexuality": {
+            "covered": 0,
+            "total": 15
+          },
+          "ssn": {
+            "covered": 41,
+            "total": 42
+          },
+          "language": {
+            "covered": 0,
+            "total": 25
+          },
+          "unique_id": {
+            "covered": 8,
+            "total": 8
+          }
+        }
+      },
+      "parser": {
+        "rows": 500,
+        "positiveRows": 500,
+        "positiveRowsCovered": 0,
+        "clean": 0,
+        "falseAlarms": 0,
+        "covered": 314,
+        "total": 4319,
+        "precision": 0.9517102615694165,
+        "recall": 0.14062964553533083,
+        "f1": 0.24504950495049505,
+        "benignMasked": 0.001069788865280894,
+        "p50": 0.027791999999990935,
+        "p95": 0.08595899999998835,
+        "labels": {
+          "date": {
+            "covered": 0,
+            "total": 352
+          },
+          "state": {
+            "covered": 0,
+            "total": 117
+          },
+          "county": {
+            "covered": 0,
+            "total": 72
+          },
+          "time": {
+            "covered": 0,
+            "total": 166
+          },
+          "url": {
+            "covered": 0,
+            "total": 188
+          },
+          "credit_debit_card": {
+            "covered": 0,
+            "total": 59
+          },
+          "cvv": {
+            "covered": 0,
+            "total": 21
+          },
+          "customer_id": {
+            "covered": 0,
+            "total": 96
+          },
+          "account_number": {
+            "covered": 0,
+            "total": 98
+          },
+          "ipv4": {
+            "covered": 1,
+            "total": 26
+          },
+          "company_name": {
+            "covered": 0,
+            "total": 263
+          },
+          "mac_address": {
+            "covered": 0,
+            "total": 15
+          },
+          "device_identifier": {
+            "covered": 0,
+            "total": 19
+          },
+          "ipv6": {
+            "covered": 1,
+            "total": 9
+          },
+          "password": {
+            "covered": 30,
+            "total": 42
+          },
+          "employee_id": {
+            "covered": 0,
+            "total": 48
+          },
+          "first_name": {
+            "covered": 0,
+            "total": 449
+          },
+          "last_name": {
+            "covered": 0,
+            "total": 327
+          },
+          "email": {
+            "covered": 226,
+            "total": 228
+          },
+          "bank_routing_number": {
+            "covered": 0,
+            "total": 30
+          },
+          "swift_bic": {
+            "covered": 0,
+            "total": 24
+          },
+          "coordinate": {
+            "covered": 0,
+            "total": 35
+          },
+          "phone_number": {
+            "covered": 0,
+            "total": 119
+          },
+          "health_plan_beneficiary_number": {
+            "covered": 0,
+            "total": 54
+          },
+          "date_time": {
+            "covered": 0,
+            "total": 48
+          },
+          "date_of_birth": {
+            "covered": 0,
+            "total": 95
+          },
+          "medical_record_number": {
+            "covered": 0,
+            "total": 75
+          },
+          "license_plate": {
+            "covered": 0,
+            "total": 13
+          },
+          "vehicle_identifier": {
+            "covered": 0,
+            "total": 13
+          },
+          "occupation": {
+            "covered": 0,
+            "total": 190
+          },
+          "street_address": {
+            "covered": 0,
+            "total": 104
+          },
+          "political_view": {
+            "covered": 0,
+            "total": 22
+          },
+          "blood_type": {
+            "covered": 0,
+            "total": 33
+          },
+          "pin": {
+            "covered": 21,
+            "total": 32
+          },
+          "city": {
+            "covered": 0,
+            "total": 85
+          },
+          "postcode": {
+            "covered": 0,
+            "total": 43
+          },
+          "religious_belief": {
+            "covered": 0,
+            "total": 40
+          },
+          "user_name": {
+            "covered": 0,
+            "total": 64
+          },
+          "api_key": {
+            "covered": 15,
+            "total": 23
+          },
+          "http_cookie": {
+            "covered": 19,
+            "total": 28
+          },
+          "employment_status": {
+            "covered": 0,
+            "total": 52
+          },
+          "biometric_identifier": {
+            "covered": 0,
+            "total": 86
+          },
+          "education_level": {
+            "covered": 0,
+            "total": 38
+          },
+          "country": {
+            "covered": 0,
+            "total": 106
+          },
+          "race_ethnicity": {
+            "covered": 0,
+            "total": 32
+          },
+          "tax_id": {
+            "covered": 0,
+            "total": 8
+          },
+          "certificate_license_number": {
+            "covered": 0,
+            "total": 27
+          },
+          "fax_number": {
+            "covered": 0,
+            "total": 42
+          },
+          "age": {
+            "covered": 0,
+            "total": 39
+          },
+          "gender": {
+            "covered": 0,
+            "total": 34
+          },
+          "sexuality": {
+            "covered": 0,
+            "total": 15
+          },
+          "ssn": {
+            "covered": 0,
+            "total": 42
+          },
+          "language": {
+            "covered": 0,
+            "total": 25
+          },
+          "unique_id": {
+            "covered": 1,
+            "total": 8
+          }
+        }
+      },
+      "v2": {
+        "rows": 500,
+        "positiveRows": 500,
+        "positiveRowsCovered": 119,
+        "clean": 0,
+        "falseAlarms": 0,
+        "covered": 3234,
+        "total": 4319,
+        "precision": 0.8757505929053202,
+        "recall": 0.8599980179049255,
+        "f1": 0.8678028251177132,
+        "benignMasked": 0.01829289432368047,
+        "p50": 7.732625000000098,
+        "p95": 26.499125000000276,
+        "labels": {
+          "date": {
+            "covered": 344,
+            "total": 352
+          },
+          "state": {
+            "covered": 104,
+            "total": 117
+          },
+          "county": {
+            "covered": 71,
+            "total": 72
+          },
+          "time": {
+            "covered": 17,
+            "total": 166
+          },
+          "url": {
+            "covered": 0,
+            "total": 188
+          },
+          "credit_debit_card": {
+            "covered": 59,
+            "total": 59
+          },
+          "cvv": {
+            "covered": 15,
+            "total": 21
+          },
+          "customer_id": {
+            "covered": 96,
+            "total": 96
+          },
+          "account_number": {
+            "covered": 98,
+            "total": 98
+          },
+          "ipv4": {
+            "covered": 26,
+            "total": 26
+          },
+          "company_name": {
+            "covered": 193,
+            "total": 263
+          },
+          "mac_address": {
+            "covered": 0,
+            "total": 15
+          },
+          "device_identifier": {
+            "covered": 19,
+            "total": 19
+          },
+          "ipv6": {
+            "covered": 1,
+            "total": 9
+          },
+          "password": {
+            "covered": 40,
+            "total": 42
+          },
+          "employee_id": {
+            "covered": 48,
+            "total": 48
+          },
+          "first_name": {
+            "covered": 337,
+            "total": 449
+          },
+          "last_name": {
+            "covered": 257,
+            "total": 327
+          },
+          "email": {
+            "covered": 227,
+            "total": 228
+          },
+          "bank_routing_number": {
+            "covered": 30,
+            "total": 30
+          },
+          "swift_bic": {
+            "covered": 23,
+            "total": 24
+          },
+          "coordinate": {
+            "covered": 28,
+            "total": 35
+          },
+          "phone_number": {
+            "covered": 119,
+            "total": 119
+          },
+          "health_plan_beneficiary_number": {
+            "covered": 52,
+            "total": 54
+          },
+          "date_time": {
+            "covered": 1,
+            "total": 48
+          },
+          "date_of_birth": {
+            "covered": 95,
+            "total": 95
+          },
+          "medical_record_number": {
+            "covered": 75,
+            "total": 75
+          },
+          "license_plate": {
+            "covered": 13,
+            "total": 13
+          },
+          "vehicle_identifier": {
+            "covered": 13,
+            "total": 13
+          },
+          "occupation": {
+            "covered": 17,
+            "total": 190
+          },
+          "street_address": {
+            "covered": 98,
+            "total": 104
+          },
+          "political_view": {
+            "covered": 6,
+            "total": 22
+          },
+          "blood_type": {
+            "covered": 28,
+            "total": 33
+          },
+          "pin": {
+            "covered": 32,
+            "total": 32
+          },
+          "city": {
+            "covered": 73,
+            "total": 85
+          },
+          "postcode": {
+            "covered": 43,
+            "total": 43
+          },
+          "religious_belief": {
+            "covered": 28,
+            "total": 40
+          },
+          "user_name": {
+            "covered": 48,
+            "total": 64
+          },
+          "api_key": {
+            "covered": 23,
+            "total": 23
+          },
+          "http_cookie": {
+            "covered": 19,
+            "total": 28
+          },
+          "employment_status": {
+            "covered": 36,
+            "total": 52
+          },
+          "biometric_identifier": {
+            "covered": 86,
+            "total": 86
+          },
+          "education_level": {
+            "covered": 4,
+            "total": 38
+          },
+          "country": {
+            "covered": 96,
+            "total": 106
+          },
+          "race_ethnicity": {
+            "covered": 15,
+            "total": 32
+          },
+          "tax_id": {
+            "covered": 8,
+            "total": 8
+          },
+          "certificate_license_number": {
+            "covered": 27,
+            "total": 27
+          },
+          "fax_number": {
+            "covered": 42,
+            "total": 42
+          },
+          "age": {
+            "covered": 16,
+            "total": 39
+          },
+          "gender": {
+            "covered": 17,
+            "total": 34
+          },
+          "sexuality": {
+            "covered": 1,
+            "total": 15
+          },
+          "ssn": {
+            "covered": 42,
+            "total": 42
+          },
+          "language": {
+            "covered": 21,
+            "total": 25
+          },
+          "unique_id": {
+            "covered": 7,
+            "total": 8
+          }
+        }
+      }
+    },
+    "test": {
+      "rules": {
+        "rows": 2000,
+        "positiveRows": 1452,
+        "positiveRowsCovered": 218,
+        "clean": 548,
+        "falseAlarms": 8,
+        "covered": 322,
+        "total": 1741,
+        "precision": 0.9899592092877314,
+        "recall": 0.280560825231207,
+        "f1": 0.43721273991269605,
+        "benignMasked": 0.0011543595108401573,
+        "p50": 0.0015830000000107702,
+        "p95": 0.00304199999999355,
+        "labels": {
+          "person": {
+            "covered": 0,
+            "total": 349
+          },
+          "address": {
+            "covered": 0,
+            "total": 202
+          },
+          "secret": {
+            "covered": 20,
+            "total": 506
+          },
+          "email": {
+            "covered": 289,
+            "total": 325
+          },
+          "phone": {
+            "covered": 0,
+            "total": 182
+          },
+          "otp": {
+            "covered": 13,
+            "total": 177
+          }
+        }
+      },
+      "v1": {
+        "rows": 2000,
+        "positiveRows": 1452,
+        "positiveRowsCovered": 1443,
+        "clean": 548,
+        "falseAlarms": 76,
+        "covered": 1732,
+        "total": 1741,
+        "precision": 0.934141201264489,
+        "recall": 0.9985475456485653,
+        "f1": 0.9652712112094902,
+        "benignMasked": 0.028558373315055976,
+        "p50": 0.12433299999997871,
+        "p95": 0.23729100000014114,
+        "labels": {
+          "person": {
+            "covered": 340,
+            "total": 349
+          },
+          "address": {
+            "covered": 202,
+            "total": 202
+          },
+          "secret": {
+            "covered": 506,
+            "total": 506
+          },
+          "email": {
+            "covered": 325,
+            "total": 325
+          },
+          "phone": {
+            "covered": 182,
+            "total": 182
+          },
+          "otp": {
+            "covered": 177,
+            "total": 177
+          }
+        }
+      },
+      "nano": {
+        "rows": 2000,
+        "positiveRows": 1452,
+        "positiveRowsCovered": 1410,
+        "clean": 548,
+        "falseAlarms": 189,
+        "covered": 1699,
+        "total": 1741,
+        "precision": 0.8318546578278423,
+        "recall": 0.9894178325824046,
+        "f1": 0.9038206384879911,
+        "benignMasked": 0.08112982937123481,
+        "p50": 8.205333999998402,
+        "p95": 14.521583000008832,
+        "labels": {
+          "person": {
+            "covered": 345,
+            "total": 349
+          },
+          "address": {
+            "covered": 195,
+            "total": 202
+          },
+          "secret": {
+            "covered": 483,
+            "total": 506
+          },
+          "email": {
+            "covered": 325,
+            "total": 325
+          },
+          "phone": {
+            "covered": 182,
+            "total": 182
+          },
+          "otp": {
+            "covered": 169,
+            "total": 177
+          }
+        }
+      },
+      "parser": {
+        "rows": 2000,
+        "positiveRows": 1452,
+        "positiveRowsCovered": 424,
+        "clean": 548,
+        "falseAlarms": 26,
+        "covered": 595,
+        "total": 1741,
+        "precision": 0.9602733874412644,
+        "recall": 0.3998102916765473,
+        "f1": 0.5645640617805868,
+        "benignMasked": 0.0067097146567584144,
+        "p50": 0.004333000000002585,
+        "p95": 0.015833999999983916,
+        "labels": {
+          "person": {
+            "covered": 0,
+            "total": 349
+          },
+          "address": {
+            "covered": 0,
+            "total": 202
+          },
+          "secret": {
+            "covered": 184,
+            "total": 506
+          },
+          "email": {
+            "covered": 325,
+            "total": 325
+          },
+          "phone": {
+            "covered": 0,
+            "total": 182
+          },
+          "otp": {
+            "covered": 86,
+            "total": 177
+          }
+        }
+      },
+      "v2": {
+        "rows": 2000,
+        "positiveRows": 1452,
+        "positiveRowsCovered": 1418,
+        "clean": 548,
+        "falseAlarms": 109,
+        "covered": 1707,
+        "total": 1741,
+        "precision": 0.8720978656949505,
+        "recall": 0.9931823571259188,
+        "f1": 0.9287100171849881,
+        "benignMasked": 0.05908877746113055,
+        "p50": 0.4623330000003989,
+        "p95": 0.8317919999999503,
+        "labels": {
+          "person": {
+            "covered": 320,
+            "total": 349
+          },
+          "address": {
+            "covered": 202,
+            "total": 202
+          },
+          "secret": {
+            "covered": 503,
+            "total": 506
+          },
+          "email": {
+            "covered": 325,
+            "total": 325
+          },
+          "phone": {
+            "covered": 182,
+            "total": 182
+          },
+          "otp": {
+            "covered": 175,
+            "total": 177
+          }
+        }
+      }
+    },
+    "nemotron": {
+      "rules": {
+        "rows": 500,
+        "positiveRows": 500,
+        "positiveRowsCovered": 0,
+        "clean": 0,
+        "falseAlarms": 0,
+        "covered": 229,
+        "total": 4319,
+        "precision": 0.9972375690607734,
+        "recall": 0.09220945083014048,
+        "f1": 0.16880991349076455,
+        "benignMasked": 0.00003660992128866923,
+        "p50": 0.011750000000006366,
+        "p95": 0.04262499999998681,
+        "labels": {
+          "medical_record_number": {
+            "covered": 0,
+            "total": 52
+          },
+          "certificate_license_number": {
+            "covered": 0,
+            "total": 24
+          },
+          "race_ethnicity": {
+            "covered": 0,
+            "total": 32
+          },
+          "blood_type": {
+            "covered": 0,
+            "total": 40
+          },
+          "ssn": {
+            "covered": 0,
+            "total": 38
+          },
+          "account_number": {
+            "covered": 0,
+            "total": 75
+          },
+          "phone_number": {
+            "covered": 0,
+            "total": 124
+          },
+          "country": {
+            "covered": 0,
+            "total": 117
+          },
+          "bank_routing_number": {
+            "covered": 0,
+            "total": 30
+          },
+          "biometric_identifier": {
+            "covered": 0,
+            "total": 70
+          },
+          "company_name": {
+            "covered": 0,
+            "total": 266
+          },
+          "credit_debit_card": {
+            "covered": 0,
+            "total": 74
+          },
+          "date": {
+            "covered": 0,
+            "total": 371
+          },
+          "cvv": {
+            "covered": 0,
+            "total": 28
+          },
+          "street_address": {
+            "covered": 0,
+            "total": 109
+          },
+          "url": {
+            "covered": 0,
+            "total": 199
+          },
+          "email": {
+            "covered": 215,
+            "total": 215
+          },
+          "password": {
+            "covered": 8,
+            "total": 43
+          },
+          "first_name": {
+            "covered": 0,
+            "total": 449
+          },
+          "county": {
+            "covered": 0,
+            "total": 99
+          },
+          "occupation": {
+            "covered": 0,
+            "total": 205
+          },
+          "education_level": {
+            "covered": 0,
+            "total": 53
+          },
+          "state": {
+            "covered": 0,
+            "total": 126
+          },
+          "city": {
+            "covered": 0,
+            "total": 90
+          },
+          "postcode": {
+            "covered": 0,
+            "total": 43
+          },
+          "time": {
+            "covered": 0,
+            "total": 142
+          },
+          "mac_address": {
+            "covered": 0,
+            "total": 25
+          },
+          "last_name": {
+            "covered": 0,
+            "total": 300
+          },
+          "political_view": {
+            "covered": 0,
+            "total": 45
+          },
+          "vehicle_identifier": {
+            "covered": 0,
+            "total": 24
+          },
+          "license_plate": {
+            "covered": 0,
+            "total": 24
+          },
+          "customer_id": {
+            "covered": 0,
+            "total": 57
+          },
+          "employment_status": {
+            "covered": 0,
+            "total": 53
+          },
+          "religious_belief": {
+            "covered": 0,
+            "total": 22
+          },
+          "gender": {
+            "covered": 0,
+            "total": 36
+          },
+          "user_name": {
+            "covered": 0,
+            "total": 78
+          },
+          "ipv4": {
+            "covered": 0,
+            "total": 25
+          },
+          "ipv6": {
+            "covered": 0,
+            "total": 17
+          },
+          "api_key": {
+            "covered": 6,
+            "total": 21
+          },
+          "employee_id": {
+            "covered": 0,
+            "total": 57
+          },
+          "health_plan_beneficiary_number": {
+            "covered": 0,
+            "total": 50
+          },
+          "age": {
+            "covered": 0,
+            "total": 42
+          },
+          "sexuality": {
+            "covered": 0,
+            "total": 14
+          },
+          "date_of_birth": {
+            "covered": 0,
+            "total": 63
+          },
+          "http_cookie": {
+            "covered": 0,
+            "total": 12
+          },
+          "coordinate": {
+            "covered": 0,
+            "total": 41
+          },
+          "date_time": {
+            "covered": 0,
+            "total": 43
+          },
+          "device_identifier": {
+            "covered": 0,
+            "total": 18
+          },
+          "fax_number": {
+            "covered": 0,
+            "total": 31
+          },
+          "swift_bic": {
+            "covered": 0,
+            "total": 22
+          },
+          "pin": {
+            "covered": 0,
+            "total": 33
+          },
+          "tax_id": {
+            "covered": 0,
+            "total": 8
+          },
+          "language": {
+            "covered": 0,
+            "total": 32
+          },
+          "unique_id": {
+            "covered": 0,
+            "total": 12
+          }
+        }
+      },
+      "v1": {
+        "rows": 500,
+        "positiveRows": 500,
+        "positiveRowsCovered": 56,
+        "clean": 0,
+        "falseAlarms": 0,
+        "covered": 2625,
+        "total": 4319,
+        "precision": 0.4623979184659619,
+        "recall": 0.7202383993188591,
+        "f1": 0.5632107379690537,
+        "benignMasked": 0.12001952529135396,
+        "p50": 1.982332999999926,
+        "p95": 7.422125000000051,
+        "labels": {
+          "medical_record_number": {
+            "covered": 51,
+            "total": 52
+          },
+          "certificate_license_number": {
+            "covered": 22,
+            "total": 24
+          },
+          "race_ethnicity": {
+            "covered": 4,
+            "total": 32
+          },
+          "blood_type": {
+            "covered": 1,
+            "total": 40
+          },
+          "ssn": {
+            "covered": 36,
+            "total": 38
+          },
+          "account_number": {
+            "covered": 67,
+            "total": 75
+          },
+          "phone_number": {
+            "covered": 116,
+            "total": 124
+          },
+          "country": {
+            "covered": 51,
+            "total": 117
+          },
+          "bank_routing_number": {
+            "covered": 29,
+            "total": 30
+          },
+          "biometric_identifier": {
+            "covered": 69,
+            "total": 70
+          },
+          "company_name": {
+            "covered": 110,
+            "total": 266
+          },
+          "credit_debit_card": {
+            "covered": 73,
+            "total": 74
+          },
+          "date": {
+            "covered": 305,
+            "total": 371
+          },
+          "cvv": {
+            "covered": 27,
+            "total": 28
+          },
+          "street_address": {
+            "covered": 69,
+            "total": 109
+          },
+          "url": {
+            "covered": 0,
+            "total": 199
+          },
+          "email": {
+            "covered": 215,
+            "total": 215
+          },
+          "password": {
+            "covered": 12,
+            "total": 43
+          },
+          "first_name": {
+            "covered": 288,
+            "total": 449
+          },
+          "county": {
+            "covered": 77,
+            "total": 99
+          },
+          "occupation": {
+            "covered": 17,
+            "total": 205
+          },
+          "education_level": {
+            "covered": 0,
+            "total": 53
+          },
+          "state": {
+            "covered": 78,
+            "total": 126
+          },
+          "city": {
+            "covered": 64,
+            "total": 90
+          },
+          "postcode": {
+            "covered": 42,
+            "total": 43
+          },
+          "time": {
+            "covered": 8,
+            "total": 142
+          },
+          "mac_address": {
+            "covered": 0,
+            "total": 25
+          },
+          "last_name": {
+            "covered": 234,
+            "total": 300
+          },
+          "political_view": {
+            "covered": 13,
+            "total": 45
+          },
+          "vehicle_identifier": {
+            "covered": 24,
+            "total": 24
+          },
+          "license_plate": {
+            "covered": 16,
+            "total": 24
+          },
+          "customer_id": {
+            "covered": 54,
+            "total": 57
+          },
+          "employment_status": {
+            "covered": 2,
+            "total": 53
+          },
+          "religious_belief": {
+            "covered": 8,
+            "total": 22
+          },
+          "gender": {
+            "covered": 1,
+            "total": 36
+          },
+          "user_name": {
+            "covered": 46,
+            "total": 78
+          },
+          "ipv4": {
+            "covered": 25,
+            "total": 25
+          },
+          "ipv6": {
+            "covered": 0,
+            "total": 17
+          },
+          "api_key": {
+            "covered": 21,
+            "total": 21
+          },
+          "employee_id": {
+            "covered": 54,
+            "total": 57
+          },
+          "health_plan_beneficiary_number": {
+            "covered": 50,
+            "total": 50
+          },
+          "age": {
+            "covered": 42,
+            "total": 42
+          },
+          "sexuality": {
+            "covered": 0,
+            "total": 14
+          },
+          "date_of_birth": {
+            "covered": 59,
+            "total": 63
+          },
+          "http_cookie": {
+            "covered": 0,
+            "total": 12
+          },
+          "coordinate": {
+            "covered": 23,
+            "total": 41
+          },
+          "date_time": {
+            "covered": 0,
+            "total": 43
+          },
+          "device_identifier": {
+            "covered": 18,
+            "total": 18
+          },
+          "fax_number": {
+            "covered": 29,
+            "total": 31
+          },
+          "swift_bic": {
+            "covered": 21,
+            "total": 22
+          },
+          "pin": {
+            "covered": 31,
+            "total": 33
+          },
+          "tax_id": {
+            "covered": 7,
+            "total": 8
+          },
+          "language": {
+            "covered": 6,
+            "total": 32
+          },
+          "unique_id": {
+            "covered": 10,
+            "total": 12
+          }
+        }
+      },
+      "nano": {
+        "rows": 500,
+        "positiveRows": 500,
+        "positiveRowsCovered": 52,
+        "clean": 0,
+        "falseAlarms": 0,
+        "covered": 2546,
+        "total": 4319,
+        "precision": 0.8131126670910248,
+        "recall": 0.6525670498084292,
+        "f1": 0.7240470454867507,
+        "benignMasked": 0.02149734578070657,
+        "p50": 76.9675419999985,
+        "p95": 348.0411670000176,
+        "labels": {
+          "medical_record_number": {
+            "covered": 52,
+            "total": 52
+          },
+          "certificate_license_number": {
+            "covered": 24,
+            "total": 24
+          },
+          "race_ethnicity": {
+            "covered": 5,
+            "total": 32
+          },
+          "blood_type": {
+            "covered": 0,
+            "total": 40
+          },
+          "ssn": {
+            "covered": 37,
+            "total": 38
+          },
+          "account_number": {
+            "covered": 74,
+            "total": 75
+          },
+          "phone_number": {
+            "covered": 124,
+            "total": 124
+          },
+          "country": {
+            "covered": 13,
+            "total": 117
+          },
+          "bank_routing_number": {
+            "covered": 30,
+            "total": 30
+          },
+          "biometric_identifier": {
+            "covered": 70,
+            "total": 70
+          },
+          "company_name": {
+            "covered": 47,
+            "total": 266
+          },
+          "credit_debit_card": {
+            "covered": 74,
+            "total": 74
+          },
+          "date": {
+            "covered": 23,
+            "total": 371
+          },
+          "cvv": {
+            "covered": 23,
+            "total": 28
+          },
+          "street_address": {
+            "covered": 96,
+            "total": 109
+          },
+          "url": {
+            "covered": 144,
+            "total": 199
+          },
+          "email": {
+            "covered": 212,
+            "total": 215
+          },
+          "password": {
+            "covered": 42,
+            "total": 43
+          },
+          "first_name": {
+            "covered": 397,
+            "total": 449
+          },
+          "county": {
+            "covered": 41,
+            "total": 99
+          },
+          "occupation": {
+            "covered": 6,
+            "total": 205
+          },
+          "education_level": {
+            "covered": 0,
+            "total": 53
+          },
+          "state": {
+            "covered": 53,
+            "total": 126
+          },
+          "city": {
+            "covered": 53,
+            "total": 90
+          },
+          "postcode": {
+            "covered": 41,
+            "total": 43
+          },
+          "time": {
+            "covered": 0,
+            "total": 142
+          },
+          "mac_address": {
+            "covered": 23,
+            "total": 25
+          },
+          "last_name": {
+            "covered": 281,
+            "total": 300
+          },
+          "political_view": {
+            "covered": 3,
+            "total": 45
+          },
+          "vehicle_identifier": {
+            "covered": 24,
+            "total": 24
+          },
+          "license_plate": {
+            "covered": 24,
+            "total": 24
+          },
+          "customer_id": {
+            "covered": 57,
+            "total": 57
+          },
+          "employment_status": {
+            "covered": 1,
+            "total": 53
+          },
+          "religious_belief": {
+            "covered": 14,
+            "total": 22
+          },
+          "gender": {
+            "covered": 1,
+            "total": 36
+          },
+          "user_name": {
+            "covered": 55,
+            "total": 78
+          },
+          "ipv4": {
+            "covered": 24,
+            "total": 25
+          },
+          "ipv6": {
+            "covered": 17,
+            "total": 17
+          },
+          "api_key": {
+            "covered": 21,
+            "total": 21
+          },
+          "employee_id": {
+            "covered": 55,
+            "total": 57
+          },
+          "health_plan_beneficiary_number": {
+            "covered": 50,
+            "total": 50
+          },
+          "age": {
+            "covered": 6,
+            "total": 42
+          },
+          "sexuality": {
+            "covered": 0,
+            "total": 14
+          },
+          "date_of_birth": {
+            "covered": 61,
+            "total": 63
+          },
+          "http_cookie": {
+            "covered": 0,
+            "total": 12
+          },
+          "coordinate": {
+            "covered": 30,
+            "total": 41
+          },
+          "date_time": {
+            "covered": 0,
+            "total": 43
+          },
+          "device_identifier": {
+            "covered": 18,
+            "total": 18
+          },
+          "fax_number": {
+            "covered": 31,
+            "total": 31
+          },
+          "swift_bic": {
+            "covered": 22,
+            "total": 22
+          },
+          "pin": {
+            "covered": 27,
+            "total": 33
+          },
+          "tax_id": {
+            "covered": 8,
+            "total": 8
+          },
+          "language": {
+            "covered": 1,
+            "total": 32
+          },
+          "unique_id": {
+            "covered": 11,
+            "total": 12
+          }
+        }
+      },
+      "parser": {
+        "rows": 500,
+        "positiveRows": 500,
+        "positiveRowsCovered": 0,
+        "clean": 0,
+        "falseAlarms": 0,
+        "covered": 302,
+        "total": 4319,
+        "precision": 0.9627840909090909,
+        "recall": 0.11541932737335037,
+        "f1": 0.2061278795712005,
+        "benignMasked": 0.0006394532918420892,
+        "p50": 0.026583000000016455,
+        "p95": 0.0902499999999975,
+        "labels": {
+          "medical_record_number": {
+            "covered": 0,
+            "total": 52
+          },
+          "certificate_license_number": {
+            "covered": 0,
+            "total": 24
+          },
+          "race_ethnicity": {
+            "covered": 0,
+            "total": 32
+          },
+          "blood_type": {
+            "covered": 0,
+            "total": 40
+          },
+          "ssn": {
+            "covered": 0,
+            "total": 38
+          },
+          "account_number": {
+            "covered": 0,
+            "total": 75
+          },
+          "phone_number": {
+            "covered": 0,
+            "total": 124
+          },
+          "country": {
+            "covered": 0,
+            "total": 117
+          },
+          "bank_routing_number": {
+            "covered": 0,
+            "total": 30
+          },
+          "biometric_identifier": {
+            "covered": 0,
+            "total": 70
+          },
+          "company_name": {
+            "covered": 0,
+            "total": 266
+          },
+          "credit_debit_card": {
+            "covered": 0,
+            "total": 74
+          },
+          "date": {
+            "covered": 1,
+            "total": 371
+          },
+          "cvv": {
+            "covered": 0,
+            "total": 28
+          },
+          "street_address": {
+            "covered": 0,
+            "total": 109
+          },
+          "url": {
+            "covered": 0,
+            "total": 199
+          },
+          "email": {
+            "covered": 215,
+            "total": 215
+          },
+          "password": {
+            "covered": 30,
+            "total": 43
+          },
+          "first_name": {
+            "covered": 0,
+            "total": 449
+          },
+          "county": {
+            "covered": 0,
+            "total": 99
+          },
+          "occupation": {
+            "covered": 0,
+            "total": 205
+          },
+          "education_level": {
+            "covered": 0,
+            "total": 53
+          },
+          "state": {
+            "covered": 0,
+            "total": 126
+          },
+          "city": {
+            "covered": 0,
+            "total": 90
+          },
+          "postcode": {
+            "covered": 0,
+            "total": 43
+          },
+          "time": {
+            "covered": 0,
+            "total": 142
+          },
+          "mac_address": {
+            "covered": 0,
+            "total": 25
+          },
+          "last_name": {
+            "covered": 0,
+            "total": 300
+          },
+          "political_view": {
+            "covered": 0,
+            "total": 45
+          },
+          "vehicle_identifier": {
+            "covered": 0,
+            "total": 24
+          },
+          "license_plate": {
+            "covered": 0,
+            "total": 24
+          },
+          "customer_id": {
+            "covered": 0,
+            "total": 57
+          },
+          "employment_status": {
+            "covered": 0,
+            "total": 53
+          },
+          "religious_belief": {
+            "covered": 0,
+            "total": 22
+          },
+          "gender": {
+            "covered": 0,
+            "total": 36
+          },
+          "user_name": {
+            "covered": 0,
+            "total": 78
+          },
+          "ipv4": {
+            "covered": 0,
+            "total": 25
+          },
+          "ipv6": {
+            "covered": 0,
+            "total": 17
+          },
+          "api_key": {
+            "covered": 17,
+            "total": 21
+          },
+          "employee_id": {
+            "covered": 0,
+            "total": 57
+          },
+          "health_plan_beneficiary_number": {
+            "covered": 0,
+            "total": 50
+          },
+          "age": {
+            "covered": 0,
+            "total": 42
+          },
+          "sexuality": {
+            "covered": 0,
+            "total": 14
+          },
+          "date_of_birth": {
+            "covered": 0,
+            "total": 63
+          },
+          "http_cookie": {
+            "covered": 10,
+            "total": 12
+          },
+          "coordinate": {
+            "covered": 0,
+            "total": 41
+          },
+          "date_time": {
+            "covered": 0,
+            "total": 43
+          },
+          "device_identifier": {
+            "covered": 0,
+            "total": 18
+          },
+          "fax_number": {
+            "covered": 0,
+            "total": 31
+          },
+          "swift_bic": {
+            "covered": 0,
+            "total": 22
+          },
+          "pin": {
+            "covered": 29,
+            "total": 33
+          },
+          "tax_id": {
+            "covered": 0,
+            "total": 8
+          },
+          "language": {
+            "covered": 0,
+            "total": 32
+          },
+          "unique_id": {
+            "covered": 0,
+            "total": 12
+          }
+        }
+      },
+      "v2": {
+        "rows": 500,
+        "positiveRows": 500,
+        "positiveRowsCovered": 110,
+        "clean": 0,
+        "falseAlarms": 0,
+        "covered": 3210,
+        "total": 4319,
+        "precision": 0.8808474784531939,
+        "recall": 0.8545083014048531,
+        "f1": 0.8674780023164554,
+        "benignMasked": 0.016567209713832447,
+        "p50": 7.576457999999548,
+        "p95": 27.519916999999623,
+        "labels": {
+          "medical_record_number": {
+            "covered": 52,
+            "total": 52
+          },
+          "certificate_license_number": {
+            "covered": 24,
+            "total": 24
+          },
+          "race_ethnicity": {
+            "covered": 9,
+            "total": 32
+          },
+          "blood_type": {
+            "covered": 23,
+            "total": 40
+          },
+          "ssn": {
+            "covered": 38,
+            "total": 38
+          },
+          "account_number": {
+            "covered": 74,
+            "total": 75
+          },
+          "phone_number": {
+            "covered": 124,
+            "total": 124
+          },
+          "country": {
+            "covered": 106,
+            "total": 117
+          },
+          "bank_routing_number": {
+            "covered": 30,
+            "total": 30
+          },
+          "biometric_identifier": {
+            "covered": 70,
+            "total": 70
+          },
+          "company_name": {
+            "covered": 188,
+            "total": 266
+          },
+          "credit_debit_card": {
+            "covered": 74,
+            "total": 74
+          },
+          "date": {
+            "covered": 359,
+            "total": 371
+          },
+          "cvv": {
+            "covered": 23,
+            "total": 28
+          },
+          "street_address": {
+            "covered": 102,
+            "total": 109
+          },
+          "url": {
+            "covered": 0,
+            "total": 199
+          },
+          "email": {
+            "covered": 215,
+            "total": 215
+          },
+          "password": {
+            "covered": 43,
+            "total": 43
+          },
+          "first_name": {
+            "covered": 344,
+            "total": 449
+          },
+          "county": {
+            "covered": 92,
+            "total": 99
+          },
+          "occupation": {
+            "covered": 17,
+            "total": 205
+          },
+          "education_level": {
+            "covered": 2,
+            "total": 53
+          },
+          "state": {
+            "covered": 116,
+            "total": 126
+          },
+          "city": {
+            "covered": 86,
+            "total": 90
+          },
+          "postcode": {
+            "covered": 42,
+            "total": 43
+          },
+          "time": {
+            "covered": 6,
+            "total": 142
+          },
+          "mac_address": {
+            "covered": 0,
+            "total": 25
+          },
+          "last_name": {
+            "covered": 261,
+            "total": 300
+          },
+          "political_view": {
+            "covered": 20,
+            "total": 45
+          },
+          "vehicle_identifier": {
+            "covered": 24,
+            "total": 24
+          },
+          "license_plate": {
+            "covered": 23,
+            "total": 24
+          },
+          "customer_id": {
+            "covered": 57,
+            "total": 57
+          },
+          "employment_status": {
+            "covered": 39,
+            "total": 53
+          },
+          "religious_belief": {
+            "covered": 16,
+            "total": 22
+          },
+          "gender": {
+            "covered": 17,
+            "total": 36
+          },
+          "user_name": {
+            "covered": 55,
+            "total": 78
+          },
+          "ipv4": {
+            "covered": 25,
+            "total": 25
+          },
+          "ipv6": {
+            "covered": 0,
+            "total": 17
+          },
+          "api_key": {
+            "covered": 21,
+            "total": 21
+          },
+          "employee_id": {
+            "covered": 57,
+            "total": 57
+          },
+          "health_plan_beneficiary_number": {
+            "covered": 50,
+            "total": 50
+          },
+          "age": {
+            "covered": 22,
+            "total": 42
+          },
+          "sexuality": {
+            "covered": 1,
+            "total": 14
+          },
+          "date_of_birth": {
+            "covered": 63,
+            "total": 63
+          },
+          "http_cookie": {
+            "covered": 10,
+            "total": 12
+          },
+          "coordinate": {
+            "covered": 38,
+            "total": 41
+          },
+          "date_time": {
+            "covered": 0,
+            "total": 43
+          },
+          "device_identifier": {
+            "covered": 18,
+            "total": 18
+          },
+          "fax_number": {
+            "covered": 31,
+            "total": 31
+          },
+          "swift_bic": {
+            "covered": 22,
+            "total": 22
+          },
+          "pin": {
+            "covered": 33,
+            "total": 33
+          },
+          "tax_id": {
+            "covered": 8,
+            "total": 8
+          },
+          "language": {
+            "covered": 30,
+            "total": 32
+          },
+          "unique_id": {
+            "covered": 10,
+            "total": 12
+          }
+        }
+      }
+    },
+    "screenleak": {
+      "rules": {
+        "rows": 51,
+        "positiveRows": 47,
+        "positiveRowsCovered": 3,
+        "clean": 4,
+        "falseAlarms": 0,
+        "covered": 3,
+        "total": 63,
+        "precision": 1,
+        "recall": 0.0811623246492986,
+        "f1": 0.15013901760889714,
+        "benignMasked": 0,
+        "p50": 0.0012909999999806132,
+        "p95": 0.0030000000000143245,
+        "labels": {
+          "private_person": {
+            "covered": 0,
+            "total": 14
+          },
+          "private_email": {
+            "covered": 3,
+            "total": 3
+          },
+          "private_phone": {
+            "covered": 0,
+            "total": 3
+          },
+          "private_address": {
+            "covered": 0,
+            "total": 3
+          },
+          "private_url": {
+            "covered": 0,
+            "total": 3
+          },
+          "private_company": {
+            "covered": 0,
+            "total": 4
+          },
+          "private_repo": {
+            "covered": 0,
+            "total": 4
+          },
+          "private_handle": {
+            "covered": 0,
+            "total": 4
+          },
+          "private_channel": {
+            "covered": 0,
+            "total": 3
+          },
+          "private_id": {
+            "covered": 0,
+            "total": 11
+          },
+          "secret": {
+            "covered": 0,
+            "total": 3
+          },
+          "private_date": {
+            "covered": 0,
+            "total": 4
+          },
+          "private_sensitive": {
+            "covered": 0,
+            "total": 4
+          }
+        }
+      },
+      "v1": {
+        "rows": 51,
+        "positiveRows": 47,
+        "positiveRowsCovered": 21,
+        "clean": 4,
+        "falseAlarms": 2,
+        "covered": 31,
+        "total": 63,
+        "precision": 0.83645443196005,
+        "recall": 0.6713426853707415,
+        "f1": 0.7448582545858811,
+        "benignMasked": 0.18985507246376812,
+        "p50": 0.07654199999979028,
+        "p95": 0.21391700000003766,
+        "labels": {
+          "private_person": {
+            "covered": 7,
+            "total": 14
+          },
+          "private_email": {
+            "covered": 2,
+            "total": 3
+          },
+          "private_phone": {
+            "covered": 2,
+            "total": 3
+          },
+          "private_address": {
+            "covered": 2,
+            "total": 3
+          },
+          "private_url": {
+            "covered": 0,
+            "total": 3
+          },
+          "private_company": {
+            "covered": 2,
+            "total": 4
+          },
+          "private_repo": {
+            "covered": 3,
+            "total": 4
+          },
+          "private_handle": {
+            "covered": 0,
+            "total": 4
+          },
+          "private_channel": {
+            "covered": 0,
+            "total": 3
+          },
+          "private_id": {
+            "covered": 7,
+            "total": 11
+          },
+          "secret": {
+            "covered": 2,
+            "total": 3
+          },
+          "private_date": {
+            "covered": 4,
+            "total": 4
+          },
+          "private_sensitive": {
+            "covered": 0,
+            "total": 4
+          }
+        }
+      },
+      "nano": {
+        "rows": 51,
+        "positiveRows": 47,
+        "positiveRowsCovered": 30,
+        "clean": 4,
+        "falseAlarms": 3,
+        "covered": 42,
+        "total": 63,
+        "precision": 0.9101516919486581,
+        "recall": 0.781563126252505,
+        "f1": 0.8409703504043127,
+        "benignMasked": 0.11159420289855072,
+        "p50": 7.2910419999971054,
+        "p95": 14.377999999996973,
+        "labels": {
+          "private_person": {
+            "covered": 12,
+            "total": 14
+          },
+          "private_email": {
+            "covered": 3,
+            "total": 3
+          },
+          "private_phone": {
+            "covered": 2,
+            "total": 3
+          },
+          "private_address": {
+            "covered": 3,
+            "total": 3
+          },
+          "private_url": {
+            "covered": 3,
+            "total": 3
+          },
+          "private_company": {
+            "covered": 0,
+            "total": 4
+          },
+          "private_repo": {
+            "covered": 2,
+            "total": 4
+          },
+          "private_handle": {
+            "covered": 4,
+            "total": 4
+          },
+          "private_channel": {
+            "covered": 0,
+            "total": 3
+          },
+          "private_id": {
+            "covered": 8,
+            "total": 11
+          },
+          "secret": {
+            "covered": 3,
+            "total": 3
+          },
+          "private_date": {
+            "covered": 2,
+            "total": 4
+          },
+          "private_sensitive": {
+            "covered": 0,
+            "total": 4
+          }
+        }
+      },
+      "parser": {
+        "rows": 51,
+        "positiveRows": 47,
+        "positiveRowsCovered": 3,
+        "clean": 4,
+        "falseAlarms": 0,
+        "covered": 3,
+        "total": 63,
+        "precision": 1,
+        "recall": 0.0811623246492986,
+        "f1": 0.15013901760889714,
+        "benignMasked": 0,
+        "p50": 0.003208000000000766,
+        "p95": 0.005708999999995967,
+        "labels": {
+          "private_person": {
+            "covered": 0,
+            "total": 14
+          },
+          "private_email": {
+            "covered": 3,
+            "total": 3
+          },
+          "private_phone": {
+            "covered": 0,
+            "total": 3
+          },
+          "private_address": {
+            "covered": 0,
+            "total": 3
+          },
+          "private_url": {
+            "covered": 0,
+            "total": 3
+          },
+          "private_company": {
+            "covered": 0,
+            "total": 4
+          },
+          "private_repo": {
+            "covered": 0,
+            "total": 4
+          },
+          "private_handle": {
+            "covered": 0,
+            "total": 4
+          },
+          "private_channel": {
+            "covered": 0,
+            "total": 3
+          },
+          "private_id": {
+            "covered": 0,
+            "total": 11
+          },
+          "secret": {
+            "covered": 0,
+            "total": 3
+          },
+          "private_date": {
+            "covered": 0,
+            "total": 4
+          },
+          "private_sensitive": {
+            "covered": 0,
+            "total": 4
+          }
+        }
+      },
+      "v2": {
+        "rows": 51,
+        "positiveRows": 47,
+        "positiveRowsCovered": 16,
+        "clean": 4,
+        "falseAlarms": 3,
+        "covered": 29,
+        "total": 63,
+        "precision": 0.8165760869565217,
+        "recall": 0.6022044088176353,
+        "f1": 0.6931949250288351,
+        "benignMasked": 0.1956521739130435,
+        "p50": 0.339125000000422,
+        "p95": 0.7605000000003201,
+        "labels": {
+          "private_person": {
+            "covered": 7,
+            "total": 14
+          },
+          "private_email": {
+            "covered": 3,
+            "total": 3
+          },
+          "private_phone": {
+            "covered": 2,
+            "total": 3
+          },
+          "private_address": {
+            "covered": 0,
+            "total": 3
+          },
+          "private_url": {
+            "covered": 0,
+            "total": 3
+          },
+          "private_company": {
+            "covered": 1,
+            "total": 4
+          },
+          "private_repo": {
+            "covered": 0,
+            "total": 4
+          },
+          "private_handle": {
+            "covered": 0,
+            "total": 4
+          },
+          "private_channel": {
+            "covered": 0,
+            "total": 3
+          },
+          "private_id": {
+            "covered": 10,
+            "total": 11
+          },
+          "secret": {
+            "covered": 2,
+            "total": 3
+          },
+          "private_date": {
+            "covered": 4,
+            "total": 4
+          },
+          "private_sensitive": {
+            "covered": 0,
+            "total": 4
+          }
+        }
+      }
+    }
+  },
+  "nano": {
+    "packageVersion": "1.7.3",
+    "modelVersion": "1.1.0",
+    "size": "nano",
+    "variant": "q4",
+    "engine": "builtin",
+    "modelUrl": "https://huggingface.co/newmean-ai/pii-nano/resolve/v1.1.0/",
+    "files": {
+      "model": {
+        "path": "onnx/model_q4.onnx",
+        "bytes": 2602752,
+        "sha256": "24b87d9933a0cbdb42b201b44488ad297f3d7fda000731c6683913d8e9af1360"
+      },
+      "tokenizer": {
+        "path": "tokenizer.web.json",
+        "bytes": 810589,
+        "sha256": "11838f41d00124e43170c8f4e6d025ac5ea301ffee40bc0508b1a412c4fbf11d"
+      }
+    },
+    "verified": true,
+    "lists": {
+      "allow": 0,
+      "block": 0,
+      "id": null
+    }
+  },
+  "v2": {
+    "hash": "c8c1a26709c330a7a4ff7a15430c0d0b264a486292e7faa5f18e88ffe84e7e10",
+    "bytes": 387196,
+    "threshold": 0.3
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "blurrr-tiny",
+  "private": true,
+  "dependencies": {
+    "@newmean-ai/pii": "1.7.3"
+  }
+}

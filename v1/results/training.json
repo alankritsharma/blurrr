@@ -1,0 +1,10 @@
+{
+  "train_candidates": 96474,
+  "dev_candidates": 11065,
+  "features": 71,
+  "threshold": 0.16,
+  "dev_candidate_f2": 0.9782127031019202,
+  "fit_seconds": 2.8507332080043852,
+  "bytes": 171904,
+  "max_export_error": 1.1102230246251565e-16
+}
