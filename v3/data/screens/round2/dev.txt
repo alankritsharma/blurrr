@@ -1,0 +1,49 @@
+=== error-tracker | en | hard
+Request context
+Client IP    {{ip}}
+Server       {{~local_ip}}
+Token        {{bearer:jwt}}
+Release      {{~version4}}
+
+=== error-tracker | en | hard
+Uncaught PEM parse error
+Input was:
+{{private_key}}
+Seen {{~num}} times since {{~date}}
+
+=== parcel-tracking | en | mixed
+Customs form
+Sender ID        {{gov_id:passport}}
+Customer number  {{customer_id}}
+Contents         Books, {{~num}} kg
+Tariff code      {{~id}}
+
+=== parcel-tracking | de | mixed
+Fahrzeug vor Ort
+Lieferwagen {{license_plate}}
+Fahrerin {{person:first}}, Ankunft {{~time}}
+Sendung {{~ticket}}
+
+=== parcel-tracking | en | clean
+Depot {{~num}}
+Scanner firmware {{~version4}}
+Dock door {{~digit}}
+Pallet label {{~id}}
+
+=== social-admin | en | mixed
+Age check
+{{username}} says they were born on {{birthdate}}
+Appeal {{~ticket}}
+Approve    Decline
+
+=== social-admin | en | hard
+Invite a moderator
+https://{{~host}}/mod/join?t={{link}}
+Expires {{~date}}. {{~digit}} invites left.
+
+=== video-call | en | mixed
+Connection details
+Your address    {{ip}}
+Relay           {{~local_ip}}
+Codec           opus
+Latency         {{~duration}}

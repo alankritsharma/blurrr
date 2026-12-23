@@ -1,0 +1,10 @@
+Upload complete
+{{person}} sent you a file
+{{otp:six}} is your one-time passcode
+Remember this password?   Not now   Yes
+🔕 Notifications paused until {{~time}}
+Overview   Members   Billing   Support
+Autofill as {{email}}
+Verbindung wiederhergestellt
+Anruf von {{person}}
+Screen recording has started

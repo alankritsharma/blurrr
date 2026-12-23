@@ -7,7 +7,9 @@ import { candidates, assemble } from "../v2/tiny-v2.mjs";
 
 const splits = ["train", "dev", "test"];
 const read = path => readFileSync(path, "utf8").trim().split("\n").map(JSON.parse);
+const rounds = { splits: "", round2: "-round2" };
 const data = Object.fromEntries(splits.map(split => [split, read(`v3/data/${split}.jsonl`)]));
+const extra = Object.fromEntries(splits.map(split => [split, read(`v3/data/${split}-round2.jsonl`)]));
 const critical = new Set(["password", "api_key", "otp", "cookie", "link", "bearer", "connection"]);
 
 // Each labeled slice must look like its label. A shifted offset breaks these quickly.
@@ -25,8 +27,12 @@ const shapes = {
   link: /^[\w%-]{16,}$/,
   connection: /^[^\s@:/]{6,}$/,
   birthdate: /\d{4}/,
-  gov_id: /^[A-Z\d][A-Z\d -]{7,}$/,
+  gov_id: /^[A-Z\d][A-Z\d /-]{7,}$/,
   password: /^\S(?:.*\S)?$/u,
+  private_key: /^[\w+/]{64}(?:\n|\\n)(?:[\w+/]{64}(?:\n|\\n))*[\w+/]{20,}={0,2}$/,
+  ip: /^(?:192\.0\.2|198\.51\.100|203\.0\.113)\.\d{1,3}$|^2001:db8:[\da-f:]+$/,
+  customer_id: /^[A-Z\d][A-Z\d-]{7,}$/,
+  license_plate: /^[A-Z\d]{1,7}[ -][A-Z\d]{1,4}(?: \d{1,4})?$|^\d[A-Z]{3}\d{3}$/,
 };
 const reserved = /@(?:[\w-]+\.)*(?:example\.(?:com|org|net)|example|test)$/i;
 const luhn = value => [...value].reverse().reduce((sum, digit, i) => {
@@ -36,8 +42,9 @@ const luhn = value => [...value].reverse().reduce((sum, digit, i) => {
 const iban = value => [...(value.slice(4) + value.slice(0, 4))].map(c => parseInt(c, 36)).join("")
   .match(/\d{1,7}/g).reduce((rest, part) => Number(BigInt(rest + part) % 97n).toString(), "") === "1";
 
-const report = { splits: {} };
+const report = { splits: {}, round2: {} };
 const failures = [];
+const labelOf = new Map();
 const owner = { app: new Map(), screen: new Map(), text: new Map(), value: new Map() };
 function claim(kind, key, split) {
   const before = owner[kind].get(key);
@@ -45,9 +52,13 @@ function claim(kind, key, split) {
   owner[kind].set(key, split);
 }
 
-for (const split of splits) {
-  const labels = {}, langs = {}, lengths = [], uncovered = {};
-  for (const { id, lang, app, screen, text, spans } of data[split]) try {
+for (const [round, suffix] of Object.entries(rounds)) for (const split of splits) {
+  const rows = suffix ? extra[split] : data[split];
+  const labels = {}, langs = {}, lengths = [], uncovered = {}, kinds = {};
+  for (const { id, lang, app, screen, text, spans, part, noise } of rows) try {
+    if (part) kinds[noise ?? part] = (kinds[noise ?? part] ?? 0) + 1;
+    // One value may be shortened here, so it alone need not match its full shape.
+    let shortened = noise === "cut-off" || noise === "typing" ? 1 : 0;
     assert(!text.includes("{{"), id + " has an unfilled slot");
     assert.equal(text, text.trim(), id);
     assert(!owner.text.has(text.toLowerCase()), id + " duplicates another row");
@@ -58,12 +69,17 @@ for (const split of splits) {
     for (const { label, start, end } of spans) {
       const value = text.slice(start, end);
       assert(start >= last && end > start && end <= text.length, id + " has bad offsets");
-      assert.match(value, shapes[label] ?? assert.fail(label), id + " " + label);
-      if (label === "email") assert.match(value, reserved, id);
+      assert.equal(value, value.trim(), id + " labels loose whitespace");
+      const complete = (shapes[label] ?? assert.fail(label)).test(value) && (label !== "email" || reserved.test(value));
+      assert(complete || shortened-- > 0, `${id} ${label}: ${value}`);
       const digits = value.replace(/[ -]/g, "");
       if (label === "finance" && /^\d{15,16}$/.test(digits)) assert(!luhn(digits), id + " passes the card checksum");
       if (label === "finance" && /^[A-Z]{2}\d{2}/.test(digits)) assert(!iban(digits), id + " passes the IBAN checksum");
-      if (value.length > 8) claim("value", value.toLowerCase(), split);
+      // A shortened value such as `eyJhbGciOi…` is a common prefix, so only whole values are compared.
+      if (value.length > 8 && complete && !/^(?:…|\.{3})/.test(text.slice(end))) {
+        claim("value", value.toLowerCase(), split);
+        labelOf.set(value.toLowerCase(), label);
+      }
       visible += text.slice(last, start) + "\u0000";
       last = end;
       labels[label] = (labels[label] ?? 0) + 1;
@@ -91,9 +107,9 @@ for (const split of splits) {
     failures.push(error.message.split("\n")[0] + " · " + JSON.stringify(error.actual ?? "").slice(0, 160));
   }
   lengths.sort((a, b) => a - b);
-  const rows = data[split];
-  report.splits[split] = {
-    sha256: createHash("sha256").update(readFileSync(`v3/data/${split}.jsonl`)).digest("hex"),
+  report[round][split] = {
+    sha256: createHash("sha256").update(readFileSync(`v3/data/${split}${suffix}.jsonl`)).digest("hex"),
+    ...(suffix && { kinds }),
     rows: rows.length, clean: rows.filter(r => !r.spans.length).length, langs,
     apps: new Set(rows.map(r => r.app)).size, screens: new Set(rows.map(r => r.screen)).size,
     medianLength: lengths[lengths.length >> 1], p95Length: lengths[Math.floor(lengths.length * 0.95)],
@@ -108,6 +124,17 @@ if (failures.length) {
   assert.fail(failures.length + " rows failed");
 }
 
+// Each lookalike pair shows one value twice: labeled in the first row and unlabeled in the second.
+for (const split of splits) {
+  const pairs = Map.groupBy(extra[split].filter(row => row.pair), row => row.pair);
+  for (const [id, [secret, harmless, ...others]] of pairs) {
+    assert(!others.length && secret.spans.length === 1 && !harmless.spans.length, id);
+    const { start, end } = secret.spans[0];
+    assert(harmless.text.includes(secret.text.slice(start, end)), id + " does not share its value");
+  }
+  report.round2[split].pairs = pairs.size;
+}
+
 // The evaluation files must stay independent of this training data.
 const held = ["v1/data/test", "v2/data/test", "v2/data/dev", "v2/data/nemotron-fresh", "v2/data/documents-dev",
               "shared/data/nemotron", "shared/data/screenleak"].flatMap(name => read(name + ".jsonl"));
@@ -115,20 +142,24 @@ const heldText = held.map(row => (row.text ?? row.window).toLowerCase());
 const known = new Set(heldText);
 const blob = heldText.join("\n");
 report.overlapWithEvaluation = {
-  identicalRows: data.train.filter(r => known.has(r.text.toLowerCase())).length,
+  identicalRows: [...data.train, ...extra.train].filter(r => known.has(r.text.toLowerCase())).length,
   sharedPrivateValues: [...owner.value].filter(([value, split]) => split === "train" && blob.includes(value)).map(([v]) => v),
 };
 assert.equal(report.overlapWithEvaluation.identicalRows, 0);
-// Reserved phone numbers are scarce and a lone surname can match a company. No secret, email or full name may recur.
-assert(report.overlapWithEvaluation.sharedPrivateValues.every(value => shapes.phone.test(value) || /^\p{L}+$/u.test(value)));
+// Reserved phone numbers are scarce, birth dates repeat by chance, and a lone surname can match a company.
+// No secret, email, address or full name may recur.
+assert(report.overlapWithEvaluation.sharedPrivateValues.every(value =>
+  ["phone", "birthdate"].includes(labelOf.get(value)) || labelOf.get(value) === "person" && !value.includes(" ")));
 
 // Screens written for different splits should not be paraphrases of each other.
-const screens = readdirSync("v3/data/screens").flatMap(file => {
+const files = ["", "round2/"].flatMap(folder => readdirSync("v3/data/screens/" + folder)
+  .filter(name => name.endsWith(".txt")).map(name => folder + name));
+const screens = files.flatMap(file => {
   const body = readFileSync("v3/data/screens/" + file, "utf8");
   return body.split(/^=== (?=\S+ \| (?:en|de) \| )/m).slice(1).map(part => {
     const [head, ...lines] = part.split("\n");
     const words = lines.join(" ").replace(/\{\{.*?\}\}/g, " ").toLowerCase().match(/\p{L}{3,}/gu) ?? [];
-    return { split: file.match(/^[a-z]+/)[0], head, words: new Set(words) };
+    return { split: file.match(/(train|dev|test)[^/]*$/)[1], head, words: new Set(words) };
   });
 });
 const pairs = [];
@@ -165,7 +196,7 @@ function variety(rows) {
            contextWordsSeen10Times: [...words.values()].filter(n => n >= 10).length,
            distinctNames: names.size, multiwordPasswords: phrases, multilineRows: multiline };
 }
-report.variety = { v2First10000: variety(read("v2/data/train.jsonl").slice(0, 10000)), v3: variety(data.train) };
+report.variety = { v2First10000: variety(read("v2/data/train.jsonl").slice(0, 10000)), v3: variety(data.train), v3WithRound2: variety([...data.train, ...extra.train]) };
 writeFileSync("v3/data/stats.json", JSON.stringify(report, null, 2) + "\n");
 console.log(JSON.stringify(report, null, 1));
 console.log("All checks passed");

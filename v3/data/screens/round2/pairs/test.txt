@@ -1,0 +1,71 @@
+=== password-manager | en | password:phrase
+hide: Master password: {{value}}
+hide: Generated {{value}}
+hide: Password copied: {{value}}
+show: Vault name: {{value}}
+show: Note title: {{value}}
+show: Folder "{{value}}"
+
+=== password-manager | en | otp:six
+hide: One-time code {{value}}
+hide: Next code: {{value}}
+hide: PIN for this vault: {{value}}
+show: {{value}} breached sites checked
+show: Item number {{value}}
+show: App build {{value}}
+
+=== ci-pipeline | en | api_key:hex40
+hide: DEPLOY_TOKEN={{value}}
+hide: --token {{value}}
+hide: npm auth token: {{value}}
+show: Checking out {{value}}
+show: Cache key: linux-{{value}}
+show: Merged as {{value}}
+
+=== hr-portal | en | birthdate
+hide: Date of birth  {{value}}
+hide: Employee born {{value}}
+hide: Birthday on file: {{value}}
+show: Company founded {{value}}
+show: Office opened {{value}}
+show: Building completed {{value}}
+
+=== hr-portal | en | person:last
+hide: Ms {{value}} starts on Monday
+hide: Surname  {{value}}
+hide: Reports to Mr {{value}}
+show: Training by {{value}} Consulting
+show: The {{value}} Building, floor {{~digit}}
+show: Pension provider: {{value}} Life
+
+=== travel-booking | en | customer_id
+hide: Loyalty account {{value}}
+hide: Customer number: {{value}}
+hide: Your member ID is {{value}}
+show: Brochure {{value}}
+show: Aircraft part {{value}}
+show: Tour code {{value}}
+
+=== travel-booking | de | otp:four
+hide: PIN für den Schlüsselkasten: {{value}}
+hide: Türcode {{value}}
+hide: Ihr Zimmercode ist {{value}}
+show: Bus {{value}}
+show: Seit {{value}} Tagen geöffnet
+show: Prospekt {{value}}
+
+=== router-admin | en | password:word
+hide: Admin password: {{value}}
+hide: Wi-Fi key {{value}}
+hide: Current password is {{value}}
+show: Device name: {{value}}
+show: Blocked site keyword: {{value}}
+show: Profile {{value}}
+
+=== api-client | en | api_key:uuid
+hide: Authorization: ApiKey {{value}}
+hide: secret = {{value}}
+hide: access_token={{value}}
+show: Idempotency-Key: {{value}}
+show: GET /orders/{{value}}
+show: Correlation ID {{value}}

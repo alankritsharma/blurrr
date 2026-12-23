@@ -20,23 +20,23 @@ HEADER = re.compile(r"=== (\S+) \| (en|de) \| (plain|mixed|hard|clean)")
 SLOT = re.compile(r"\{\{(~?)([a-z_0-9]+)(?::([a-z0-9]+))?\}\}")
 GAP = re.compile(r"(?<=\S) {2,}(?=\S)")
 # Whitespace and line breaks carry meaning here, so these screens keep their layout.
-LITERAL = {"terminal", "code-editor", "ci-pipeline", "network-panel"}
+LITERAL = {"terminal", "code-editor", "ci-pipeline", "network-panel", "elements-panel", "log-viewer"}
 TECHNICAL = LITERAL | {"issue-tracker", "database-client", "error-tracker", "router-admin", "api-client"}
-CREDENTIAL = {"password", "api_key", "otp", "cookie", "link", "bearer", "connection"}
+CREDENTIAL = {"password", "api_key", "otp", "cookie", "link", "bearer", "connection", "private_key"}
 
 
 def units(text):
     return len(text.encode("utf-16-le")) // 2
 
 
-def read_screens(split):
+def read_screens(split, folder=ROOT / "screens", tag=""):
     screens, seen = [], Counter()
-    for path in sorted((ROOT / "screens").glob(split + "*.txt")):
+    for path in sorted(folder.glob(split + "*.txt")):
         for line in path.read_text().splitlines():
             if match := HEADER.fullmatch(line):
                 app, lang, difficulty = match.groups()
                 seen[app] += 1
-                screens.append(dict(id=f"{app}-{seen[app]:02d}", app=app, lang=lang, difficulty=difficulty, lines=[]))
+                screens.append(dict(id=f"{app}-{tag}{seen[app]:02d}", app=app, lang=lang, difficulty=difficulty, lines=[]))
             else:
                 screens[-1]["lines"].append(line)
     for screen in screens:
@@ -53,8 +53,7 @@ def needs_context(line):
     return bool(SLOT.search(line)) and len(re.findall(r"[^\W\d_]", SLOT.sub("", line))) < 3
 
 
-def layout(screen, rng):
-    """Crop to some neighbouring lines, then vary the spacing as different pages would."""
+def crop(screen, rng):
     lines = screen["lines"]
     start, stop = 0, len(lines)
     if rng.random() > 0.3:
@@ -63,7 +62,12 @@ def layout(screen, rng):
         stop = start + size
         while start and needs_context(lines[start]):
             start -= 1
-    lines = lines[start:stop]
+    return lines[start:stop]
+
+
+def layout(screen, rng):
+    """Crop to some neighbouring lines, then vary the spacing as different pages would."""
+    lines = crop(screen, rng)
     if screen["app"] in LITERAL:
         return "\n".join(lines).strip()
     gap = rng.choice(["   ", "   ", "\t", " ", ": ", "\n", " | "])
@@ -132,14 +136,18 @@ def generate(split, used):
     return rows
 
 
+def write(path, rows):
+    with path.open("w") as stream:
+        for row in rows:
+            spans = [{k: s[k] for k in ("label", "start", "end")} for s in row["spans"]]
+            stream.write(json.dumps({**row, "spans": spans}, ensure_ascii=False) + "\n")
+
+
 def main():
     used = {}
     for split in SPLITS:
         rows = generate(split, used)
-        with (ROOT / (split + ".jsonl")).open("w") as stream:
-            for row in rows:
-                spans = [{k: s[k] for k in ("label", "start", "end")} for s in row["spans"]]
-                stream.write(json.dumps({**row, "spans": spans}, ensure_ascii=False) + "\n")
+        write(ROOT / (split + ".jsonl"), rows)
         print(split, len(rows), "rows,", sum(not r["spans"] for r in rows), "clean,", len({r["screen"] for r in rows}), "screens")
 
 

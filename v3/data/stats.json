@@ -113,6 +113,173 @@
       }
     }
   },
+  "round2": {
+    "train": {
+      "sha256": "17a2d882d3950020cfa6c3bb8921c9a4c38434450f646c69e73f335556b33cdc",
+      "kinds": {
+        "new-screens": 2055,
+        "cut-off": 935,
+        "popup": 1043,
+        "typing": 542,
+        "glued": 225,
+        "lookalike": 1200
+      },
+      "rows": 6000,
+      "clean": 2112,
+      "langs": {
+        "de": 1384,
+        "en": 4616
+      },
+      "apps": 24,
+      "screens": 287,
+      "medianLength": 100,
+      "p95Length": 231,
+      "labels": {
+        "person": 1848,
+        "ip": 542,
+        "email": 512,
+        "password": 480,
+        "otp": 444,
+        "birthdate": 426,
+        "api_key": 364,
+        "gov_id": 343,
+        "phone": 341,
+        "connection": 301,
+        "link": 296,
+        "customer_id": 267,
+        "username": 252,
+        "address": 224,
+        "license_plate": 217,
+        "finance": 191,
+        "bearer": 181,
+        "cookie": 105,
+        "private_key": 93
+      },
+      "credentialSpans": 2171,
+      "v2CandidateMisses": {
+        "private_key": 69,
+        "ip": 107,
+        "person": 18,
+        "birthdate": 3,
+        "password": 11,
+        "api_key": 29,
+        "phone": 51,
+        "email": 7,
+        "address": 21,
+        "bearer": 7,
+        "cookie": 7
+      },
+      "pairs": 600
+    },
+    "dev": {
+      "sha256": "ceebc610b2a67135f267e1c61860b8a364da2b60cb61b1aa17ec68539128c0ee",
+      "kinds": {
+        "new-screens": 148,
+        "cut-off": 60,
+        "popup": 49,
+        "typing": 41,
+        "glued": 22,
+        "lookalike": 80
+      },
+      "rows": 400,
+      "clean": 140,
+      "langs": {
+        "en": 314,
+        "de": 86
+      },
+      "apps": 4,
+      "screens": 37,
+      "medianLength": 74,
+      "p95Length": 230,
+      "labels": {
+        "person": 102,
+        "otp": 38,
+        "username": 32,
+        "ip": 29,
+        "bearer": 25,
+        "api_key": 24,
+        "customer_id": 20,
+        "link": 19,
+        "gov_id": 19,
+        "phone": 18,
+        "birthdate": 17,
+        "address": 17,
+        "email": 16,
+        "license_plate": 14,
+        "password": 14,
+        "private_key": 12,
+        "cookie": 4,
+        "connection": 1
+      },
+      "credentialSpans": 125,
+      "v2CandidateMisses": {
+        "private_key": 6,
+        "ip": 7,
+        "person": 6,
+        "phone": 4,
+        "cookie": 2,
+        "email": 1,
+        "address": 1
+      },
+      "pairs": 40
+    },
+    "test": {
+      "sha256": "b2b2536265e84ecffab562a7c9754b840b991fbfb9dd45f4ce9f2ae561eb46b7",
+      "kinds": {
+        "new-screens": 254,
+        "popup": 109,
+        "glued": 50,
+        "typing": 77,
+        "cut-off": 110,
+        "lookalike": 200
+      },
+      "rows": 800,
+      "clean": 289,
+      "langs": {
+        "en": 638,
+        "de": 162
+      },
+      "apps": 6,
+      "screens": 72,
+      "medianLength": 85,
+      "p95Length": 239,
+      "labels": {
+        "person": 218,
+        "password": 100,
+        "birthdate": 93,
+        "ip": 72,
+        "gov_id": 72,
+        "otp": 56,
+        "api_key": 38,
+        "phone": 34,
+        "customer_id": 32,
+        "email": 32,
+        "private_key": 31,
+        "license_plate": 26,
+        "username": 25,
+        "address": 22,
+        "link": 20,
+        "bearer": 16,
+        "connection": 16,
+        "finance": 15,
+        "cookie": 6
+      },
+      "credentialSpans": 252,
+      "v2CandidateMisses": {
+        "private_key": 27,
+        "ip": 16,
+        "person": 11,
+        "phone": 3,
+        "birthdate": 1,
+        "api_key": 1,
+        "email": 1,
+        "password": 1,
+        "address": 1,
+        "cookie": 1
+      },
+      "pairs": 100
+    }
+  },
   "overlapWithEvaluation": {
     "identicalRows": 0,
     "sharedPrivateValues": [
@@ -125,17 +292,23 @@
       "+1 415 555 0119",
       "+1-415-555-0107",
       "212-555-0144",
-      "212-555-0164"
+      "212-555-0164",
+      "415-555-0184",
+      "1965-06-28",
+      "(415) 555-0143",
+      "212-555-0104",
+      "212-555-0",
+      "+1-415-555"
     ]
   },
   "screens": {
-    "total": 256,
+    "total": 355,
     "closestAcrossSplits": {
-      "score": 0.3888888888888889,
+      "score": 0.4,
       "cross": true,
       "pair": [
-        "test: api-client | en | hard [get https invoices headers]",
-        "train: network-panel | en | hard [copy fetch https api]"
+        "test: ci-pipeline | en | hard [run ssh agent bash]",
+        "train: terminal | en | hard [cat ssh begin openssh]"
       ]
     },
     "closestWithinSplit": {
@@ -163,6 +336,14 @@
       "distinctNames": 2594,
       "multiwordPasswords": 429,
       "multilineRows": 7386
+    },
+    "v3WithRound2": {
+      "rows": 16000,
+      "distinctLayoutsPer1000": 741,
+      "contextWordsSeen10Times": 1841,
+      "distinctNames": 3551,
+      "multiwordPasswords": 562,
+      "multilineRows": 11161
     }
   }
 }

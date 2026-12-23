@@ -1,0 +1,117 @@
+=== password-manager | en | hard
+SSH key: laptop
+Private key
+{{private_key}}
+Fingerprint  SHA256:{{~fingerprint}}
+Added {{~date}}
+
+=== password-manager | en | mixed
+Identity
+Full name          {{person}}
+Passport           {{gov_id:passport}}
+Birthday           {{birthdate}}
+Favourite: no
+
+=== password-manager | en | hard
+Database item
+postgres://owner:{{connection}}@{{~host}}:5432/{{~project}}
+Copied {{~num}} times
+Share    Archive
+
+=== ci-pipeline | en | hard
+Run ssh-agent bash
+-----BEGIN OPENSSH PRIVATE KEY-----
+{{private_key}}
+-----END OPENSSH PRIVATE KEY-----
+Identity added: deploy
+Job finished in {{~duration}}
+
+=== ci-pipeline | en | clean
+Runner {{~version4}}
+Listening on {{~local_ip}}:{{~port}}
+Key fingerprint SHA256:{{~fingerprint}}
+Secrets masked: {{~num}}
+
+=== ci-pipeline | en | mixed
+Deploy to {{ip}}
+Warning: Permanently added '{{ip}}' (ED25519) to the list of known hosts.
+sending incremental file list
+sent {{~size}} in {{~duration}}
+
+=== hr-portal | en | plain
+New starter form
+Legal name                {{person}}
+Social Security number    {{gov_id:ssn}}
+Date of birth             {{birthdate}}
+Start date                {{~date}}
+
+=== hr-portal | en | clean
+Company car policy
+Class B, up to {{~price}} per month
+Form number F-{{~num}}
+Parking level {{~digit}}, bay {{~num}}
+
+=== hr-portal | de | mixed
+Dienstwagen
+Kennzeichen   {{license_plate}}
+Nutzer        {{person}}
+Rückgabe am   {{~date}}
+
+=== travel-booking | en | mixed
+Frequent flyer
+{{person}}
+Customer number {{customer_id}}
+Tier Silver, {{~big}} miles
+Next review {{~date}}
+
+=== travel-booking | en | hard
+Airport transfer
+Driver {{person:first}} will wait in a car with plate {{license_plate}}.
+Booking {{~ticket}}, meet at gate {{~num}}
+Share trip: https://{{~host}}/t/{{link:path}}
+
+=== travel-booking | de | plain
+Meldeschein
+Name             {{person}}
+Geboren          {{birthdate}}
+Ausweisnummer    {{gov_id:passport}}
+Zimmer {{~num}}, {{~digit}} Nächte
+
+=== router-admin | en | mixed
+Internet status
+Public address     {{ip}}
+Gateway            {{~local_ip}}
+DNS                {{~local_ip}}
+Online for {{~duration}}
+
+=== router-admin | en | clean
+Local network
+Router address   {{~local_ip}}
+DHCP range       {{~local_ip}} to {{~local_ip}}
+Subnet mask      255.255.255.0
+Firmware         {{~version4}}
+
+=== router-admin | de | hard
+Protokoll
+{{~time}} Anmeldung von {{ip}} abgelehnt
+{{~time}} Neue öffentliche Adresse {{ip}}
+{{~time}} Zeitserver erreicht
+
+=== api-client | en | hard
+POST https://{{~host}}/oauth/token
+Body
+{"access_token":"{{bearer:jwt}}","expires_in":3600}
+Resolved address {{ip}}
+Time {{~duration}}
+
+=== api-client | en | mixed
+Query params
+page      {{~digit}}
+token     {{link}}
+sort      created_at
+Save as example
+
+=== api-client | en | hard
+GET /customers/lookup
+{"customer_no":"{{customer_id}}","born":"{{birthdate}}","orders":{{~num}}}
+200 OK, {{~size}}

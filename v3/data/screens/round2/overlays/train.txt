@@ -1,0 +1,30 @@
+Copied to clipboard
+Saved just now
+You are offline. Changes will sync later.
+✅ Changes saved
+🔔 {{~num}} new notifications
+New message from {{person:first}}
+{{person}} is calling…
+💬 {{person:first}}: are you free at {{~time}}?
+Your verification code is {{otp:six}}
+Messages · {{otp:six}} is your sign-in code. Don't share it.
+Update available: version {{~version}}
+This page uses cookies. Accept all   Reject
+Low battery, {{~percent}} remaining
+Meeting "Token review" starts in {{~num}} minutes
+Session expires in {{~num}} minutes. Stay signed in?
+Save password for this site?   Never   Save
+You are sharing your screen   Stop sharing
+Signed in as {{email}}
+Undo   Dismiss
+Suggested: {{email}}   {{email}}
+In die Zwischenablage kopiert
+Neue Nachricht von {{person:first}}
+Ihr Code: {{otp:six}}
+Passwort speichern?   Nie   Speichern
+Home   Projects   Reports   Settings   Help
+Home > Settings > Security
+Search or jump to…   Ctrl K
+© 2026 {{~company}}   Terms   Privacy   Cookies
+Startseite   Konto   Hilfe   Abmelden
+Skip to main content

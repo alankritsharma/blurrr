@@ -1,0 +1,31 @@
+=== video-call | en | otp:six
+hide: Passcode: {{value}}
+hide: Host key {{value}}
+hide: Join with code {{value}}
+show: Recording {{value}} is ready
+show: {{value}} minutes hosted this year
+show: Webinar {{value}}
+
+=== parcel-tracking | en | person:last
+hide: Signed by {{value}}
+hide: Handed to Mrs {{value}}
+hide: Neighbour: {{value}}
+show: {{value}} Couriers Ltd
+show: Depot {{value}} Road
+show: Sold by {{value}} Books
+
+=== error-tracker | en | api_key:hex40
+hide: secret={{value}}
+hide: Authorization: token {{value}}
+hide: api_key: {{value}}
+show: First seen in commit {{value}}
+show: Fingerprint {{value}}
+show: Release {{value}}
+
+=== social-admin | de | password:phrase
+hide: Passwort der Seite: {{value}}
+hide: Anmeldung mit Kennwort {{value}}
+hide: Neues Passwort {{value}}
+show: Beitrag: {{value}}
+show: Bildtext „{{value}}“
+show: Umfrage: {{value}}

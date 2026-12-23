@@ -97,6 +97,8 @@ class Values:
         self.first, self.last = partition(FIRST, split), partition(LAST, split)
         self.words, self.words_de = partition(WORDS, split), partition(WORDS_DE, split)
         self.streets, self.streets_de = partition(STREETS, split), partition(STREETS_DE, split)
+        self.split = split
+        self.forced = None      # Round two: ((slot, style), value) shared by both rows of a lookalike pair.
         self.new_row("en")
 
     def new_row(self, lang, technical=False):
@@ -107,6 +109,8 @@ class Values:
         self.currency = self.pick("$$£€")
 
     def draw(self, name, style):
+        if self.forced and (name == "forced" or (name, style) == self.forced[0]):
+            return self.forced[1]
         return getattr(self, "v_" + name)(style) if style else getattr(self, "v_" + name)()
 
     # Helpers
@@ -148,7 +152,9 @@ class Values:
             return self.ascii(self.pick(self.first).lower()), self.ascii(self.pick(self.last).lower())
         return tuple(self.ascii(part.lower()) for part in self.person_parts)
 
-    def v_username(self):
+    def v_username(self, style=None):
+        if style == "word":
+            return self.pick(self.words) + self.pick(["", "_", "-"]) + self.pick(self.words) + self.digits(2)
         first, last = self.handle_parts()
         return self.pick([
             first + last, first[0] + last, f"{first}.{last}", f"{first}_{last[:1]}", last + self.digits(2),
@@ -238,6 +244,9 @@ class Values:
         if style == "seed":
             words = [pick(self.words) for _ in range(12)]
             return " ".join(words if rng.random() < 0.6 else [f"{i}. {w}" for i, w in enumerate(words, 1)])
+        if style == "plain":
+            return pick([self.word().lower() + self.word().capitalize() + self.digits(2), self.chars(ALNUM, 9, 14) + "7",
+                         self.word().capitalize() + "-" + self.digits(4)])
         if style == "word":
             return pick([self.word().lower(), self.word().capitalize(), self.word().lower() + self.digits(2)])
         assert style == "safe"  # Valid unquoted in YAML, shell and connection strings.
@@ -246,6 +255,8 @@ class Values:
 
     def v_api_key(self, style=None):
         style = style or self.pick(["hex", "prefixed", "prefixed", "opaque", "base64", "uuid"])
+        if style in ("hex40", "hex64"):
+            return self.chars("0123456789abcdef", int(style[3:]))
         if style == "hex":
             return self.chars("0123456789abcdef", self.pick([32, 40, 64]))
         if style == "uuid":
@@ -265,6 +276,8 @@ class Values:
     def v_otp(self, style=None):
         if style is None:
             return self.digits(self.pick([6, 6, 6, 6, 4, 5, 8]))
+        if style in ("six", "four"):
+            return self.pick("123456789") + self.digits(5 if style == "six" else 3)
         upper = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"
         return {
             "split": lambda: self.pick([" ", " ", "-"]).join((self.digits(3), self.digits(3))),
@@ -363,13 +376,47 @@ class Values:
         return self.pick([f"{day} {MONTHS[month - 1]} {year}", f"{month:02d}/{day:02d}/{year}", f"{year}-{month:02d}-{day:02d}",
                           f"{MONTHS[month - 1][:3]} {day}, {year}", f"{day:02d}/{month:02d}/{year}"])
 
-    def v_gov_id(self):
+    def v_gov_id(self, style=None):
+        if style == "passport":
+            return self.pick([self.pick("CFGXZ") + self.chars("0123456789CFGHJKLMNPRTVWXYZ", 7) + self.digits(1),
+                              self.digits(9), self.pick("XZ") + self.digits(7)])
+        if style == "ssn":
+            return self.pick(["000", "666"]) + "-" + self.digits(2) + "-" + self.digits(4)
+        if style == "tax":
+            return self.pick(["0" + self.digits(10), f"00 {self.digits(3)} {self.digits(3)} {self.digits(3)}",
+                              f"00/{self.digits(3)}/{self.digits(5)}"])
         if self.de:
             return self.pick([self.pick(string.ascii_uppercase) + self.digits(9), "0" + self.digits(10),
                               "00 " + " ".join(self.digits(3) for _ in range(3))])
         return self.pick([f"000-{self.digits(2)}-{self.digits(4)}", f"666-{self.digits(2)}-{self.digits(4)}",
                           "QQ " + " ".join(self.digits(2) for _ in range(3)) + " " + self.pick("ABCD"),
                           self.pick("XZ") + self.digits(8), self.digits(3) + " " + self.digits(3) + " " + self.digits(4)])
+
+    def v_ip(self):
+        """Addresses reserved for documentation, with a separate block for each split."""
+        if self.rng.random() < 0.2:
+            block = {"train": "2001:db8:1", "dev": "2001:db8:2", "test": "2001:db8:3"}[self.split]
+            return f"{block}::{self.rng.randrange(1, 65535):x}:{self.rng.randrange(1, 65535):x}"
+        block = {"train": self.pick(["192.0.2", "198.51.100"]), "dev": "203.0.113", "test": "203.0.113"}[self.split]
+        low, high = {"train": (1, 254), "dev": (1, 90), "test": (91, 254)}[self.split]
+        return f"{block}.{self.rng.randint(low, high)}"
+
+    def v_customer_id(self):
+        return self.pick([self.digits(4).replace("0", "3") + self.digits(4), "C-" + self.digits(6), "KD-" + self.digits(6),
+                          "CUST" + self.digits(7), f"{self.digits(3)}-{self.digits(3)}-{self.digits(3)}", "K" + self.digits(8)])
+
+    def v_license_plate(self):
+        letters = lambda n: self.chars("ABCDEFGHJKLMNPRSTUVWXYZ", n)
+        if self.de:
+            return self.pick([f"{letters(self.rng.randint(1, 3))}-{letters(self.rng.randint(1, 2))} {self.rng.randint(1, 9999)}",
+                              f"{letters(2)} {letters(2)} {self.rng.randint(10, 999)}"])
+        return self.pick([f"{letters(2)}{self.digits(2)} {letters(3)}", f"{letters(3)}-{self.digits(4)}",
+                          f"{self.digits(1)}{letters(3)}{self.digits(3)}", f"{letters(3)} {self.digits(3)}"])
+
+    def v_private_key(self, style=None):
+        lines = [self.chars(ALNUM + "+/", 64) for _ in range(self.rng.randint(2, 4))]
+        lines.append(self.chars(ALNUM + "+/", 20, 50) + self.pick(["", "=", "=="]))
+        return ("\\n" if style == "inline" else "\n").join(lines)
 
     # Public values. These stay visible, and several look like secrets on purpose.
 
@@ -380,12 +427,18 @@ class Values:
     def v_port(self): return self.pick(["8443", "4443", "8080", "10443"])
     def v_sha(self): return self.chars("0123456789abcdef", self.pick([7, 7, 8, 10]))
     def v_sha_long(self): return self.chars("0123456789abcdef", self.pick([40, 64]))
+    def v_fingerprint(self): return self.chars(ALNUM + "+/", 43)
+    def v_version4(self): return ".".join(str(self.rng.randint(0, 40)) for _ in range(3)) + f".{self.rng.randint(300, 9999)}"
     def v_uuid(self): return self.v_api_key("uuid")
     def v_masked(self): return self.pick(["••••••••", "••••••••••••", "********", "●●●●●●", "**********", "∙∙∙∙∙∙∙∙"])
     def v_placeholder(self): return self.pick(["<token>", "YOUR_TOKEN", "${TOKEN}", "$TOKEN", "xxxxxxxx", "<your-token-here>"])
     def v_project(self): return self.pick(PROJECTS) + self.pick(["", "", "-web", "-core", "-2"])
     def v_company(self): return self.pick(COMPANIES_DE if self.de else COMPANIES)
     def v_percent(self): return f"{self.rng.randint(1, 99)}{self.pick([' %', ' %', '%']) if self.de else '%'}"
+
+    def v_local_ip(self):
+        return self.pick(["127.0.0.1", "0.0.0.0", f"10.{self.rng.randint(0, 99)}.{self.rng.randint(0, 99)}.{self.rng.randint(1, 99)}",
+                          f"192.168.{self.rng.randint(0, 9)}.{self.rng.randint(1, 254)}", f"172.16.0.{self.rng.randint(1, 254)}"])
 
     def v_big(self):
         value = int(10 ** self.rng.uniform(3, 6.5))
