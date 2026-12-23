@@ -91,7 +91,7 @@ const text = "Password: Blue!Valley$42?";
 const spans = detect(text, model); // [{ start: 10, end: 25 }]
 ```
 
-The data card documents NVIDIA's attribution and license. No distribution license has been assigned to the original model and code.
+The data card documents NVIDIA's attribution and license. The original model and code are licensed under the [Apache License 2.0](../LICENSE).
 
 ## Reproduce the run
 

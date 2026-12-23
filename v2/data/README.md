@@ -42,7 +42,7 @@ Each row has an ID, text and spans. Every span contains a label, a start offset 
 
 The generator uses seed 5709, equal row counts per language, distinct template pools and disjoint annotated values across the three splits. Repeated values within a split are possible. Negative contexts include public releases, colors, build IDs, disabled credential fields and code fragments. Credential examples include cookies, connection strings, authorization values and reset parameters. Other labels cover common contact and financial values. The name vocabulary, field roles, fictional service formats and arrangement of neighboring fields are limited. UI text is generated directly. There are no images, live recordings, DOM geometry or evidence of real-world prevalence.
 
-The synthetic data was generated for this project. No distribution license has been assigned to the original fixtures.
+The synthetic data was generated for this project. The original fixtures are licensed under the [Apache License 2.0](../../LICENSE).
 
 ## NVIDIA subset
 
