@@ -9,6 +9,8 @@ Two CPU-trained text detectors for finding sensitive values in browser text. Eac
 
 On the fresh NVIDIA sample, v2 fully covered 40 of 42 passwords, 19 of 28 cookies, and 23 of 23 API keys. Newmean Nano reached 73.50% character F1 on those documents and 84.10% on ScreenLeak. Tiny v2 can leave sensitive text exposed. These measurements cover text detection. Use the models with synthetic examples.
 
+The standalone weights, inference code and benchmark records are also available on Hugging Face. [Tiny v1](https://huggingface.co/alankritsharma/blurrr-tiny-v1) · [Tiny v2](https://huggingface.co/alankritsharma/blurrr-tiny-v2)
+
 ## Repository layout
 
 - [v1](v1/BENCHMARK.md) contains the original model, synthetic data, training scripts, the pilot and full benchmark runners, and raw measurements.
