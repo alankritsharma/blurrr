@@ -1,0 +1,315 @@
+=== password-manager | en | plain
+Streaming account
+User name    {{email}}
+Password     {{password}}
+Website      https://{{~host}}
+Modified     {{~date}}
+
+=== password-manager | en | hard
+Home safe
+Combination
+{{otp:split}}
+Notes
+Spare key is with {{person}}
+
+=== password-manager | en | clean
+Password health
+Weak {{~num}}   Reused {{~num}}   Old {{~num}}
+Score {{~percent}}
+Oldest password last changed {{~date}}
+Breach report checked {{~time}}
+
+=== password-manager | en | hard
+Generated just now
+{{password:phrase}}
+{{~digit}} words, separator: space
+Regenerate    Use this password
+
+=== password-manager | en | mixed
+Secure note: router
+Admin page login is admin with {{password}}
+Guest network key: {{password:phrase}}
+Bought {{~date}}, model Harbor AX{{~num}}
+
+=== password-manager | en | clean
+All items
+Bank of Copper Hill      Login        Edited {{~date}}
+Library card             Membership   Edited {{~date}}
+Vault password           Hidden       {{~masked}}
+{{~num}} items, 0 shared
+
+=== password-manager | de | mixed
+Eintrag bearbeiten
+Titel          Firmen-VPN
+Benutzer       {{username}}
+Kennwort       {{password}}
+Einmalcode     {{otp:split}}
+Läuft ab in {{~num}} s
+
+=== password-manager | de | clean
+Tresor gesperrt
+Master-Passwort eingeben, um fortzufahren
+Letzte Synchronisierung {{~date}}, {{~time}}
+{{~num}} Einträge, davon {{~num}} mit schwachem Kennwort
+
+=== ci-pipeline | en | hard
+Run ./deploy.sh
+  env:
+    DEPLOY_KEY: {{api_key}}
+    REGISTRY_PASSWORD: {{password:safe}}
+    RETRY: {{~digit}}
+Deploying {{~project}} to production
+
+=== ci-pipeline | en | clean
+Run ./deploy.sh
+  env:
+    DEPLOY_KEY: ***
+    REGISTRY_PASSWORD: ***
+Pushed image sha256:{{~sha_long}}
+Finished in {{~duration}}
+
+=== ci-pipeline | en | clean
+Pipeline #{{~id}}
+build      passed   {{~duration}}
+test       passed   {{~duration}}
+secrets    skipped
+Triggered by push to {{~branch}} ({{~sha}})
+
+=== ci-pipeline | en | mixed
+Pipeline #{{~id}} failed
+Triggered by {{person}}
+Job "integration" exited with code {{~digit}}
+Error: could not connect to postgres://ci:{{connection}}@db:5432/test
+
+=== ci-pipeline | en | hard
+Step 7/12 : RUN npm config set //registry.{{~host}}/:_authToken={{api_key}}
+ ---> Running in {{~sha}}
+Removing intermediate container {{~sha}}
+Step 8/12 : COPY . .
+
+=== ci-pipeline | en | mixed
+Artifacts
+report-{{~build}}.zip   {{~size}}
+Download: https://{{~host}}/artifacts/{{~id}}?token={{link}}
+Uploaded by {{username}} at {{~time}}
+
+=== ci-pipeline | de | clean
+Auftrag {{~id}}
+Status: erfolgreich
+Zweig: {{~branch}}
+Schritt "Token prüfen" übersprungen
+Dauer {{~duration}}
+
+=== ci-pipeline | en | clean
+Runner group: linux-large
+runner-{{~sha}}   idle     {{~version}}
+runner-{{~sha}}   busy     {{~version}}
+Registration token expires after 1 hour
+Concurrency {{~num}}
+
+=== hr-portal | en | plain
+Employee record
+{{person}}
+Personal email   {{email}}
+Home address     {{address}}
+Date of birth    {{birthdate}}
+Team: Field Operations   Started {{~date}}
+
+=== hr-portal | en | mixed
+Leave requests
+{{person}}    {{~date}} to {{~date}}    Approved
+{{person}}    {{~date}} to {{~date}}    Waiting
+Remaining days this year: {{~num}}
+
+=== hr-portal | en | hard
+Payroll details
+Pay to      {{account}}
+Sort code   {{account:sort}}
+Tax ID      {{gov_id}}
+Net pay for {{~month_year}}: {{~price}}
+
+=== hr-portal | en | clean
+Open positions
+Security Engineer, Token Services    {{~city}}
+Cookie Policy Counsel                Remote
+Head of Passwordless                 {{~city}}
+{{~num}} applicants this week
+
+=== hr-portal | en | hard
+Interview feedback
+{{person:first}} was calm and precise. Strong yes from {{person:first}} and me.
+Phone screen notes are in the shared drive.
+Reach the candidate on {{phone}} before {{~date}}.
+
+=== hr-portal | en | mixed
+In case of emergency
+{{person}}, partner
+{{phone}}
+{{person}}, parent
+{{phone}}
+Confirmed by employee on {{~date}}
+
+=== hr-portal | de | plain
+Personalakte
+{{person:reversed}}
+geboren am {{birthdate}}
+{{address}}
+Steuer-ID {{gov_id}}
+Eintritt {{~date}}, Abteilung Einkauf
+
+=== hr-portal | de | clean
+Schulungen
+Datenschutz Grundlagen     Pflicht   bis {{~date}}
+Sichere Kennwörter         Pflicht   bis {{~date}}
+Erste Hilfe                Freiwillig
+Abgeschlossen: {{~percent}}
+
+=== travel-booking | en | plain
+Traveller 1
+{{person:upper}}
+Passport number   {{gov_id}}
+Date of birth     {{birthdate}}
+Seat {{~num}}C, hand luggage only
+
+=== travel-booking | en | hard
+Your stay
+Check in after {{~time}}. The key box code is {{otp:pin}}.
+Host: {{person:first}}, {{phone}}
+{{address}}
+Wifi: Lighthouse Guest / {{password:phrase}}
+
+=== travel-booking | en | clean
+{{~city}} to {{~city}}
+Departs {{~time}}   Arrives {{~time}}   {{~duration}}
+Flight {{~ticket}}   Terminal {{~digit}}   Gate {{~num}}
+From {{~price}} per person
+
+=== travel-booking | en | mixed
+Manage booking
+Lead guest   {{person}}
+Contact      {{email}}
+Paid with card ending {{card:last4}}
+Free cancellation until {{~date}}
+
+=== travel-booking | en | clean
+Rooms at the Pine Street Hotel
+Double, garden view   {{~price}}
+Suite, Amber wing     {{~price}}
+Rated {{~num}} out of 100 by {{~big}} guests
+Breakfast code applied at reception
+
+=== travel-booking | de | mixed
+Buchung {{~ticket}}
+Reisende: {{person}}, {{person}}
+Rückruf unter {{phone}}
+Anreise {{~date}}, {{~num}} Nächte
+Gesamt {{~price}}
+
+=== travel-booking | de | clean
+Verbindung {{~city}} nach {{~city}}
+ab {{~time}}  Gleis {{~digit}}
+an {{~time}}  Gleis {{~num}}
+Umstieg: {{~num}} Minuten
+Sparpreis {{~price}}
+
+=== travel-booking | en | hard
+Hello {{person:first}}, your driver is {{person:first}} in a grey estate car.
+Give this PIN to start the ride: {{otp:pin}}
+Pick-up {{address:street}}
+Arriving in {{~num}} min, fare {{~price}}
+
+=== router-admin | en | plain
+Wireless
+Network name (SSID)   {{~project}}-5G
+Security              WPA3
+Wi-Fi password        {{password}}
+Channel               {{~num}}
+
+=== router-admin | en | hard
+PPPoE settings
+Username       {{email}}
+Secret         {{password}}
+MTU            1492
+Status         Connected for {{~duration}}
+
+=== router-admin | en | clean
+Firmware
+Installed     {{~version}}
+Available     {{~version}}
+Checksum      {{~sha_long}}
+Do not switch off the router. Restart takes {{~num}} s
+
+=== router-admin | en | clean
+System log
+{{~time}} admin login from LAN, password accepted
+{{~time}} DHCP lease renewed for living-room-tv
+{{~time}} WPA key exchange done
+{{~time}} NTP sync ok
+
+=== router-admin | en | mixed
+Connected devices
+{{person:first}}'s phone       5 GHz     {{~size}} today
+{{person:first}}s-MacBook      5 GHz     {{~size}} today
+kitchen-speaker      2.4 GHz   {{~size}} today
+
+=== router-admin | en | mixed
+Guest network
+Name       {{~project}} Guest
+Password   {{password:phrase}}
+Turns off automatically at {{~time}}
+Show QR code
+
+=== router-admin | de | hard
+Fernzugriff
+Adresse        https://{{~host}}:{{~port}}
+Benutzername   {{username}}
+Kennwort       {{password}}
+Zertifikat gültig bis {{~date}}
+
+=== router-admin | de | clean
+Kindersicherung
+Profil "Standard"   {{~num}} Minuten pro Tag
+Gesperrte Seiten    {{~num}}
+WLAN-Schlüssel      wird nicht angezeigt
+Letzte Änderung {{~date}}
+
+=== api-client | en | hard
+GET  https://{{~host}}/v1/invoices
+Headers (3)
+Accept          application/json
+Cookie          {{cookie}}
+Cache-Control   no-cache
+Send
+
+=== api-client | en | mixed
+Authorization
+Type     Bearer Token
+Token    {{bearer:jwt}}
+The authorization header is generated when you send the request.
+
+=== api-client | en | hard
+Response   200 OK   {{~duration}}   {{~size}}
+Set-Cookie   {{cookie:attributes}}
+Set-Cookie   {{cookie:attributes}}
+Etag         W/"{{~sha}}"
+
+=== api-client | en | clean
+Collection: {{~project}} API
+POST  /sessions            Create a session token
+POST  /password/reset      Send a reset email
+GET   /cookies/consent     Read consent state
+Authorization: Bearer {{~placeholder}}
+
+=== api-client | en | hard
+Environment: staging
+base_url      https://{{~host}}
+client_id     web-{{~project}}
+client_secret {{api_key}}
+db_url        postgresql://qa:{{connection}}@{{~host}}/qa
+
+=== api-client | de | mixed
+Anfrage senden
+Benutzer    {{username}}
+Kennwort    {{password}}
+Antwort     401 Nicht autorisiert
+Anfrage-ID  {{~uuid}}

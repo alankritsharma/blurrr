@@ -1,0 +1,430 @@
+=== terminal | en | plain
+$ export DB_PASSWORD='{{password}}'
+$ export DB_HOST={{~host}}
+$ ./migrate up
+Applied {{~num}} migrations in {{~duration}}
+
+=== terminal | en | hard
+$ psql -h {{~host}} -U app_reader
+Password for user app_reader: {{password}}
+psql (16.{{~num}})
+SSL connection (protocol: TLSv1.3, compression: off)
+app=> select count(*) from orders;
+ {{~big}}
+
+=== terminal | en | mixed
+$ curl -s -H "Authorization: Bearer {{bearer}}" https://api.{{~host}}/v2/me | jq .
+{
+  "login": "{{username}}",
+  "name": "{{person}}",
+  "plan": "team",
+  "requests_left": {{~big}}
+}
+
+=== terminal | en | clean
+$ git log --oneline -4
+{{~sha}} Fix token refresh race in session store
+{{~sha}} Rename password field to credential
+{{~sha}} Bump secret-scanner to {{~version}}
+{{~sha}} Merge branch '{{~branch}}'
+
+=== terminal | en | clean
+$ npm run build
+> {{~project}}@{{~version}} build
+> vite build
+dist/assets/index-{{~sha}}.js   {{~size}}
+dist/assets/auth-{{~sha}}.css   {{~size}}
+built in {{~duration}}
+
+=== terminal | en | hard
+$ ssh-keygen -t ed25519 -C "{{email}}"
+Enter file in which to save the key (/Users/{{username}}/.ssh/id_ed25519):
+Enter passphrase (empty for no passphrase): {{password:phrase}}
+Your identification has been saved in id_ed25519
+The key's randomart image is:
+
+=== terminal | en | mixed
+$ docker run -d --name cache \
+    -e REDIS_PASSWORD={{password:safe}} \
+    -p 6379:6379 redis:{{~version}}
+{{~sha_long}}
+$ docker ps
+cache   Up {{~num}} seconds   0.0.0.0:6379->6379/tcp
+
+=== terminal | de | plain
+$ sudo systemctl restart nginx
+[sudo] Passwort für {{username}}: {{password}}
+$ systemctl status nginx
+aktiv (läuft) seit {{~time}}; vor {{~num}}s
+
+=== terminal | en | hard
+$ cat .env.local
+# copied from vault, do not commit
+STRIPE_LIKE_KEY={{api_key}}
+SESSION_SECRET={{api_key:hex}}
+SMTP_PASS="{{password}}"
+LOG_LEVEL=debug
+PORT={{~num}}
+NEXT_PUBLIC_SITE_NAME={{~project}}
+
+=== terminal | de | clean
+$ kubectl get pods -n {{~project}}
+NAME                    READY   STATUS    RESTARTS   AGE
+auth-{{~sha}}           1/1     Running   0          {{~num}}h
+token-refresher-{{~sha}}  1/1   Running   {{~num}}   {{~num}}d
+secrets-sync-{{~sha}}   0/1     Pending   0          {{~num}}s
+
+=== network-panel | en | mixed
+Request URL: https://{{~host}}/account?tab=security
+Request Method: GET
+Status Code: 200 OK
+Cookie: {{cookie}}
+Referrer Policy: strict-origin-when-cross-origin
+
+=== network-panel | en | hard
+Response Headers
+cache-control: no-store
+content-type: application/json; charset=utf-8
+set-cookie: {{cookie:attributes}}
+x-request-id: {{~uuid}}
+x-runtime: {{~duration}}
+
+=== network-panel | en | hard
+Request Headers
+:authority: {{~host}}
+:path: /graphql
+accept-language: en-GB,en;q=0.8
+authorization: Basic {{bearer:basic}}
+x-api-key: {{api_key}}
+x-client-version: {{~version}}
+
+=== network-panel | en | mixed
+Payload
+grant_type: password
+username: {{email}}
+password: {{password}}
+client_id: web-dashboard
+scope: openid profile
+
+=== network-panel | en | clean
+Name            Status   Type       Size       Time
+session.js      200      script     {{~size}}  {{~duration}}
+token           204      preflight  0 B        {{~duration}}
+password.svg    304      svg+xml    {{~size}}  {{~duration}}
+cookies.json    200      fetch      {{~size}}  {{~duration}}
+
+=== network-panel | en | plain
+Application > Cookies > https://{{~host}}
+Name          Value                Domain        Expires
+sid           {{cookie:value}}   .{{~host}}    Session
+theme         dark                 .{{~host}}    {{~date}}
+lang          en                   .{{~host}}    {{~date}}
+
+=== network-panel | en | mixed
+Local Storage
+access_token    {{bearer:jwt}}
+refresh_token   {{bearer:opaque}}
+sidebar_open    true
+last_route      /projects/{{~project}}
+
+=== network-panel | de | mixed
+Anfrage-URL: https://{{~host}}/reset?token={{link}}&lang=de
+Anfragemethode: POST
+Statuscode: 302 Found
+Location: /anmelden
+Content-Length: {{~num}}
+
+=== network-panel | en | clean
+Preview
+{
+  "error": "invalid_token",
+  "error_description": "The access token expired",
+  "password_policy": { "min_length": 12, "symbols": true },
+  "trace_id": "{{~uuid}}"
+}
+
+=== code-editor | en | hard
+config/settings.py
+DATABASES = {
+    "default": {
+        "NAME": "{{~project}}",
+        "USER": "svc_writer",
+        "PASSWORD": "{{password}}",
+        "HOST": "{{~host}}",
+    }
+}
+
+=== code-editor | en | clean
+auth.ts
+export async function login(email: string, password: string) {
+  const token = await issueToken(email);
+  if (!token) throw new Error("Invalid password");
+  cookies.set("session", token, { httpOnly: true });
+  return token;
+}
+
+=== code-editor | en | clean
+README.md
+## Configuration
+Set `API_KEY` to your own key before starting the server.
+API_KEY=your-api-key-here
+PASSWORD=<your password>
+TOKEN={{~placeholder}}
+
+=== code-editor | en | mixed
+docker-compose.yml
+services:
+  db:
+    image: postgres:{{~version}}
+    environment:
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: {{password:safe}}
+  web:
+    environment:
+      DATABASE_URL: postgres://app:{{connection}}@db:5432/{{~project}}
+
+=== code-editor | en | hard
+notes.txt
+// TODO remove before demo
+// staging login: {{email}} / {{password}}
+// prod uses SSO, nothing to paste here
+const RETRIES = {{~num}};
+
+=== code-editor | en | clean
+auth.test.ts
+it("rejects a short password", () => {
+  expect(validate("abc")).toBe(false);
+  expect(validate(null)).toBe(false);
+});
+it("hashes the secret", async () => {
+  expect(await hash(secret)).toHaveLength({{~num}});
+});
+
+=== code-editor | en | mixed
+terraform.tfvars
+region         = "eu-west-{{~digit}}"
+instance_type  = "m6.large"
+admin_password = "{{password}}"
+github_token   = "{{api_key}}"
+tags           = { owner = "platform" }
+
+=== code-editor | de | clean
+src/i18n/de.json
+{
+  "login.password": "Passwort",
+  "login.forgot": "Passwort vergessen?",
+  "login.code": "Bestätigungscode eingeben",
+  "account.name": "Vor- und Nachname",
+  "account.street": "Straße und Hausnummer"
+}
+
+=== code-editor | en | plain
+git blame
+{{~sha}} ({{person}} {{~date}} 41)   return cache.get(key)
+{{~sha}} ({{person}} {{~date}} 42)   // refresh the token early
+{{~sha}} ({{person}} {{~date}} 43) }
+
+=== code-editor | en | hard
+firebase.config.js
+export const config = {
+  projectId: "{{~project}}",
+  apiKey: "{{api_key:opaque}}",
+  appId: "1:{{~id}}:web:{{~sha}}",
+  measurementId: "G-DEMO{{~num}}",
+};
+
+=== cloud-console | en | mixed
+Create access key
+Your new key has been created. This is the only time you can view the secret.
+Access key ID        {{api_key:id}}
+Secret access key    {{api_key:base64}}
+Download .csv        Done
+
+=== cloud-console | en | clean
+Secrets manager
+Name                     Last rotated    Versions
+prod/db-password         {{~date}}       {{~num}}
+prod/session-secret      {{~date}}       {{~num}}
+staging/api-token        Never           1
+Values are hidden. Select a secret to reveal it.
+
+=== cloud-console | en | hard
+Secret value
+prod/db-password · version {{~num}}
+Plaintext
+{{password}}
+Hide value    Rotate now
+
+=== cloud-console | en | mixed
+Function configuration
+Environment variables
+MAIL_TOKEN      {{api_key}}
+WEBHOOK_SIGNING_SECRET   {{api_key:prefixed}}
+MAX_BATCH       {{~num}}
+STAGE           production
+
+=== cloud-console | en | clean
+Instances
+i-{{~sha}}   web-1      Running   eu-central-{{~digit}}   t3.medium
+i-{{~sha}}   worker-2   Stopped   eu-central-{{~digit}}   t3.large
+Snapshot snap-{{~sha}} completed {{~date}}
+
+=== cloud-console | en | plain
+Identity and access
+User            Role             Last sign-in
+{{person}}      Owner            {{~date}}
+{{email}}       Billing viewer   {{~date}}
+ci-deployer     Service account  {{~date}}
+
+=== cloud-console | en | hard
+Connect to this database
+Connection string
+mongodb+srv://admin:{{connection}}@{{~host}}/{{~project}}?retryWrites=true
+Password last changed {{~date}}. Copy
+
+=== cloud-console | de | mixed
+Dienstkonto erstellt
+Name: berichte-export
+Schlüssel-ID: {{~sha}}
+Geheimer Schlüssel: {{api_key:base64}}
+Dieser Schlüssel wird nur einmal angezeigt.
+
+=== cloud-console | de | clean
+Ressourcen
+Speicher-Bucket {{~project}}-backup   {{~size}}   Privat
+Schlüsselbund   Rotation alle 90 Tage   Aktiv
+Geheimnisse     {{~num}} Einträge   Zuletzt geprüft {{~date}}
+
+=== cloud-console | en | mixed
+Shared access link
+Anyone with this link can download the file until {{~date}}.
+https://files.{{~host}}/export.csv?sig={{link}}&exp={{~id}}
+Copy link    Revoke
+
+=== database-client | en | plain
+SELECT id, full_name, email FROM users LIMIT 3;
+id     full_name     email
+{{~num}}   {{person}}   {{email}}
+{{~num}}   {{person}}   {{email}}
+{{~num}}   {{person}}   {{email}}
+3 rows in {{~duration}}
+
+=== database-client | en | hard
+New connection
+Host      {{~host}}
+Port      5432
+User      reporting
+Password  {{password}}
+Database  {{~project}}
+Test connection    Save
+
+=== database-client | en | clean
+\d users
+Column          Type          Nullable
+id              bigint        not null
+email           text          not null
+password_hash   text
+session_token   text
+phone           varchar(32)
+Indexes: users_pkey, users_email_key
+
+=== database-client | en | hard
+SELECT user_id, token, created_at FROM password_resets;
+{{~num}} | {{api_key:hex}} | {{~date}} {{~time}}
+{{~num}} | {{api_key:hex}} | {{~date}} {{~time}}
+(2 rows)
+
+=== database-client | en | clean
+EXPLAIN SELECT * FROM sessions WHERE token = $1;
+Index Scan using sessions_token_idx on sessions
+  Index Cond: (token = $1)
+Planning time: {{~duration}}
+Execution time: {{~duration}}
+
+=== database-client | en | mixed
+Row {{~num}} of {{~big}}
+customer_name     {{person}}
+billing_street    {{address:street}}
+billing_city      {{~city}}
+phone             {{phone}}
+newsletter        false
+updated_at        {{~date}} {{~time}}
+
+=== database-client | en | mixed
+UPDATE users SET phone = '{{phone}}', last_name = '{{person:last}}' WHERE id = {{~num}};
+UPDATE 1
+INSERT INTO audit_log (action, ref) VALUES ('phone_change', '{{~uuid}}');
+INSERT 0 1
+
+=== database-client | de | plain
+Tabelle: kunden
+kunden_name   {{person}}
+strasse       {{address:street}}
+telefon       {{phone}}
+status        aktiv
+erstellt_am   {{~date}}
+
+=== database-client | en | clean
+Redis keys
+session:count          {{~big}}
+token:bucket:limit     {{~num}}
+password:attempts      {{~num}}
+cache:build            {{~sha}}
+
+=== issue-tracker | en | hard
+Bug: login fails on staging
+Steps: open the page, enter {{email}} and {{password}}, press Sign in.
+Expected: dashboard opens
+Actual: HTTP 500, trace {{~uuid}}
+Severity: high
+
+=== issue-tracker | en | clean
+[{{~ticket}}] Password reset email never arrives
+Status: In progress   Priority: P2   Sprint {{~num}}
+Labels: auth, email, cookie-consent
+Linked: {{~ticket}} Token expiry shorter than documented
+
+=== issue-tracker | en | mixed
+{{person}} assigned this to {{person}}
+{{person:first}} commented {{~num}} hours ago
+Can we ship {{~version}} without the session fix? I would rather wait.
+2 reactions
+
+=== issue-tracker | en | hard
+Customer log attached
+{{~time}} INFO  worker started pid={{~num}}
+{{~time}} WARN  retrying with token={{api_key}}
+{{~time}} ERROR upstream rejected request id={{~uuid}}
+{{~time}} INFO  shutdown complete
+
+=== issue-tracker | en | clean
+Pull request #{{~num}}: rotate signing keys
+{{~num}} files changed, {{~num}} additions
+Checks: lint passed, unit passed, secret-scan passed
+Reviewers: team/platform, team/security
+Merge blocked until {{~branch}} is rebased
+
+=== issue-tracker | en | mixed
+Reporter     {{person}}
+Assignee     Unassigned
+Component    Payments
+Fix version  {{~version}}
+Watchers     {{username}}, {{username}}, release-bot
+
+=== issue-tracker | de | mixed
+Fehlerbericht {{~ticket}}
+Gemeldet von {{person}} am {{~date}}
+Der Kunde erhält nach Eingabe des Codes {{otp}} eine leere Seite.
+Browser: Firefox {{~num}}, Region: eu-central-{{~digit}}
+
+=== issue-tracker | de | clean
+Aufgabe: Kennwortrichtlinie überarbeiten
+Mindestlänge 14 Zeichen, keine Wiederholung der letzten 5 Passwörter.
+Verantwortlich: Team Sicherheit
+Fällig: {{~date}}   Aufwand: {{~num}} Punkte
+
+=== issue-tracker | en | hard
+Comment
+The old webhook secret leaked in the screenshot, so I rotated it.
+New one is {{api_key:prefixed}} and it goes in the {{~project}} settings page.
+Please delete this comment once you have copied it.

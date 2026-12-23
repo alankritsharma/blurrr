@@ -15,6 +15,7 @@ The standalone weights, inference code and benchmark records are also available 
 
 - [v1](v1/BENCHMARK.md) contains the original model, synthetic data, training scripts, [pre-training pilot results](v1/PILOT.md), the benchmark runners, and raw measurements.
 - [v2](v2/BENCHMARK.md) contains the second model, [three additional fitted candidates](v2/models/candidates/README.md), the [dataset card](v2/data/README.md), the [boundary checks](v2/benchmarks/boundaries.mjs), and raw fit and benchmark results.
+- [v3](v3/HOW_DATA_IS_CREATED.md) contains varied synthetic UI data for a future model, a guide to how it is created, its [data card](v3/data/README.md), generator and an independent check. No v3 model exists yet.
 - [shared](shared/DATA.md) contains public evaluation subsets, their attribution, shared scoring code and the Newmean baseline adapter.
 
 ## Run a detector

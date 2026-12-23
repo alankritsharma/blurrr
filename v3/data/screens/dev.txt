@@ -1,0 +1,166 @@
+=== video-call | en | mixed
+In this call ({{~num}})
+{{person}} (host)
+{{person}} is presenting
+{{person:first}}'s iPad
+Mute all    Copy invite link
+
+=== video-call | en | hard
+Waiting room
+Topic: {{~project}} walkthrough
+Meeting ID: {{~id}}
+Passcode: {{otp:alnum}}
+{{person}} wants to join. Admit?
+
+=== video-call | en | hard
+Live captions
+"so the guest network password is {{password:phrase}}, all lower case"
+"great, got it"
+Captions are generated automatically
+Recording {{~duration}}
+
+=== video-call | en | clean
+Audio settings
+Microphone      Built-in, level {{~percent}}
+Speaker         Harbor One headphones
+Noise removal   On
+Codec opus, {{~num}} kbps, build {{~build}}
+
+=== video-call | de | mixed
+Teilnehmende
+{{person}} (Moderation)
+{{person}} hat die Hand gehoben
+Gast {{~digit}}
+Besprechung läuft seit {{~duration}}
+
+=== video-call | de | clean
+Besprechung beendet
+Dauer {{~duration}}, {{~num}} Teilnehmende
+Aufzeichnung verfügbar ab {{~time}}
+Kenncode war deaktiviert
+
+=== video-call | en | clean
+Chat with everyone
+Slides are in the shared folder under "Token Economics".
+Password not required for the replay.
+Next session {{~date}}, {{~time}}
+
+=== parcel-tracking | en | mixed
+Parcel {{~ticket}}
+Left with neighbour {{person}} at number {{~num}}
+Delivery address: {{address}}
+Signed for at {{~time}}
+
+=== parcel-tracking | en | hard
+Pick up from locker
+Show this code at the locker: {{otp:alnum}}
+Locker {{~num}}, {{~city}} Central Station
+Available until {{~date}}
+
+=== parcel-tracking | en | clean
+Tracking history
+{{~date}} {{~time}}   Arrived at depot, {{~city}}
+{{~date}} {{~time}}   Departed facility {{~num}}
+{{~date}} {{~time}}   Label created
+Weight {{~num}} kg, service Express 24
+
+=== parcel-tracking | en | plain
+Sender
+{{person}}
+{{phone}}
+Recipient
+{{person}}
+{{address}}
+Declared value {{~price}}
+
+=== parcel-tracking | de | mixed
+Sendung {{~ticket}}
+Empfängerin: {{person}}
+Ablageort: Garage, {{address:street}}
+Rückfragen des Fahrers an {{phone}}
+
+=== parcel-tracking | de | clean
+Sendungsverlauf
+{{~date}}   Im Zustellfahrzeug
+{{~date}}   Paketzentrum {{~city}}
+Voraussichtlich zwischen {{~time}} und {{~time}}
+Gewicht {{~num}} kg
+
+=== parcel-tracking | de | hard
+Abholung nur mit Code
+{{otp:split}}
+Filiale {{~city}}, geöffnet bis {{~time}}
+Gemeldete E-Mail: {{email}}
+
+=== social-admin | en | mixed
+Page roles
+{{person}}     Admin
+{{person}}     Editor
+{{username}}   Invited, not yet accepted
+Followers {{~big}}
+
+=== social-admin | en | hard
+Connected apps
+Scheduler    App secret {{api_key:hex}}
+Last used {{~date}}
+Reset secret    Remove app
+
+=== social-admin | en | clean
+Post insights
+"Meet the Blue Maple collection"
+Reach {{~big}}   Clicks {{~num}}   Saves {{~num}}
+Boosted for {{~price}} until {{~date}}
+
+=== social-admin | en | mixed
+Message requests
+{{username}}   is this still available?
+{{username}}   call me, {{phone}}
+{{username}}   love this!
+Filter: unread
+
+=== social-admin | de | mixed
+Kontakt im Impressum
+{{person}}
+{{address}}
+{{email}}
+Seite sichtbar für: alle
+
+=== social-admin | de | clean
+Moderation
+Blockierte Wörter: Passwort, Gewinnspiel, Code
+{{~num}} Kommentare ausgeblendet
+Regel aktiv seit {{~date}}
+
+=== social-admin | en | hard
+Webhook settings
+Callback URL      https://{{~host}}/hooks/social
+Verify token      {{api_key:opaque}}
+API version       {{~version}}
+Subscribed fields: messages, mentions
+
+=== error-tracker | en | hard
+TypeError: cannot read properties of undefined
+Request
+GET https://{{~host}}/cart
+Cookie    {{cookie}}
+Release {{~version}}, seen {{~num}} times
+
+=== error-tracker | en | mixed
+Breadcrumbs
+{{~time}}  navigation  /login
+{{~time}}  fetch       POST /session  200
+{{~time}}  console     refreshed token {{bearer:opaque}}
+User {{email}}
+
+=== error-tracker | en | clean
+Issues
+TokenExpiredError in refreshSession      {{~num}} events
+Password field lost focus on iOS         {{~num}} events
+CookieBanner failed to mount             {{~num}} events
+Last release {{~version}}
+
+=== error-tracker | de | hard
+Verbindung fehlgeschlagen
+mysql://bericht:{{connection}}@{{~host}}/{{~project}}
+Zeitüberschreitung nach {{~duration}}
+Ereignis {{~uuid}}
