@@ -13,7 +13,7 @@ The standalone weights, inference code and benchmark records are also available 
 
 ## Repository layout
 
-- [v1](v1/BENCHMARK.md) contains the original model, synthetic data, training scripts, the pilot and full benchmark runners, and raw measurements.
+- [v1](v1/BENCHMARK.md) contains the original model, synthetic data, training scripts, [pre-training pilot results](v1/PILOT.md), the benchmark runners, and raw measurements.
 - [v2](v2/BENCHMARK.md) contains the second model, [three additional fitted candidates](v2/models/candidates/README.md), the [dataset card](v2/data/README.md), the [boundary checks](v2/benchmarks/boundaries.mjs), and raw fit and benchmark results.
 - [shared](shared/DATA.md) contains public evaluation subsets, their attribution, shared scoring code and the Newmean baseline adapter.
 
