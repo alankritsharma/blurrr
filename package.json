@@ -1,6 +1,7 @@
 {
   "name": "blurrr-tiny",
   "private": true,
+  "license": "Apache-2.0",
   "dependencies": {
     "@newmean-ai/pii": "1.7.3"
   }

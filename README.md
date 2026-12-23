@@ -50,3 +50,7 @@ node v2/benchmarks/v2.mjs
 ```
 
 The benchmark runs write fresh results under `.cache`. Archived measurements are in [v1/results](v1/results/) and [v2/results](v2/results/). The reports identify the hardware, input sets, scoring methods and observed failures. Read [data attribution and terms](shared/DATA.md) before redistributing data.
+
+## License
+
+The original code, model weights and synthetic data are licensed under the [Apache License 2.0](LICENSE). The NVIDIA Nemotron-PII and ScreenLeak subsets under `shared/data` and `v2/data` keep their upstream [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licenses. See [data attribution](shared/DATA.md).
