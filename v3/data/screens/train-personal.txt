@@ -1,0 +1,372 @@
+=== billing | en | mixed
+Payment method
+Visa ending in {{card:last4}}
+Expires {{~month_year}}
+Name on card   {{person}}
+Billing address   {{address}}
+Next invoice {{~date}}
+
+=== billing | en | clean
+Usage this month
+API calls      {{~big}}
+Tokens         {{~big}}
+Seats          {{~num}} of {{~num}}
+Projected total {{~price}}
+Plan: Team, renews {{~date}}
+
+=== billing | en | plain
+Invoice {{~ticket}}
+Bill to
+{{person}}
+{{address}}
+Description            Qty    Amount
+Team plan, monthly     1      {{~price}}
+Total due {{~date}}           {{~price}}
+
+=== billing | en | hard
+Pay by bank transfer
+Beneficiary   {{~company}}
+IBAN          {{iban}}
+Reference     {{~ticket}}
+Amount        {{~price}}
+Transfers can take up to 3 working days.
+
+=== billing | en | clean
+Compare plans
+Starter   {{~price}}   1 project, community support
+Team      {{~price}}   {{~num}} projects, SSO, audit log
+Secret Garden add-on, extra storage {{~size}}
+Prices exclude VAT
+
+=== billing | de | mixed
+Rechnungsempfänger
+{{person}}
+{{address}}
+Zahlungsart: Lastschrift
+IBAN {{iban}}
+Nächste Abbuchung am {{~date}} über {{~price}}
+
+=== billing | de | clean
+Rechnungsübersicht
+{{~ticket}}   {{~date}}   {{~price}}   Bezahlt
+{{~ticket}}   {{~date}}   {{~price}}   Offen
+Umsatzsteuer 19 %, Zahlungsziel 14 Tage
+
+=== billing | en | mixed
+Update card
+Card number      {{card}}
+Expiry           {{~month_year}}
+Security code    {{cvv}}
+Save card        Cancel
+
+=== shop-checkout | en | plain
+Delivery address
+{{person}}
+{{address}}
+{{phone}}
+Standard delivery, arrives {{~date}}
+Change    Continue to payment
+
+=== shop-checkout | en | mixed
+Express checkout
+Email me my receipt at {{email}}
+Deliver to {{person:first}}, {{address}}
+Subtotal {{~price}}   Shipping {{~price}}
+Place order
+
+=== shop-checkout | en | clean
+Your basket ({{~num}})
+Copper Trail backpack, 28 L      {{~price}}
+Maple desk lamp, colour: amber   {{~price}}
+Gift card code can be entered at the next step
+Order total {{~price}}
+
+=== shop-checkout | en | hard
+Gift message
+Happy birthday {{person:first}}! Love from {{person:first}} and the kids
+Gift card code {{otp:giftcard}}
+Remaining balance {{~price}}
+
+=== shop-checkout | en | clean
+Order {{~ticket}} confirmed
+Thank you! We will email you when it ships.
+Item no. {{~id}}   Size M   Colour Rose Creek
+Return window closes {{~date}}
+
+=== shop-checkout | de | mixed
+Lieferung an
+{{person}}
+{{address}}
+Packstation möglich
+Gutscheincode: {{otp:giftcard}}
+Summe {{~price}}
+
+=== shop-checkout | de | clean
+Warenkorb
+Wanderrucksack Silbersee   {{~price}}
+Artikelnummer {{~id}}
+Lieferzeit {{~num}} Werktage
+Kostenloser Versand ab {{~price}}
+
+=== shop-checkout | en | hard
+Is this address right?
+You entered: {{address}}
+We suggest: {{address}}
+Phone for the courier: {{phone}}
+Use suggested    Keep mine
+
+=== banking | en | mixed
+Current account
+{{account}}
+Available balance {{~price}}
+{{~date}}   Card payment, {{~company}}    -{{~price}}
+{{~date}}   Transfer from {{person}}      +{{~price}}
+
+=== banking | en | hard
+New payee
+Name            {{person}}
+Account number  {{account}}
+Sort code       {{account:sort}}
+Reference       Rent {{~month_year}}
+We could not confirm the name on this account
+
+=== banking | en | hard
+Approve payment
+Enter the code we sent to your phone ending {{~two_digits}}
+{{otp}}
+Paying {{~company}} {{~price}}
+Resend code in {{~num}} s
+
+=== banking | en | clean
+Exchange rates, {{~time}}
+EUR/USD   1.{{~num}}
+EUR/GBP   0.{{~num}}
+Savings rate {{~percent}}
+Branch opening hours {{~time}} to {{~time}}
+
+=== banking | en | plain
+Your card
+{{card}}
+Valid thru {{~month_year}}   CVV {{cvv}}
+{{person:upper}}
+Freeze card    Show PIN
+
+=== banking | de | mixed
+Überweisung
+Empfänger: {{person}}
+IBAN: {{iban}}
+Betrag: {{~price}}
+Verwendungszweck: Miete {{~month_year}}
+TAN eingeben: {{otp}}
+
+=== banking | de | clean
+Kontobewegungen filtern
+Zeitraum {{~date}} bis {{~date}}
+Kategorie: Lebensmittel, Miete, Versicherung
+{{~num}} Buchungen, Summe {{~price}}
+
+=== banking | de | hard
+Kontakt zur Beraterin
+{{person}} ist heute bis {{~time}} erreichbar, Durchwahl {{phone}}.
+Halten Sie bitte Ihre Telefon-PIN bereit: {{otp:pin}}
+Filiale {{~city}}
+
+=== banking | en | clean
+Security tips
+We will never ask for your full password, PIN or card number.
+Our number is on the back of your card.
+Last review of these tips: {{~date}}
+
+=== account-settings | en | plain
+Profile
+Display name    {{person}}
+Username        {{username}}
+Email           {{email}}
+Phone           {{phone}}
+Language        English (UK)
+
+=== account-settings | en | clean
+Security
+Password                     Last changed {{~date}}
+Two-factor authentication    On
+Active sessions              {{~num}}
+API tokens                   None created
+Recovery codes               {{~num}} left
+
+=== account-settings | en | hard
+Save your recovery codes
+Each code works once.
+{{otp:recovery}}
+{{otp:recovery}}
+{{otp:recovery}}
+{{otp:recovery}}
+Download    I have saved them
+
+=== account-settings | en | mixed
+Change password
+Current password    {{password}}
+New password        {{password}}
+Strength: strong
+Must be at least 12 characters
+
+=== account-settings | en | clean
+Change password
+Current password    {{~masked}}
+New password        {{~masked}}
+Confirm password    required
+Show password
+
+=== account-settings | en | hard
+Personal access tokens
+Make sure to copy your token now. You won't see it again.
+{{api_key}}
+Expires {{~date}}   Scope: read, write
+Delete
+
+=== account-settings | en | hard
+Recovery phrase
+Write these words down in order and keep them offline.
+{{password:seed}}
+Step {{~digit}} of 3    I wrote it down
+
+=== account-settings | de | plain
+Persönliche Angaben
+Anrede        Frau
+Name          {{person}}
+Geburtsdatum  {{birthdate}}
+Anschrift     {{address}}
+Mobilnummer   {{phone}}
+
+=== account-settings | de | clean
+Anmeldung und Sicherheit
+Passwort                  Zuletzt geändert am {{~date}}
+Zwei-Faktor-Anmeldung     Aktiviert
+Angemeldete Geräte        {{~num}}
+Sicherheitsfrage          Nicht festgelegt
+
+=== account-settings | de | mixed
+Neues Passwort festlegen
+Benutzername    {{username}}
+Neues Passwort  {{password}}
+Hinweis: mindestens ein Sonderzeichen
+Speichern    Abbrechen
+
+=== account-settings | en | mixed
+Set up authenticator app
+Scan the QR code or type this key by hand
+{{api_key:totp}}
+Account: {{~project}}:{{email}}
+Then enter the 6-digit code
+
+=== analytics | en | clean
+Visitors          {{~big}}   up {{~percent}}
+Sessions          {{~big}}   up {{~percent}}
+Bounce rate       {{~percent}}
+Top page          /blog/password-managers-compared
+Campaign          spring-token-sale
+
+=== analytics | en | clean
+Events
+login_success         {{~big}}
+password_reset_sent   {{~big}}
+cookie_accept         {{~big}}
+otp_failed            {{~num}}
+Release {{~version}} marked {{~date}}
+
+=== analytics | en | mixed
+Live users: {{~num}}
+{{username}}   /pricing          {{~city}}
+{{username}}   /docs/tokens      {{~city}}
+anonymous      /blog             {{~city}}
+
+=== analytics | en | hard
+Top landing pages
+/welcome                                   {{~big}}
+/reset?code={{link}}                       {{~num}}
+/invite?token={{link}}&team={{~project}}   {{~num}}
+/pricing?ref=newsletter                    {{~num}}
+
+=== analytics | en | mixed
+Report shared by {{person}}
+Sent weekly to {{email}}, {{email}}
+Metric: sign-ups by region
+Next delivery {{~date}}
+
+=== analytics | en | clean
+Experiment "Green Hill"
+Variant A   {{~percent}} conversion   n = {{~big}}
+Variant B   {{~percent}} conversion   n = {{~big}}
+Winner: not yet significant
+Seed {{~id}}
+
+=== analytics | de | clean
+Berichte
+Seitenaufrufe     {{~big}}
+Neue Kunden       {{~num}}
+Kampagne          Frühjahr Blau
+Export vom {{~date}}, Prüfsumme {{~sha}}
+
+=== analytics | de | mixed
+Aktivste Nutzer
+{{person}}    {{~num}} Sitzungen
+{{person}}    {{~num}} Sitzungen
+Gastkonto     {{~num}} Sitzungen
+Durchschnitt {{~duration}}
+
+=== health-portal | en | plain
+Patient
+{{person}}
+Born {{birthdate}}
+Insurance number {{gov_id}}
+Next appointment {{~date}}, {{~time}}
+Dr. {{person:last}}, Cardiology
+
+=== health-portal | en | mixed
+Message from your practice
+Dear {{person:first}}, your results from {{~date}} are ready.
+Sign in with the one-time PIN {{otp}}.
+Questions? Call {{phone}}
+
+=== health-portal | en | clean
+Opening hours
+Monday to Friday {{~time}} to {{~time}}
+Vaccination clinic: walk in, no name needed
+Ward {{~num}}, building C
+Lab reference range 3.5 to 5.1
+
+=== health-portal | en | hard
+Emergency contact
+{{person}} (sister)
+{{phone}}
+Lives at {{address}}
+Allergies: none recorded
+Reviewed {{~date}}
+
+=== health-portal | en | mixed
+Waiting list, {{~date}}
+{{~time}}   {{person:reversed}}   Check-up
+{{~time}}   {{person:reversed}}   Blood test
+{{~time}}   Free slot
+Room {{~num}}
+
+=== health-portal | de | plain
+Versicherte Person
+{{person:reversed}}
+geb. {{birthdate}}
+Versichertennummer {{gov_id}}
+{{address}}
+Kasse: {{~company}}
+
+=== health-portal | de | mixed
+Rezept bereit
+Für {{person}}
+Einlösen bis {{~date}} mit Code {{otp:alnum}}
+Apotheke am Markt, {{~city}}
+Zuzahlung {{~price}}
+
+=== health-portal | de | clean
+Terminarten
+Vorsorge          {{~num}} Minuten
+Impfung           {{~num}} Minuten
+Blutabnahme       nüchtern erscheinen
+Sprechzeiten {{~time}} bis {{~time}}

@@ -1,0 +1,394 @@
+=== chat | en | hard
+#ops-private
+{{person:first}}  {{~time}}
+wifi password for the new office is {{password:phrase}}
+{{person:first}}  {{~time}}
+thanks, works on my laptop
+{{~num}} replies
+
+=== chat | en | mixed
+{{person}}
+Active now
+hey, can you call me on {{phone}} when you're out of the standup?
+Seen {{~time}}
+
+=== chat | en | clean
+#releases
+deploy-bot  {{~time}}
+{{~project}} {{~version}} is live in production
+Commit {{~sha}} on {{~branch}}
+Rollback with /rollback {{~version}}
+3 thumbs up
+
+=== chat | en | hard
+Direct message
+you: which login do I use for the demo box?
+{{username}}: user is demo-admin, pw {{password}}
+{{username}}: change it after, please
+you: will do
+
+=== chat | en | clean
+#design
+What about calling the new palette Indigo Harbor?
+Or Amber Field. The secret is to keep the contrast above 4.5.
+Poll: Indigo Harbor {{~num}} votes, Amber Field {{~num}} votes
+
+=== chat | en | mixed
+{{username}} joined the channel
+{{username}} set the topic: launch checklist
+{{person}}: moving the party to my place, {{address}}
+{{person:first}}: see you at {{~time}}
+
+=== chat | de | hard
+{{person:first}}  {{~time}}
+Hier der Code für die Haustür: {{otp:pin}}
+Und das Gäste-WLAN heißt {{~project}}, Kennwort {{password:phrase}}
+{{person:first}}  {{~time}}
+Danke dir!
+
+=== chat | de | clean
+#allgemein
+Mittagessen heute um {{~time}} im Erdgeschoss.
+Bitte denkt an die Schulung zum Passwortmanager am {{~date}}.
+Raum Weimar ist wieder frei.
+
+=== chat | de | mixed
+{{person}}
+Zuletzt online {{~time}}
+Meine neue Nummer ist {{phone}}, die alte geht ab morgen nicht mehr.
+Zugestellt
+
+=== chat | en | hard
+{{person:first}}: got the text yet?
+you: yes, it says {{otp}}
+{{person:first}}: perfect, typing it in. Invoice total was {{~price}} right?
+you: right
+
+=== chat | en | mixed
+New sign-in to your workspace
+Was this you, {{person:first}}?
+Device: Chrome on macOS, {{~city}}
+If not, reset here: https://{{~host}}/reset/{{link:path}}
+This link expires in 30 minutes.
+
+=== email | en | plain
+From: {{person}} <{{email}}>
+To: {{email}}
+Subject: Contract draft, version {{~num}}
+Date: {{~date}} {{~time}}
+Hi {{person:first}}, the updated draft is attached.
+
+=== email | en | hard
+Subject: Your verification code
+Use {{otp}} to finish signing in to {{~company}}.
+The code expires in 10 minutes. We will never ask you for it by phone.
+Reference {{~ticket}}
+
+=== email | en | hard
+Welcome to {{~company}}
+Your account is ready. Sign in with the temporary password below.
+{{password}}
+You will be asked to choose a new password the first time you sign in.
+
+=== email | en | clean
+Subject: We updated our password policy
+Starting {{~date}}, passwords must have at least 12 characters.
+You do not need to do anything if yours already meets this rule.
+The {{~company}} security team
+
+=== email | en | mixed
+{{person}}
+Senior Account Manager, {{~company}}
+{{phone}} | {{email}}
+{{address}}
+Please consider the environment before printing this message.
+
+=== email | en | clean
+Inbox ({{~num}})
+{{~company}}      Your weekly digest is here          {{~time}}
+Calendar          Reminder: roadmap review            {{~time}}
+{{~company}}      {{~percent}} off annual plans       {{~date}}
+No-reply          Build {{~build}} finished           {{~date}}
+
+=== email | en | mixed
+Inbox
+{{person}}        Re: lease renewal                   {{~time}}
+{{person}}        photos from Saturday                {{~time}}
+{{~company}}      Receipt for order {{~ticket}}       {{~date}}
+{{person}}, me    dinner on Friday?                   {{~date}}
+
+=== email | de | mixed
+Von: {{person}} <{{email}}>
+An: {{person}} <{{email}}>
+Betreff: Rechnung für {{~date}}
+Sehr geehrte Damen und Herren, anbei erhalten Sie die Rechnung über {{~price}}.
+
+=== email | de | hard
+Ihr Einmalkennwort
+Bitte geben Sie {{otp:split}} auf der Anmeldeseite ein.
+Der Code ist fünf Minuten gültig. Geben Sie ihn nicht weiter.
+Ihr Team von {{~company}}
+
+=== email | de | clean
+Betreff: Wartungsfenster am {{~date}}
+Zwischen {{~time}} und {{~time}} ist das Kundenportal nicht erreichbar.
+Ihre Zugangsdaten bleiben unverändert.
+Vorgang {{~ticket}}
+
+=== email | en | hard
+Fwd: login for the shared calendar
+Hi both,
+{{person:first}} asked me to pass this on. User name is {{username}}, password is {{password}}.
+Let me know if it gives you any trouble.
+
+=== email | en | mixed
+Reset your password
+We received a request for {{email}}.
+https://{{~host}}/account/reset?token={{link}}
+If you did not ask for this, you can ignore this email.
+
+=== crm | en | plain
+Contact
+{{person}}
+Head of Procurement at {{~company}}
+Email      {{email}}
+Mobile     {{phone}}
+Address    {{address}}
+Lead source   Trade fair
+
+=== crm | en | mixed
+Open deals
+Deal                    Owner         Stage          Amount
+{{~company}} renewal    {{person}}    Negotiation    {{~price}}
+{{~company}} pilot      {{person}}    Proposal       {{~price}}
+Forecast for the quarter: {{~price}}
+
+=== crm | en | hard
+Call notes, {{~date}}
+Spoke with {{person}} about the renewal. Prefers to be reached at {{phone}} after {{~time}}.
+Partner {{person:first}} handles invoices. Budget is around {{~price}}.
+Next step: send the {{~version}} comparison sheet.
+
+=== crm | en | clean
+Account
+{{~company}}
+Industry      Logistics
+Employees     {{~big}}
+Region        {{~city}}
+Health score  {{~percent}}
+Segment       Mid-market
+
+=== crm | en | clean
+Pipeline by stage
+Qualified      {{~num}}   {{~price}}
+Proposal       {{~num}}   {{~price}}
+Won            {{~num}}   {{~price}}
+Named accounts {{~num}}, contacts {{~big}}, open tasks {{~num}}
+
+=== crm | en | hard
+Merge duplicates?
+{{person:reversed}}   {{email}}
+{{person:initial}}    {{email}}
+Same company: {{~company}}
+Keep left    Keep right    Not a match
+
+=== crm | de | plain
+Ansprechpartner
+{{person}}
+Einkauf, {{~company}}
+Telefon   {{phone}}
+E-Mail    {{email}}
+Anschrift {{address}}
+
+=== crm | de | mixed
+Aktivitäten
+{{~date}}  Anruf mit {{person}}, Ergebnis: Rückruf erbeten
+{{~date}}  Angebot {{~ticket}} über {{~price}} versendet
+{{~date}}  Notiz: Herr {{person:last}} ist bis Montag im Urlaub
+
+=== crm | de | clean
+Firma
+{{~company}}
+Branche       Maschinenbau
+Standort      {{~city}}
+Mitarbeiter   {{~big}}
+Kundenstatus  Bestandskunde seit {{~date}}
+
+=== crm | en | mixed
+Import preview, {{~num}} rows
+First name     Last name      Company
+{{person:first}}   {{person:last}}   {{~company}}
+{{person:first}}   {{person:last}}   {{~company}}
+{{person:first}}   {{person:last}}   {{~company}}
+Map columns    Continue
+
+=== support-desk | en | mixed
+Ticket {{~ticket}}
+Requester: {{person}} ({{email}})
+Subject: Cannot update payment method
+Priority: Normal    Group: Billing
+First reply due in {{~num}} hours
+
+=== support-desk | en | hard
+Customer
+Hi, my date of birth is {{birthdate}} and the phone on file should be {{phone}}.
+Agent
+Thanks, that matches. I have reset the counter on your account.
+Internal note: plan {{~version}}, region {{~city}}
+
+=== support-desk | en | hard
+Customer
+I keep getting "wrong password" even though I type {{password}} exactly.
+Agent
+Please never share your password with us. I will send you a reset link instead.
+
+=== support-desk | en | clean
+Macro: password reset
+Hello,
+You can reset your password under Settings, then Security.
+The link stays valid for 24 hours.
+Applied {{~num}} times this week
+
+=== support-desk | en | clean
+Queue overview
+New {{~num}}   Open {{~num}}   Pending {{~num}}   Solved {{~big}}
+Median first reply {{~duration}}
+Top tags: login, cookie-banner, two-factor, refund
+Satisfaction {{~percent}}
+
+=== support-desk | en | mixed
+Verify the caller
+Name on account     {{person}}
+Last four digits    {{card:last4}}
+Postal address      {{address}}
+Security word       {{password:word}}
+Mark as verified
+
+=== support-desk | de | mixed
+Anfrage {{~ticket}}
+Kundin: {{person}}, {{email}}
+Bitte senden Sie die Ersatzlieferung an {{address}}.
+Status: Wartet auf Lager    Bearbeitung: Team Nord
+
+=== support-desk | de | hard
+Kunde
+Ich habe den Code {{otp}} eingegeben, aber es passiert nichts. Meine Handynummer ist {{phone}}.
+Support
+Vielen Dank, ich habe die Sperre aufgehoben. Fehler {{~id}} ist damit behoben.
+
+=== support-desk | en | plain
+Callback list
+{{person}}   {{phone}}   Refund status
+{{person}}   {{phone}}   Delivery address
+{{person}}   {{phone}}   Cancel plan
+Updated {{~time}}
+
+=== calendar | en | mixed
+{{~time}}  1:1 with {{person}}
+{{~time}}  Roadmap review, Room Jupiter
+{{~time}}  Dentist
+{{~time}}  Call {{person:first}} about the flat, {{phone}}
+
+=== calendar | en | hard
+Quarterly planning
+{{~date}}, {{~time}} to {{~time}}
+Join with video: https://meet.{{~host}}/j/{{~id}}?pwd={{link}}
+Meeting ID {{~id}}   Passcode {{otp:alnum}}
+{{~num}} guests
+
+=== calendar | en | clean
+Week {{~num}}
+Mon  Sprint planning          {{~time}}
+Tue  Token budget workshop    {{~time}}
+Wed  Focus time
+Thu  Secret Santa draw        {{~time}}
+Fri  Demo of {{~project}}     {{~time}}
+
+=== calendar | en | mixed
+Guests
+{{person}}   Organizer
+{{email}}    Accepted
+{{email}}    Maybe
+Room Mercury (12 seats)   Accepted
+
+=== calendar | de | mixed
+Termin
+Wohnungsbesichtigung mit {{person}}
+{{~date}} um {{~time}} Uhr
+Ort: {{address}}
+Erinnerung 30 Minuten vorher
+
+=== calendar | de | clean
+{{~date}}
+{{~time}}  Teamrunde
+{{~time}}  Schulung Datenschutz, Raum Elbe
+{{~time}}  Wartung Schlüsselsystem
+Feiertag: Tag der Arbeit
+
+=== calendar | en | clean
+Availability
+Working hours {{~time}} to {{~time}}
+Time zone: {{~city}}
+Buffer between events: {{~num}} minutes
+Show as busy during focus time
+
+=== docs-wiki | en | clean
+Onboarding guide
+1. Ask your manager for access to {{~project}}.
+2. Create a password with at least four random words.
+3. Never paste tokens or cookies into this page.
+Last edited {{~date}}, version {{~num}}
+
+=== docs-wiki | en | hard
+Runbook: restoring the reporting box
+Log in as root with {{password:phrase}} and run the restore script.
+Then check {{~host}} answers on port 443.
+Owner: {{person}}   Reviewed {{~date}}
+
+=== docs-wiki | en | clean
+API reference
+GET /v1/tokens returns the tokens of the current workspace.
+Header             Example
+Authorization      Bearer <token>
+X-Api-Key          YOUR_API_KEY
+Rate limit: {{~num}} requests per minute
+
+=== docs-wiki | en | mixed
+Emergency contacts
+Building manager   {{person}}   {{phone}}
+IT on call         {{person}}   {{phone}}
+Reception          Extension {{~num}}
+Assembly point: car park, north side
+
+=== docs-wiki | en | hard
+Shared accounts (move these to the vault!)
+Service        User             Password
+Fonts          {{email}}        {{password}}
+Stock photos   {{username}}     {{password:phrase}}
+Analytics      uses SSO         none
+
+=== docs-wiki | en | clean
+Glossary
+Cookie: a small file a website stores in your browser.
+Passphrase: a password made of several words.
+Bearer token: anyone holding it can use it.
+PIN: a short numeric password.
+
+=== docs-wiki | de | clean
+Leitfaden Barrierefreiheit
+Farbe allein darf keine Information tragen.
+Formularfelder wie Name, Straße und Telefon brauchen sichtbare Beschriftungen.
+Stand: {{~date}}, Fassung {{~version}}
+
+=== docs-wiki | de | hard
+Übergabeprotokoll
+Alarmanlage: Code {{otp:pin}}, danach die Raute-Taste drücken.
+Tresor im Lager: {{otp:split}}
+Schlüssel liegt bei {{person}}.
+Zählerstand {{~big}} kWh
+
+=== docs-wiki | en | mixed
+Meeting notes, {{~date}}
+Present: {{person}}, {{person}}, {{person:first}}
+Decision: move {{~project}} to {{~city}} region
+Action: {{person:first}} to confirm the budget of {{~price}}

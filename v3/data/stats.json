@@ -1,0 +1,168 @@
+{
+  "splits": {
+    "train": {
+      "sha256": "479015e23e484b94efd3782afb8c889becf632fd24c002e5c21f04dbd3319395",
+      "rows": 10000,
+      "clean": 3800,
+      "langs": {
+        "de": 2927,
+        "en": 7073
+      },
+      "apps": 18,
+      "screens": 185,
+      "medianLength": 119,
+      "p95Length": 220,
+      "labels": {
+        "person": 3769,
+        "password": 1480,
+        "email": 1072,
+        "otp": 960,
+        "phone": 953,
+        "address": 837,
+        "api_key": 774,
+        "username": 709,
+        "finance": 531,
+        "cookie": 478,
+        "link": 369,
+        "bearer": 261,
+        "connection": 233,
+        "birthdate": 151,
+        "gov_id": 55
+      },
+      "credentialSpans": 4555,
+      "v2CandidateMisses": {
+        "phone": 84,
+        "bearer": 27,
+        "api_key": 70,
+        "person": 33,
+        "password": 42,
+        "cookie": 78,
+        "address": 76
+      }
+    },
+    "dev": {
+      "sha256": "40b5fc66bd8798103b9fadc9d5b821569c2ffa110169574ed19be273478c5c1d",
+      "rows": 500,
+      "clean": 190,
+      "langs": {
+        "en": 323,
+        "de": 177
+      },
+      "apps": 4,
+      "screens": 25,
+      "medianLength": 107,
+      "p95Length": 187,
+      "labels": {
+        "person": 179,
+        "address": 53,
+        "otp": 52,
+        "api_key": 44,
+        "username": 39,
+        "email": 38,
+        "phone": 34,
+        "cookie": 25,
+        "connection": 21,
+        "bearer": 19,
+        "password": 17
+      },
+      "credentialSpans": 178,
+      "v2CandidateMisses": {
+        "cookie": 11,
+        "person": 15,
+        "address": 5,
+        "phone": 5
+      }
+    },
+    "test": {
+      "sha256": "aeae8592aa2d2e69f510c45ab54fc34f5cca6271490d6cde09e02be2f46d41f4",
+      "rows": 1000,
+      "clean": 380,
+      "langs": {
+        "en": 725,
+        "de": 275
+      },
+      "apps": 6,
+      "screens": 46,
+      "medianLength": 116,
+      "p95Length": 222,
+      "labels": {
+        "password": 270,
+        "person": 241,
+        "username": 102,
+        "cookie": 76,
+        "email": 71,
+        "otp": 71,
+        "phone": 61,
+        "api_key": 54,
+        "finance": 51,
+        "address": 50,
+        "gov_id": 39,
+        "birthdate": 32,
+        "bearer": 30,
+        "connection": 30,
+        "link": 14
+      },
+      "credentialSpans": 545,
+      "v2CandidateMisses": {
+        "phone": 6,
+        "password": 5,
+        "cookie": 22,
+        "person": 7,
+        "api_key": 1,
+        "address": 1
+      }
+    }
+  },
+  "overlapWithEvaluation": {
+    "identicalRows": 0,
+    "sharedPrivateValues": [
+      "212-555-0109",
+      "(415) 555-0107",
+      "(212) 555-0138",
+      "greenwood",
+      "(415) 555-0186",
+      "(415) 555-0149",
+      "+1 415 555 0119",
+      "+1-415-555-0107",
+      "212-555-0144",
+      "212-555-0164"
+    ]
+  },
+  "screens": {
+    "total": 256,
+    "closestAcrossSplits": {
+      "score": 0.3888888888888889,
+      "cross": true,
+      "pair": [
+        "test: api-client | en | hard [get https invoices headers]",
+        "train: network-panel | en | hard [copy fetch https api]"
+      ]
+    },
+    "closestWithinSplit": {
+      "score": 0.46153846153846156,
+      "cross": false,
+      "pair": [
+        "test: ci-pipeline | en | hard [run deploy env key]",
+        "test: ci-pipeline | en | clean [run deploy env key]"
+      ]
+    }
+  },
+  "variety": {
+    "v2First10000": {
+      "rows": 10000,
+      "distinctLayoutsPer1000": 729,
+      "contextWordsSeen10Times": 145,
+      "distinctNames": 793,
+      "multiwordPasswords": 0,
+      "multilineRows": 2128
+    },
+    "v3": {
+      "rows": 10000,
+      "distinctLayoutsPer1000": 732,
+      "contextWordsSeen10Times": 1486,
+      "distinctNames": 2594,
+      "multiwordPasswords": 429,
+      "multilineRows": 7386
+    }
+  }
+}
