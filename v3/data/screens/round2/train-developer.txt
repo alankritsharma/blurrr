@@ -1,0 +1,254 @@
+=== terminal | en | hard
+$ cat ~/.ssh/id_ed25519
+-----BEGIN OPENSSH PRIVATE KEY-----
+{{private_key}}
+-----END OPENSSH PRIVATE KEY-----
+$ ls ~/.ssh | wc -l
+{{~digit}}
+
+=== terminal | de | hard
+$ openssl genrsa 2048
+RSA-Schlüssel wird erzeugt, 2048 Bit
+-----BEGIN PRIVATE KEY-----
+{{private_key}}
+-----END PRIVATE KEY-----
+
+=== terminal | en | clean
+$ ssh-keygen -lf id_ed25519.pub
+256 SHA256:{{~fingerprint}} deploy@{{~project}} (ED25519)
+$ ssh-add -l
+The agent has no identities.
+
+=== terminal | en | mixed
+$ ssh deploy@{{ip}}
+Last login: {{~date}} {{~time}} from {{ip}}
+deploy@web-1:~$ uptime
+{{~time}} up {{~num}} days, load average: 0.{{~num}}
+
+=== terminal | en | hard
+$ sudo cat /etc/wireguard/wg0.conf
+[Interface]
+PrivateKey = {{api_key:base64}}
+Address = {{~local_ip}}/24
+[Peer]
+Endpoint = {{ip}}:51820
+PersistentKeepalive = 25
+
+=== terminal | en | hard
+$ pg_dump "postgresql://backup:{{connection}}@{{~host}}:5432/{{~project}}" > dump.sql
+$ ls -lh dump.sql
+-rw-r--r-- 1 deploy deploy {{~size}} dump.sql
+
+=== terminal | en | hard
+$ kubectl config view --raw
+clusters:
+- cluster:
+    server: https://{{ip}}:6443
+users:
+- user:
+    token: {{bearer:jwt}}
+
+=== terminal | en | clean
+$ ip -brief addr
+lo       UNKNOWN   127.0.0.1/8
+eth0     UP        {{~local_ip}}/24
+docker0  DOWN      172.17.0.1/16
+$ uname -r
+{{~version4}}
+
+=== code-editor | en | hard
+certs/server.key
+-----BEGIN RSA PRIVATE KEY-----
+{{private_key}}
+-----END RSA PRIVATE KEY-----
+
+=== code-editor | en | hard
+service-account.json
+{
+  "type": "service_account",
+  "project_id": "{{~project}}",
+  "private_key_id": "{{~sha_long}}",
+  "private_key": "-----BEGIN PRIVATE KEY-----\n{{private_key:inline}}\n-----END PRIVATE KEY-----\n",
+  "client_email": "{{email}}"
+}
+
+=== code-editor | en | hard
+k8s/secret.yaml
+kind: Secret
+metadata:
+  name: {{~project}}-queue
+stringData:
+  url: amqp://worker:{{connection}}@rabbit:5672/jobs
+  replicas: "{{~digit}}"
+
+=== code-editor | de | hard
+config.php
+// Zugang zur Testdatenbank, bitte nicht einchecken
+$dsn = 'mysql://tester:{{connection}}@{{~host}}/{{~project}}';
+$timeout = {{~num}};
+
+=== code-editor | en | clean
+.env.example
+DATABASE_URL=postgres://USER:PASSWORD@localhost:5432/app
+REDIS_URL=redis://localhost:6379
+BIND_ADDRESS={{~local_ip}}
+JWT_SECRET=change-me-before-deploying
+
+=== code-editor | en | hard
+smoke_test.sh
+# valid until {{~date}}
+curl -H "Authorization: Bearer {{bearer:opaque}}" \
+     https://{{~host}}/health
+echo "exit code $?"
+
+=== cloud-console | en | hard
+Key pair created
+Save this private key. It cannot be downloaded again.
+{{private_key}}
+Fingerprint SHA256:{{~fingerprint}}
+Done
+
+=== cloud-console | en | mixed
+Firewall rules
+allow-office    TCP 22     {{ip}}/32     {{person}}
+allow-vpn       TCP 443    {{ip}}/32     {{person}}
+deny-all        Any        0.0.0.0/0     system
+
+=== cloud-console | en | clean
+Subnets
+private-a   {{~local_ip}}/24   eu-west-1a   {{~num}} free
+private-b   {{~local_ip}}/24   eu-west-1b   {{~num}} free
+Image version {{~version4}}
+
+=== cloud-console | de | mixed
+Virtuelle Maschine
+Name              {{~project}}
+Öffentliche IP    {{ip}}
+Private IP        {{~local_ip}}
+Abbild            {{~version4}}
+
+=== database-client | en | hard
+Edit connection
+URL    postgresql://analyst:{{connection}}@{{~host}}:5432/{{~project}}
+SSL    required
+Last connected {{~date}}
+Duplicate    Delete
+
+=== database-client | de | mixed
+Verbindung bearbeiten
+Typ     MariaDB
+Adresse mariadb://bericht:{{connection}}@{{~host}}:3306/lager
+Zuletzt verwendet {{~date}}
+
+=== database-client | en | hard
+SELECT email, last_ip, birth_date FROM customers LIMIT 2;
+{{email}} | {{ip}} | {{birthdate}}
+{{email}} | {{ip}} | {{birthdate}}
+(2 rows)
+
+=== issue-tracker | en | hard
+Worker cannot reach the cache
+redis.exceptions.ConnectionError: Error 111 connecting to
+redis://default:{{connection}}@{{~host}}:6379/0
+Started after {{~version}}. Assigned to {{person}}.
+
+=== issue-tracker | en | mixed
+Abuse report
+Source address  {{ip}}
+Hits            {{~big}} in {{~num}} minutes
+Path            /login
+Blocked by {{person:first}} at {{~time}}
+
+=== log-viewer | en | hard
+{{ip}} - - [{{~date}} {{~time}}] "GET /login HTTP/1.1" 200 {{~id}}
+{{ip}} - - [{{~date}} {{~time}}] "POST /session HTTP/1.1" 302 0
+{{~local_ip}} - - [{{~date}} {{~time}}] "GET /health HTTP/1.1" 200 2
+
+=== log-viewer | en | hard
+{{~time}} level=info msg="login ok" user={{username}} ip={{ip}}
+{{~time}} level=info msg="session created" sid={{cookie:value}}
+{{~time}} level=warn msg="slow query" took={{~duration}}
+
+=== log-viewer | en | clean
+{{~time}} [main] Starting {{~project}} {{~version4}} on port {{~port}}
+{{~time}} [main] Listening on {{~local_ip}}:{{~port}}
+{{~time}} [auth] token signing key loaded, value hidden
+{{~time}} [main] Ready in {{~duration}}
+
+=== log-viewer | en | hard
+{{~time}} DEBUG outgoing request
+  url=https://{{~host}}/callback?code={{link}}&state=ok
+  authorization=Bearer {{bearer}}
+{{~time}} DEBUG response 200 in {{~duration}}
+
+=== log-viewer | de | mixed
+{{~time}} WARNUNG Fehlgeschlagene Anmeldung von {{ip}}
+{{~time}} WARNUNG Benutzer {{username}} gesperrt für {{~num}} Minuten
+{{~time}} INFO Sicherung abgeschlossen, {{~size}}
+
+=== elements-panel | en | hard
+<form action="/login" method="post">
+  <input name="user" value="{{email}}">
+  <input type="password" name="pw" value="{{password}}">
+  <button>Sign in</button>
+</form>
+
+=== elements-panel | en | hard
+<head>
+  <meta name="csrf-token" content="{{bearer:opaque}}">
+  <meta name="release" content="{{~version}}">
+  <title>{{~project}} admin</title>
+</head>
+
+=== elements-panel | en | mixed
+<li class="member">
+  <span class="name">{{person}}</span>
+  <a href="mailto:{{email}}">Write</a>
+  <a href="https://{{~host}}/invite?token={{link}}">Copy invite</a>
+</li>
+
+=== elements-panel | en | clean
+<label for="pw">Password</label>
+<input id="pw" type="password" placeholder="Password" autocomplete="current-password">
+<input type="hidden" name="step" value="{{~digit}}">
+<span class="hint">Your PIN has 4 digits</span>
+
+=== elements-panel | de | mixed
+<dl>
+  <dt>Kunde</dt><dd>{{person}}</dd>
+  <dt>Kundennummer</dt><dd>{{customer_id}}</dd>
+  <dt>Tarif</dt><dd>Komfort</dd>
+</dl>
+
+=== network-panel | en | hard
+Response
+{
+  "access_token": "{{bearer:jwt}}",
+  "refresh_token": "{{bearer:opaque}}",
+  "token_type": "Bearer",
+  "expires_in": 3600
+}
+
+=== network-panel | en | hard
+Name          socket?access_token={{link}}
+Status        101 Switching Protocols
+Type          websocket
+Remote address  {{ip}}:443
+
+=== chat | en | hard
+{{person:first}}  {{~time}}
+staging db is postgres://qa:{{connection}}@{{~host}}/main
+{{person:first}}  {{~time}}
+🙏 thanks, connecting now
+
+=== chat | de | hard
+{{username}}  {{~time}}
+Nimm zum Testen diesen Token: {{bearer:jwt}}
+{{username}}  {{~time}}
+👍 läuft, Antwort kommt in {{~duration}}
+
+=== docs-wiki | en | hard
+Connection strings (internal)
+Orders     mysql://orders:{{connection}}@{{~host}}/orders
+Search     https://search:{{connection}}@{{~host}}:9200
+Mail       see the vault

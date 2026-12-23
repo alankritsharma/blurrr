@@ -1,0 +1,231 @@
+=== chat | en | otp:six
+hide: your login code is {{value}}
+hide: {{value}} is the code, it expires in {{~num}} minutes
+hide: they texted me {{value}}, typing it now
+show: build {{value}} is live
+show: we just passed {{value}} downloads 🎉
+show: ticket {{value}} can be closed
+
+=== email | en | otp:six
+hide: Use {{value}} to confirm it's you.
+hide: Verification code: {{value}}
+hide: Enter {{value}} on the sign-in page.
+show: Order {{value}} has shipped.
+show: Your parcel weighs less than case {{value}}.
+show: Invoice number: {{value}}
+
+=== email | de | otp:six
+hide: Ihr Bestätigungscode lautet {{value}}.
+hide: Einmalcode: {{value}}
+hide: Bitte geben Sie {{value}} ein.
+show: Ihre Bestellung {{value}} wurde versandt.
+show: Rechnungsnummer: {{value}}
+show: Vorgang {{value}} ist abgeschlossen.
+
+=== account-settings | en | otp:four
+hide: Your new PIN is {{value}}
+hide: PIN  {{value}}  Hide
+hide: Screen lock code {{value}}
+show: Member since {{value}} days ago
+show: Storage used: {{value}} files
+show: Release {{value}}
+
+=== banking | en | card:last4
+hide: Card ending in {{value}}
+hide: Visa •••• {{value}}
+hide: Debit card, last four digits {{value}}
+show: Branch {{value}}, {{~city}}
+show: {{value}} transactions this year
+show: Form {{value}} (PDF)
+
+=== banking | de | otp:six
+hide: TAN: {{value}}
+hide: Freigabecode {{value}} eingeben
+hide: Ihre TAN für die Überweisung ist {{value}}
+show: Auftragsnummer {{value}}
+show: Kurs aktualisiert, Meldung {{value}}
+show: {{value}} Kunden nutzen die App
+
+=== terminal | en | api_key:hex40
+hide: API_KEY={{value}}
+hide: export SIGNING_SECRET={{value}}
+hide: token: {{value}}
+show: commit {{value}}
+show: sha1sum: {{value}}  release.tar.gz
+show: HEAD is now at {{value}}
+
+=== code-editor | en | api_key:hex40
+hide: const apiSecret = "{{value}}";
+hide: client_secret: {{value}}
+hide: "authToken": "{{value}}"
+show: "integrity": "sha1-{{value}}"
+show: uses: actions/checkout@{{value}}
+show: const EXPECTED_CHECKSUM = "{{value}}";
+
+=== network-panel | en | api_key:uuid
+hide: x-api-key: {{value}}
+hide: api_token={{value}}
+hide: x-auth-secret: {{value}}
+show: x-request-id: {{value}}
+show: traceparent-id: {{value}}
+show: etag: "{{value}}"
+
+=== database-client | en | api_key:uuid
+hide: api_key       {{value}}
+hide: secret_token  {{value}}
+hide: UPDATE apps SET token = '{{value}}';
+show: row_id        {{value}}
+show: event_uuid    {{value}}
+show: DELETE FROM jobs WHERE job_id = '{{value}}';
+
+=== cloud-console | en | api_key:hex64
+hide: Secret value: {{value}}
+hide: Encryption key  {{value}}  Copy
+hide: Signing secret {{value}}
+show: Image digest: sha256:{{value}}
+show: Template hash  {{value}}
+show: Snapshot checksum {{value}}
+
+=== issue-tracker | en | password:plain
+hide: test account password: {{value}}
+hide: log in with {{value}} as the password
+hide: pw is {{value}} (rotate later)
+show: rename the variable to {{value}}
+show: fails when the search term is {{value}}
+show: sample input: {{value}}
+
+=== docs-wiki | en | password:phrase
+hide: The vault passphrase is {{value}}
+hide: Wi-Fi password: {{value}}
+hide: Unlock the archive with "{{value}}"
+show: Example headline: {{value}}
+show: The workshop was called "{{value}}"
+show: Alt text: {{value}}
+
+=== docs-wiki | de | password:phrase
+hide: Das WLAN-Kennwort ist {{value}}
+hide: Passphrase: {{value}}
+hide: Tresor öffnen mit „{{value}}“
+show: Beispieltext: {{value}}
+show: Der Workshop hieß „{{value}}“
+show: Bildunterschrift: {{value}}
+
+=== support-desk | en | password:word
+hide: Security word: {{value}}
+hide: The caller's memorable word is {{value}}
+hide: Old password was {{value}}
+show: Tag: {{value}}
+show: The customer ordered the {{value}} edition
+show: Search results for {{value}}
+
+=== crm | en | person:last
+hide: Mr {{value}} called about the invoice
+hide: Last name: {{value}}
+hide: Meeting with Ms {{value}} at {{~time}}
+show: {{value}} & Partners renewed for a year
+show: Account: {{value}} Industries
+show: The {{value}} Hotel, {{~city}}
+
+=== crm | de | person:last
+hide: Rückruf an Herrn {{value}}
+hide: Nachname: {{value}}
+hide: Termin mit Frau {{value}} um {{~time}}
+show: Firma {{value}} GmbH
+show: {{value}} Maschinenbau AG, {{~city}}
+show: Hotel {{value}}, Tagungsraum 2
+
+=== chat | en | person:first
+hide: {{value}} is typing…
+hide: ask {{value}}, they were in the call
+hide: {{value}}: on my way
+show: storm {{value}} closed the airport
+show: deploying the {{value}} release tonight
+show: is the {{value}} font free to use?
+
+=== calendar | en | person:full
+hide: 1:1 with {{value}}
+hide: {{value}} declined
+hide: Birthday: {{value}}
+show: Tour of the {{value}} Museum
+show: Lecture hall "{{value}}"
+show: {{value}} Memorial Run, {{~city}}
+
+=== analytics | en | username:word
+hide: Signed in as {{value}}
+hide: User {{value}} viewed 3 pages
+hide: @{{value}} mentioned you
+show: Campaign {{value}} ended
+show: Segment name: {{value}}
+show: utm_campaign={{value}}
+
+=== insurance | en | birthdate
+hide: Date of birth: {{value}}
+hide: Born {{value}}
+hide: DOB {{value}}, non-smoker
+show: Office opened {{value}}
+show: Founded on {{value}}
+show: Song first released {{value}}
+
+=== health-portal | de | birthdate
+hide: Geburtsdatum: {{value}}
+hide: geb. {{value}}
+hide: Patient geboren am {{value}}
+show: Studie veröffentlicht am {{value}}
+show: Praxis eröffnet am {{value}}
+show: Leitlinie vom {{value}}
+
+=== billing | en | customer_id
+hide: Customer number {{value}}
+hide: Your account ID is {{value}}
+hide: Customer {{value}}, please quote this when you call
+show: Part number {{value}}
+show: Price list {{value}}
+show: Invoice {{value}}, due {{~date}}
+
+=== billing | de | customer_id
+hide: Kundennummer {{value}}
+hide: Ihre Kunden-Nr.: {{value}}
+hide: Kunde {{value}}, bitte immer angeben
+show: Artikelnummer {{value}}
+show: Preisliste {{value}}
+show: Rechnung {{value}} vom {{~date}}
+
+=== car-rental | en | license_plate
+hide: Your car: {{value}}
+hide: Registration {{value}}
+hide: Vehicle returned, plate {{value}}
+show: Engine part {{value}}
+show: Shelf {{value}}
+show: Form {{value}}, version 2
+
+=== network-panel | en | link
+hide: https://{{~host}}/reset?token={{value}}
+hide: https://{{~host}}/invite/accept?key={{value}}
+hide: https://{{~host}}/file?sig={{value}}
+show: https://{{~host}}/app.js?v={{value}}
+show: https://{{~host}}/img/hero.png?hash={{value}}
+show: https://{{~host}}/feed?cursor={{value}}
+
+=== tax-office | en | gov_id:tax
+hide: Your tax ID: {{value}}
+hide: Taxpayer number {{value}}
+hide: TIN on file {{value}}
+show: Form serial {{value}}
+show: Notice number {{value}}
+show: Barcode {{value}}
+
+=== log-viewer | en | api_key:opaque
+hide: auth token={{value}}
+hide: using secret {{value}}
+hide: x-api-key={{value}}
+show: cursor={{value}}
+show: cache key {{value}} hit
+show: job {{value}} finished
+
+=== health-portal | en | otp:six
+hide: One-time PIN {{value}}
+hide: Sign-in code: {{value}}
+hide: Read this code to the nurse: {{value}}
+show: Batch {{value}}
+show: Leaflet {{value}}, printed {{~month_year}}
+show: Steps this month: {{value}}

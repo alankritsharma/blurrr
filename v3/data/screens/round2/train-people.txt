@@ -1,0 +1,229 @@
+=== insurance | en | plain
+Policy holder
+Name             {{person}}
+Date of birth    {{birthdate}}
+Customer number  {{customer_id}}
+Policy type      Home contents
+Renewal          {{~date}}
+
+=== insurance | en | mixed
+Claim {{~ticket}}
+Vehicle        {{license_plate}}
+Driver         {{person}}
+Other party    {{person}}, {{phone}}
+Estimate       {{~price}}
+
+=== insurance | de | plain
+Versicherungsnehmerin
+{{person}}, geb. {{birthdate}}
+Kundennummer {{customer_id}}
+Kennzeichen {{license_plate}}
+Beitrag {{~price}} im Monat
+
+=== insurance | en | clean
+Cover at a glance
+Liability          up to {{~price}}
+Windscreen         excess {{~price}}
+Product code       HC-{{~num}}
+Average claim time {{~num}} days
+
+=== insurance | en | hard
+Call transcript
+"Can you confirm your date of birth?" "Sure, {{birthdate}}."
+"And the registration?" "It's {{license_plate}}."
+"Thank you, the excess is {{~price}}."
+
+=== car-rental | en | mixed
+Rental agreement
+Renter            {{person}}
+Licence number    {{gov_id:passport}}
+Vehicle           Compact, {{license_plate}}
+Mileage out       {{~big}}
+
+=== car-rental | en | clean
+Choose a car
+Compact    Model C3-{{~num}}     {{~price}} per day
+Estate     Model E5-{{~num}}     {{~price}} per day
+Pick-up {{~city}}, {{~time}}
+Quote {{~ticket}}
+
+=== car-rental | de | mixed
+Fahrzeugübergabe
+Kennzeichen     {{license_plate}}
+Fahrer          {{person}}
+Führerschein    {{gov_id:passport}}
+Kilometerstand  {{~big}}
+
+=== parking | en | mixed
+Active session
+{{license_plate}}
+Zone {{~num}}, {{~city}}
+Ends at {{~time}}
+Extend    Stop
+
+=== parking | de | mixed
+Parkvorgang läuft
+Fahrzeug {{license_plate}}
+Zone {{~num}}   bis {{~time}}
+Kosten bisher {{~price}}
+
+=== parking | en | clean
+Tariffs
+Zone {{~num}}   {{~price}} per hour
+Zone {{~num}}   {{~price}} per hour
+Maximum stay {{~num}} hours
+Sign number P-{{~num}}
+
+=== tax-office | en | hard
+Your return
+Social Security number   {{gov_id:ssn}}
+Spouse                   {{person}}
+Spouse date of birth     {{birthdate}}
+Refund estimate          {{~price}}
+
+=== tax-office | de | plain
+Steuererklärung
+Name            {{person}}
+Steuer-ID       {{gov_id:tax}}
+Geburtsdatum    {{birthdate}}
+Abgabefrist     {{~date}}
+
+=== tax-office | en | mixed
+Identity check
+We matched {{gov_id:ssn}} with the date of birth {{birthdate}}.
+Reference {{~ticket}}
+Continue to step {{~digit}}
+
+=== tax-office | en | clean
+Key dates
+Form 1040 due          {{~date}}
+Extension deadline     {{~date}}
+Helpline hours         {{~time}} to {{~time}}
+Leaflet number 2026-{{~num}}
+
+=== tax-office | de | hard
+Rückfrage zum Bescheid
+Guten Tag {{person}}, zu Ihrer Steuernummer {{gov_id:tax}} fehlt noch ein Beleg.
+Bitte antworten Sie bis {{~date}}.
+Aktenzeichen {{~ticket}}
+
+=== banking | en | hard
+Verify your identity
+Passport number   {{gov_id:passport}}
+Date of birth     {{birthdate}}
+Issued            {{~date}}
+Photo accepted    Continue
+
+=== banking | de | mixed
+Stammdaten
+Kundennummer      {{customer_id}}
+Ausweisnummer     {{gov_id:passport}}
+Name              {{person}}
+Letzte Prüfung    {{~date}}
+
+=== health-portal | en | plain
+Register with us
+Full name             {{person}}
+NHS or insurance no.  {{gov_id}}
+Date of birth         {{birthdate}}
+Preferred clinic      {{~city}}
+
+=== health-portal | de | mixed
+Impfnachweis
+{{person}}
+Geboren am {{birthdate}}
+Ausweisnummer {{gov_id:passport}}
+Chargennummer {{~build}}
+
+=== crm | en | mixed
+Customer {{customer_id}}
+{{person}}, birthday {{birthdate}}
+Last order {{~ticket}}, {{~price}}
+Prefers email
+
+=== support-desk | en | hard
+Customer
+My customer number is {{customer_id}} and the order was {{~ticket}}.
+Agent
+Got it. I can see order {{~ticket}} left {{~city}} on {{~date}}.
+
+=== support-desk | de | mixed
+Rückruf gewünscht
+Kundennummer {{customer_id}}
+{{person}}, {{phone}}
+Thema: Vertrag {{~version}}
+
+=== billing | en | mixed
+Statement
+Customer no.   {{customer_id}}
+Invoice no.    {{~ticket}}
+Period         {{~month_year}}
+Amount due     {{~price}}
+
+=== billing | de | mixed
+Ihre Rechnung
+Kunden-Nr. {{customer_id}}
+Rechnungs-Nr. {{~ticket}}
+Fällig am {{~date}}
+Betrag {{~price}}
+
+=== shop-checkout | en | clean
+Reorder
+SKU {{~id}}        In stock
+Order {{~ticket}}  Delivered {{~date}}
+Shelf label B-{{~num}}
+Loyalty tier: Silver
+
+=== account-settings | en | mixed
+Recent activity
+Signed in   Chrome on Windows   {{ip}}   {{~city}}
+Signed in   Safari on iPhone    {{ip}}   {{~city}}
+Password changed {{~date}}
+
+=== account-settings | de | mixed
+Letzte Anmeldungen
+{{~date}}   {{ip}}   {{~city}}
+{{~date}}   {{ip}}   {{~city}}
+Alle anderen Geräte abmelden
+
+=== account-settings | en | hard
+Confirm it's you
+Born {{birthdate}}
+ID ending in the same digits as {{gov_id:ssn}}
+Customer since {{~date}}
+
+=== email | en | mixed
+{{person}} shared a folder with you
+"{{~project}} photos", {{~num}} items
+https://{{~host}}/s/{{link:path}}
+The link stops working on {{~date}}
+
+=== email | de | hard
+Anmelden ohne Passwort
+Klicken Sie auf den Link, um sich als {{email}} anzumelden:
+https://{{~host}}/login?key={{link}}
+Gültig bis {{~time}} Uhr
+
+=== calendar | en | mixed
+Subscribe from another app
+Private address in iCal format
+https://{{~host}}/ical/private-{{link:path}}/basic.ics
+Anyone with this address can see all event details.
+
+=== docs-wiki | en | mixed
+Share this page
+Anyone with the link can edit
+https://{{~host}}/d/{{link:path}}/edit
+Owner {{person}}, {{~num}} views
+
+=== chat | en | mixed
+{{person:first}}  {{~time}}
+📎 the recording is here: https://{{~host}}/rec?access={{link}}
+{{person:first}}  {{~time}}
+link works, skipping to minute {{~num}} 😄
+
+=== analytics | en | hard
+Referrers
+https://{{~host}}/join?invite={{link}}   {{~num}}
+https://{{~host}}/blog?utm=spring        {{~num}}
+Visitor {{ip}}, {{~city}}
