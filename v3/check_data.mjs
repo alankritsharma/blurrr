@@ -7,9 +7,11 @@ import { candidates, assemble } from "../v2/tiny-v2.mjs";
 
 const splits = ["train", "dev", "test"];
 const read = path => readFileSync(path, "utf8").trim().split("\n").map(JSON.parse);
-const rounds = { splits: "", round2: "-round2" };
+const rounds = { splits: "", round2: "-round2", round3: "-round3" };
 const data = Object.fromEntries(splits.map(split => [split, read(`v3/data/${split}.jsonl`)]));
 const extra = Object.fromEntries(splits.map(split => [split, read(`v3/data/${split}-round2.jsonl`)]));
+const sourced = Object.fromEntries(splits.map(split => [split, read(`v3/data/${split}-round3.jsonl`)]));
+const byRound = { splits: data, round2: extra, round3: sourced };
 const critical = new Set(["password", "api_key", "otp", "cookie", "link", "bearer", "connection"]);
 
 // Each labeled slice must look like its label. A shifted offset breaks these quickly.
@@ -42,7 +44,11 @@ const luhn = value => [...value].reverse().reduce((sum, digit, i) => {
 const iban = value => [...(value.slice(4) + value.slice(0, 4))].map(c => parseInt(c, 36)).join("")
   .match(/\d{1,7}/g).reduce((rest, part) => Number(BigInt(rest + part) % 97n).toString(), "") === "1";
 
-const report = { splits: {}, round2: {} };
+// Real vendor formats would trip secret scanners, and could be someone's key.
+const vendorKey = /\b(?:gh[pousr]_\w{20}|github_pat_|glpat-|sk_(?:live|test)_|AKIA\w{12}|ASIA\w{12}|AIza\w|xox[abprs]-|sk-(?:ant|proj)|SG\.\w{10}|dop_v1_|npm_\w{20}|hooks\.slack)/;
+const publicIp = /(?<![\d.])(?!0\.0\.0\.0|10\.|127\.|192\.168\.|172\.(?:1[6-9]|2\d|3[01])\.)(?:\d{1,3}\.){3}\d{1,3}(?![\d.])/;
+
+const report = { splits: {}, round2: {}, round3: {} };
 const failures = [];
 const labelOf = new Map();
 const owner = { app: new Map(), screen: new Map(), text: new Map(), value: new Map() };
@@ -53,9 +59,9 @@ function claim(kind, key, split) {
 }
 
 for (const [round, suffix] of Object.entries(rounds)) for (const split of splits) {
-  const rows = suffix ? extra[split] : data[split];
+  const rows = byRound[round][split];
   const labels = {}, langs = {}, lengths = [], uncovered = {}, kinds = {};
-  for (const { id, lang, app, screen, text, spans, part, noise } of rows) try {
+  for (const { id, lang, app, screen, text, spans, part, noise, origin } of rows) try {
     if (part) kinds[noise ?? part] = (kinds[noise ?? part] ?? 0) + 1;
     // One value may be shortened here, so it alone need not match its full shape.
     let shortened = noise === "cut-off" || noise === "typing" ? 1 : 0;
@@ -91,6 +97,12 @@ for (const [round, suffix] of Object.entries(rounds)) for (const split of splits
     for (const { start, end } of spans) {
       const value = text.slice(start, end);
       if (value.length > 3) assert(!visible.toLowerCase().includes(value.toLowerCase()), id + " also shows a private value unlabeled");
+    }
+    assert.doesNotMatch(text, vendorKey, id + " contains a real vendor key format");
+    if (round === "round3") {
+      assert(origin, id + " does not name its source");
+      assert.doesNotMatch(visible, publicIp, id + " leaves an IP address unlabeled");
+      assert.doesNotMatch(visible, part === "interface" ? /@@|%\{/ : /@@/, id + " has a leftover placeholder");
     }
     // Could v2's tokenizer and parser hide each value completely if every decision were right?
     const { parts, mandatory } = candidates(text);
@@ -135,6 +147,17 @@ for (const split of splits) {
   report.round2[split].pairs = pairs.size;
 }
 
+// GitLab wording of three words or more belongs to one split. Short labels such as Status may repeat.
+const wording = Object.fromEntries(splits.map(split => [split, new Set(sourced[split].filter(row => row.part === "interface").flatMap(row => {
+  let last = 0, outside = "";
+  for (const { start, end } of row.spans) { outside += row.text.slice(last, start) + "<value>"; last = end; }
+  return (outside + row.text.slice(last)).split(/\n|\t| {2,}| \| | · |: /).map(line => line.trim().toLowerCase());
+}).filter(line => !/\d/.test(line) && (line.replace(/<[\w-]+>/g, "").match(/\p{L}+/gu) ?? []).length > 3))]));
+for (const split of ["dev", "test"]) {
+  const shared = [...wording[split]].filter(line => wording.train.has(line));
+  assert(!shared.length, `${split} repeats training text: ${shared.slice(0, 3).join(" / ")}`);
+}
+
 // The evaluation files must stay independent of this training data.
 const held = ["v1/data/test", "v2/data/test", "v2/data/dev", "v2/data/nemotron-fresh", "v2/data/documents-dev",
               "shared/data/nemotron", "shared/data/screenleak"].flatMap(name => read(name + ".jsonl"));
@@ -142,7 +165,7 @@ const heldText = held.map(row => (row.text ?? row.window).toLowerCase());
 const known = new Set(heldText);
 const blob = heldText.join("\n");
 report.overlapWithEvaluation = {
-  identicalRows: [...data.train, ...extra.train].filter(r => known.has(r.text.toLowerCase())).length,
+  identicalRows: [...data.train, ...extra.train, ...sourced.train].filter(r => known.has(r.text.toLowerCase())).length,
   sharedPrivateValues: [...owner.value].filter(([value, split]) => split === "train" && blob.includes(value)).map(([v]) => v),
 };
 assert.equal(report.overlapWithEvaluation.identicalRows, 0);
@@ -196,7 +219,8 @@ function variety(rows) {
            contextWordsSeen10Times: [...words.values()].filter(n => n >= 10).length,
            distinctNames: names.size, multiwordPasswords: phrases, multilineRows: multiline };
 }
-report.variety = { v2First10000: variety(read("v2/data/train.jsonl").slice(0, 10000)), v3: variety(data.train), v3WithRound2: variety([...data.train, ...extra.train]) };
+report.variety = { v2First10000: variety(read("v2/data/train.jsonl").slice(0, 10000)), v3: variety(data.train), v3WithRound2: variety([...data.train, ...extra.train]),
+  v3WithRound3: variety([...data.train, ...extra.train, ...sourced.train]) };
 writeFileSync("v3/data/stats.json", JSON.stringify(report, null, 2) + "\n");
 console.log(JSON.stringify(report, null, 1));
 console.log("All checks passed");

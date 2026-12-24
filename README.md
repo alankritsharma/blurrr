@@ -15,7 +15,7 @@ The standalone weights, inference code and benchmark records are also available 
 
 - [v1](v1/BENCHMARK.md) contains the original model, synthetic data, training scripts, [pre-training pilot results](v1/PILOT.md), the benchmark runners, and raw measurements.
 - [v2](v2/BENCHMARK.md) contains the second model, [three additional fitted candidates](v2/models/candidates/README.md), the [dataset card](v2/data/README.md), the [boundary checks](v2/benchmarks/boundaries.mjs), and raw fit and benchmark results.
-- [v3](v3/HOW_DATA_IS_CREATED.md) contains varied synthetic UI data for a future model, a guide to how it is created, its [data card](v3/data/README.md), generator and an independent check. It also has a [capture tool](v3/capture/README.md) for building a test set from real apps. No v3 model exists yet.
+- [v3](v3/HOW_DATA_IS_CREATED.md) contains varied UI data with fictional private values for a future model, a guide to how it is created, its [data card](v3/data/README.md), generator and an independent check. It also has a [capture tool](v3/capture/README.md) for building a test set from real apps. No v3 model exists yet.
 - [shared](shared/DATA.md) contains public evaluation subsets, their attribution, shared scoring code and the Newmean baseline adapter.
 
 ## Run a detector
@@ -54,4 +54,4 @@ The benchmark runs write fresh results under `.cache`. Archived measurements are
 
 ## License
 
-The original code, model weights and synthetic data are licensed under the [Apache License 2.0](LICENSE). The NVIDIA Nemotron-PII and ScreenLeak subsets under `shared/data` and `v2/data` keep their upstream [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licenses. See [data attribution](shared/DATA.md).
+The original code, model weights and synthetic data are licensed under the [Apache License 2.0](LICENSE). The NVIDIA Nemotron-PII and ScreenLeak subsets under `shared/data` and `v2/data` keep their upstream [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licenses. The v3 round three files under `v3/data` contain text from GitLab (MIT), Gretel (Apache 2.0) and open-source code files, which keep their own licenses. See [data attribution](shared/DATA.md).

@@ -280,6 +280,139 @@
       "pairs": 100
     }
   },
+  "round3": {
+    "train": {
+      "sha256": "abf2c0753ee566283247d4d188069fd8e03b223a3dd673e7829806ff9140f456",
+      "kinds": {
+        "interface": 4200,
+        "documents": 1200,
+        "code": 600
+      },
+      "rows": 6000,
+      "clean": 2886,
+      "langs": {
+        "en": 3881,
+        "de": 2119
+      },
+      "apps": 429,
+      "screens": 1803,
+      "medianLength": 101,
+      "p95Length": 286,
+      "labels": {
+        "person": 1265,
+        "api_key": 1053,
+        "email": 763,
+        "username": 513,
+        "address": 468,
+        "gov_id": 437,
+        "birthdate": 406,
+        "customer_id": 319,
+        "phone": 302,
+        "password": 299,
+        "ip": 266,
+        "finance": 263,
+        "license_plate": 111,
+        "otp": 56,
+        "link": 41,
+        "private_key": 23,
+        "bearer": 1
+      },
+      "credentialSpans": 1450,
+      "v2CandidateMisses": {
+        "password": 10,
+        "api_key": 36,
+        "ip": 46,
+        "phone": 23,
+        "person": 9,
+        "private_key": 19
+      }
+    },
+    "dev": {
+      "sha256": "6f46b0d961cfe532be80287ee3e1455cdeed25755292fc1b2bfb35dbb8ba8209",
+      "kinds": {
+        "interface": 260,
+        "documents": 90,
+        "code": 50
+      },
+      "rows": 400,
+      "clean": 197,
+      "langs": {
+        "de": 134,
+        "en": 266
+      },
+      "apps": 23,
+      "screens": 122,
+      "medianLength": 99,
+      "p95Length": 264,
+      "labels": {
+        "person": 98,
+        "api_key": 73,
+        "email": 49,
+        "birthdate": 34,
+        "gov_id": 34,
+        "address": 33,
+        "phone": 30,
+        "customer_id": 17,
+        "password": 14,
+        "license_plate": 10,
+        "username": 7,
+        "otp": 5,
+        "bearer": 3,
+        "ip": 2,
+        "finance": 2
+      },
+      "credentialSpans": 95,
+      "v2CandidateMisses": {
+        "phone": 1,
+        "person": 6,
+        "ip": 1,
+        "bearer": 1
+      }
+    },
+    "test": {
+      "sha256": "81a035e9f184010e9fb0a07a4504c74f862a9ddb062ee2548cc37f8374dc035a",
+      "kinds": {
+        "interface": 520,
+        "documents": 180,
+        "code": 100
+      },
+      "rows": 800,
+      "clean": 376,
+      "langs": {
+        "en": 553,
+        "de": 247
+      },
+      "apps": 36,
+      "screens": 242,
+      "medianLength": 96,
+      "p95Length": 268,
+      "labels": {
+        "person": 165,
+        "email": 137,
+        "api_key": 94,
+        "customer_id": 76,
+        "address": 70,
+        "phone": 69,
+        "gov_id": 58,
+        "birthdate": 36,
+        "finance": 29,
+        "otp": 27,
+        "password": 26,
+        "username": 25,
+        "ip": 17,
+        "private_key": 7,
+        "license_plate": 6
+      },
+      "credentialSpans": 147,
+      "v2CandidateMisses": {
+        "api_key": 6,
+        "phone": 10,
+        "person": 6,
+        "ip": 6,
+        "private_key": 7
+      }
+    }
+  },
   "overlapWithEvaluation": {
     "identicalRows": 0,
     "sharedPrivateValues": [
@@ -298,7 +431,11 @@
       "(415) 555-0143",
       "212-555-0104",
       "212-555-0",
-      "+1-415-555"
+      "+1-415-555",
+      "(212) 555-0122",
+      "+1-415-555-0177",
+      "(212) 555-0167",
+      "(415) 555-0137"
     ]
   },
   "screens": {
@@ -344,6 +481,14 @@
       "distinctNames": 3551,
       "multiwordPasswords": 562,
       "multilineRows": 11161
+    },
+    "v3WithRound3": {
+      "rows": 22000,
+      "distinctLayoutsPer1000": 806,
+      "contextWordsSeen10Times": 2372,
+      "distinctNames": 4317,
+      "multiwordPasswords": 593,
+      "multilineRows": 14705
     }
   }
 }
