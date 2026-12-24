@@ -1,0 +1,391 @@
+{
+  "created": "2026-12-24T10:53:51.243Z",
+  "all": [
+    "control6",
+    "plus6",
+    "recall6",
+    "wide",
+    "contextual",
+    "aligned",
+    "layout",
+    "refined",
+    "guard",
+    "balanced",
+    "slots",
+    "one-fp32",
+    "one-int8",
+    "both-fp32",
+    "both-int8",
+    "v3+both-int8",
+    "varied",
+    "varied+both-int8",
+    "rules",
+    "parser2",
+    "v1",
+    "compact",
+    "subset",
+    "standard",
+    "v2",
+    "nano",
+    "parser3",
+    "v3",
+    "fp32",
+    "int8",
+    "parser3+int8",
+    "v3+int8",
+    "parser3+nano",
+    "v3+selective"
+  ],
+  "selected": "plus6",
+  "hashes": {
+    "infer.mjs": "412caf921846adea9317da40d8ddc83e97a7dfc0eeed240406d3bd4e96f1a473",
+    "features.mjs": "756f9078f9a9ff3fe4809437400e5ee51cf68cacc37ff50ef8aa255f7555dd4a",
+    "dev.mjs": "be9b3b981e69d1728619885f740adcdd328d610a2a5df49efc7fca35b5af9b94",
+    "train.py": "a496844d214e63b14c2bc232440d33aff2124e5e34cb274745c9f7875e51de9e",
+    "control.json": "2cbc80fc9b97c0eb6280ec839737e6362ae9c74e4f63dc0426af8c76674fe841",
+    "plus.json": "981c7d7a5b980f1c96ea4279b86133ff4e1db930402ba5964628cd24f5af35cf",
+    "video.mjs": "502af0427a8fd4038c1b5476c7b83df85c8f1a1b510bad9cc319e160a6b892c1",
+    "audit.json": "ae215ea6cdb80d43212d0a6d6137f35ab331fc63759162047eca434aaa9e6d25",
+    "PIN": "0445bc7fd517c92adeb7384d2d112ac636e267874fb36ee5adc8ca9dfdc0a3be",
+    "pr/v3/data/train-round3.jsonl": "abf2c0753ee566283247d4d188069fd8e03b223a3dd673e7829806ff9140f456",
+    "pr/v3/data/dev-round3.jsonl": "6f46b0d961cfe532be80287ee3e1455cdeed25755292fc1b2bfb35dbb8ba8209",
+    "pr/v3/data/test-round3.jsonl": "81a035e9f184010e9fb0a07a4504c74f862a9ddb062ee2548cc37f8374dc035a",
+    "models.mjs": "d58d033765276758fb21e818e0ee75dbf2caeb9712e077c343520ed345c6168d",
+    "common.mjs": "4e49575c0825b3538b4bbaa0bbd5a8618be9851316501284f50c90d826a9ac19",
+    "run.mjs": "fc00f8192e1aff0aa3d3ec461b50dee6918612ba31da33f0cdfbbb2da6a2650f",
+    "data/SHA256SUMS": "fdd59a3032df2808c3dd3e52dccc26297c0b2f7a75c990b4a3419f20180e00d8",
+    "data/test.jsonl": "521eed4151e1e720bd663e3681de876c94354bca24101996f5284ce980491ace",
+    "data/test-replay.json": "34e2d01d69a355cc609b28cc0487b6dbf8e212a28113b09cbb22599e4a1a4778"
+  },
+  "old": "b7ab13508928b9b2377027d5b3f293cd2568806bddd358a5cd6954a757c36926",
+  "development": [
+    {
+      "id": "control6",
+      "stats": {
+        "rows": 3940,
+        "positiveRows": 2093,
+        "positiveRowsCovered": 1756,
+        "clean": 1847,
+        "falseAlarms": 286,
+        "covered": 2317,
+        "total": 2813,
+        "precision": 0.7454945902930726,
+        "recall": 0.8817645940292831,
+        "f1": 0.8079238281079857,
+        "benignMasked": 0.061822939040106224,
+        "p50": 0.8100000023841858,
+        "p95": 1.774999976158142,
+        "labels": {
+          "password": {
+            "covered": 645,
+            "total": 645
+          },
+          "otp": {
+            "covered": 695,
+            "total": 695
+          },
+          "finance": {
+            "covered": 13,
+            "total": 14
+          },
+          "email": {
+            "covered": 250,
+            "total": 255
+          },
+          "phone": {
+            "covered": 87,
+            "total": 94
+          },
+          "bearer": {
+            "covered": 59,
+            "total": 59
+          },
+          "private_key": {
+            "covered": 24,
+            "total": 24
+          },
+          "cookie": {
+            "covered": 41,
+            "total": 41
+          },
+          "api_key": {
+            "covered": 153,
+            "total": 153
+          },
+          "connection": {
+            "covered": 34,
+            "total": 34
+          },
+          "link": {
+            "covered": 31,
+            "total": 31
+          },
+          "person": {
+            "covered": 65,
+            "total": 391
+          },
+          "username": {
+            "covered": 19,
+            "total": 78
+          },
+          "address": {
+            "covered": 72,
+            "total": 103
+          },
+          "customer_id": {
+            "covered": 34,
+            "total": 37
+          },
+          "ip": {
+            "covered": 18,
+            "total": 31
+          },
+          "birthdate": {
+            "covered": 36,
+            "total": 51
+          },
+          "license_plate": {
+            "covered": 6,
+            "total": 24
+          },
+          "gov_id": {
+            "covered": 35,
+            "total": 53
+          }
+        },
+        "critical": {
+          "covered": 1682,
+          "total": 1682
+        },
+        "events": {
+          "covered": 1659,
+          "total": 1659
+        },
+        "target": {
+          "covered": 1338,
+          "total": 1338
+        }
+      },
+      "digest": "5df57981f36e7cee2fb63bab1a016c66e3723e6b65b5c24562757852a48111f3"
+    },
+    {
+      "id": "plus6",
+      "stats": {
+        "rows": 3940,
+        "positiveRows": 2093,
+        "positiveRowsCovered": 1735,
+        "clean": 1847,
+        "falseAlarms": 197,
+        "covered": 2268,
+        "total": 2813,
+        "precision": 0.7612224131315996,
+        "recall": 0.8677124928693668,
+        "f1": 0.8109866088486454,
+        "benignMasked": 0.05589877767797868,
+        "p50": 0.8149999976158142,
+        "p95": 1.784999966621399,
+        "labels": {
+          "password": {
+            "covered": 645,
+            "total": 645
+          },
+          "otp": {
+            "covered": 695,
+            "total": 695
+          },
+          "finance": {
+            "covered": 13,
+            "total": 14
+          },
+          "email": {
+            "covered": 250,
+            "total": 255
+          },
+          "phone": {
+            "covered": 85,
+            "total": 94
+          },
+          "bearer": {
+            "covered": 59,
+            "total": 59
+          },
+          "private_key": {
+            "covered": 24,
+            "total": 24
+          },
+          "cookie": {
+            "covered": 41,
+            "total": 41
+          },
+          "api_key": {
+            "covered": 153,
+            "total": 153
+          },
+          "connection": {
+            "covered": 34,
+            "total": 34
+          },
+          "link": {
+            "covered": 31,
+            "total": 31
+          },
+          "person": {
+            "covered": 53,
+            "total": 391
+          },
+          "username": {
+            "covered": 9,
+            "total": 78
+          },
+          "address": {
+            "covered": 64,
+            "total": 103
+          },
+          "customer_id": {
+            "covered": 33,
+            "total": 37
+          },
+          "ip": {
+            "covered": 14,
+            "total": 31
+          },
+          "birthdate": {
+            "covered": 34,
+            "total": 51
+          },
+          "license_plate": {
+            "covered": 6,
+            "total": 24
+          },
+          "gov_id": {
+            "covered": 25,
+            "total": 53
+          }
+        },
+        "critical": {
+          "covered": 1682,
+          "total": 1682
+        },
+        "events": {
+          "covered": 1659,
+          "total": 1659
+        },
+        "target": {
+          "covered": 1338,
+          "total": 1338
+        }
+      },
+      "digest": "aacda7211738b39a05f0059507e7b4c0066df7727bf6845925e34f491c3d4076"
+    },
+    {
+      "id": "recall6",
+      "stats": {
+        "rows": 3940,
+        "positiveRows": 2093,
+        "positiveRowsCovered": 1778,
+        "clean": 1847,
+        "falseAlarms": 312,
+        "covered": 2340,
+        "total": 2813,
+        "precision": 0.7009368280176238,
+        "recall": 0.8863472142992964,
+        "f1": 0.7828131428907307,
+        "benignMasked": 0.07766626313117507,
+        "p50": 0.8199999928474426,
+        "p95": 1.649999976158142,
+        "labels": {
+          "password": {
+            "covered": 645,
+            "total": 645
+          },
+          "otp": {
+            "covered": 695,
+            "total": 695
+          },
+          "finance": {
+            "covered": 13,
+            "total": 14
+          },
+          "email": {
+            "covered": 250,
+            "total": 255
+          },
+          "phone": {
+            "covered": 87,
+            "total": 94
+          },
+          "bearer": {
+            "covered": 59,
+            "total": 59
+          },
+          "private_key": {
+            "covered": 24,
+            "total": 24
+          },
+          "cookie": {
+            "covered": 41,
+            "total": 41
+          },
+          "api_key": {
+            "covered": 153,
+            "total": 153
+          },
+          "connection": {
+            "covered": 34,
+            "total": 34
+          },
+          "link": {
+            "covered": 31,
+            "total": 31
+          },
+          "person": {
+            "covered": 82,
+            "total": 391
+          },
+          "username": {
+            "covered": 21,
+            "total": 78
+          },
+          "address": {
+            "covered": 75,
+            "total": 103
+          },
+          "customer_id": {
+            "covered": 33,
+            "total": 37
+          },
+          "ip": {
+            "covered": 16,
+            "total": 31
+          },
+          "birthdate": {
+            "covered": 36,
+            "total": 51
+          },
+          "license_plate": {
+            "covered": 9,
+            "total": 24
+          },
+          "gov_id": {
+            "covered": 36,
+            "total": 53
+          }
+        },
+        "critical": {
+          "covered": 1682,
+          "total": 1682
+        },
+        "events": {
+          "covered": 1659,
+          "total": 1659
+        },
+        "target": {
+          "covered": 1338,
+          "total": 1338
+        }
+      },
+      "digest": "e158d3a88dff478094e78e306eadc278cd4133f78fc00c0dc853994ee6eac347"
+    }
+  ],
+  "goal": "Maximize all complete credentials, then password and OTP spans, minimize clean alarms, benign loss and text p95. Choose between PR5 selective and recall. Control differs from selective only in fitted gate."
+}

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>blurrr / Round 6 · Credential benchmark</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#152b34;--fog:#f3f6f5;--dim:#516771;--green:#006654;--line:#d8e2df;--danger:#a23a21;--gold:#ffdf91}
+body{margin:0;color:var(--ink);background:var(--fog);font:15px/1.52 system-ui,-apple-system,sans-serif}
+main,header>div{max-width:1510px;margin:auto;padding:0 clamp(16px,4vw,70px)}
+header{background:#102e36;color:white;padding:23px 0 42px}
+.brand,nav,.tools,.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{font-size:23px;font-weight:780;letter-spacing:-.7px}.brand i{border-radius:8px;display:inline-block;width:26px;height:26px;background:repeating-linear-gradient(90deg,#96e1c0 0 4px,transparent 4px 7px)}
+.top{justify-content:space-between}.top a{color:white}
+.pill,small{font-size:11px;font-weight:730;letter-spacing:1.2px;text-transform:uppercase}.pill{border:1px solid #546c70;padding:6px 12px;border-radius:20px;color:#cdece3}
+h1{font-size:clamp(28px,4vw,52px);letter-spacing:-.04em;margin:28px 0 6px;line-height:1.1}
+h2{font-size:23px;line-height:1.2;letter-spacing:-.03em;margin:0}
+p{margin:7px 0 15px;color:var(--dim);max-width:90ch}
+header p{color:#c3dadc;margin-bottom:0}a{color:var(--green);text-underline-offset:3px}
+#callout{border-left:4px solid #dca855;background:#fff9e8;padding:15px 19px;margin:21px 0 29px;border-radius:0 10px 10px 0}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin-top:-19px}
+.grid article,section{border:1px solid var(--line);border-radius:13px;background:white}
+.grid article{padding:18px 20px;box-shadow:0 5px 12px #112f3604}
+article strong{display:block;font-size:clamp(22px,2.4vw,37px);letter-spacing:-.04em;line-height:1.45;font-variant-numeric:tabular-nums}
+article span,small{color:var(--dim)}article span{font-size:13px}
+section{padding:23px;margin-bottom:24px}
+.tools{justify-content:space-between;margin-bottom:14px}
+button,input,select{font:inherit;color:inherit;background:white;border:1px solid var(--line);border-radius:8px;padding:8px 12px;max-width:100%}
+button,select{cursor:pointer}button:hover{background:#edf5f2}
+nav{gap:4px}nav button{font-weight:550;font-size:14px;border:0}
+nav button.active{background:#134a46;color:white}
+.scroll{overflow:auto;max-height:72vh;border:1px solid var(--line);border-radius:9px}
+table{width:100%;border-spacing:0;font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+td,th{padding:11px 12px;border-bottom:1px solid #e8eeed;background:white}
+td:first-child,th:first-child{text-align:left;position:sticky;left:0;z-index:1}
+th{position:sticky;top:0;background:#eef3f1;color:#405962;z-index:2;font-weight:620;font-size:12px}
+th:first-child{z-index:3}
+th button,td button{color:inherit;font-weight:inherit;border:0;padding:0;background:none;text-align:left}
+td button{font-weight:600}td button:hover{text-decoration:underline}
+tr:hover td{background:#f6faf8}tr.picked td{background:#edf9f2}tr.prior td{background:#fff8e9}
+.tag{font-size:10px;border-radius:4px;color:#07634e;background:#d9f2e8;margin-left:8px;padding:3px 6px;font-weight:700}
+.prior .tag{background:#f7e9be;color:#755014}
+.bar{display:inline-block;vertical-align:middle;width:45px;height:5px;border-radius:3px;background:linear-gradient(to right,#08846c var(--end),#e2eeea var(--end));margin-right:8px}
+.bad{color:var(--danger)}.good{color:var(--green)}
+label{display:flex;gap:9px;align-items:center;font-size:13px;color:var(--dim);flex-wrap:wrap}select{font-weight:600;color:var(--ink)}
+#checklist{display:flex;gap:12px;flex-wrap:wrap;font-size:13px;margin:16px 0}
+#examples{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:12px}
+#examples article{border:1px solid var(--line);border-radius:10px;padding:14px;min-width:0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f3f6f5;color:#142e38;padding:12px;border-radius:6px;font-size:13px}
+footer{padding:0 0 55px;color:var(--dim)}footer a{margin-right:14px;display:inline-block}
+@media(max-width:850px){.grid{grid-template-columns:1fr 1fr}#examples{grid-template-columns:1fr}section{padding:14px}.grid article{padding:12px}.bar{display:none}td:first-child{white-space:normal;min-width:136px;max-width:155px}.tag{display:block;width:fit-content;margin:2px 0}.scroll{max-height:68vh}}
+@media(max-width:460px){.grid{gap:7px}article span{font-size:12px}small{font-size:10px}th,td{padding:10px 7px}input{width:100%}}
+</style></head>
+<body><header><div>
+<div class="top"><div class="brand"><i></i>blurrr</div><span class="pill" id="stamp"></span></div>
+<h1>Credential protection · Round 6</h1><p id="subtitle"></p>
+</div></header>
+<main>
+<div class="grid" id="cards"></div>
+<div id="callout"></div>
+<section>
+<div class="tools"><h2>Chrome comparison</h2><input id="query" type="search" aria-label="Filter models" placeholder="Find a model"></div>
+<nav id="tabs" aria-label="Compare results"></nav>
+<p id="note"></p>
+<div class="scroll"><table id="board"></table></div>
+<p id="hint"></p>
+</section>
+<section id="detail">
+<div class="tools"><h2>Inspect a model</h2><label>Configuration <select id="config"></select></label></div>
+<p id="description"></p><div id="checklist"></div>
+<nav id="views" aria-label="Break down results"></nav><div class="scroll" style="max-height:400px;margin-top:14px"><table id="groups"></table></div>
+<h2 style="margin-top:24px">Where it went wrong</h2>
+<p>Examples come from synthetic screens. The detector sees the text alone. The values below come from the labels and saved Chrome predictions.</p>
+<nav id="categories" aria-label="Inspect mistakes"></nav><div id="examples"></div>
+</section>
+<footer><h2>Reading the results</h2>
+<p>One unmasked character fails a full span. A clean alarm means any masking on a public screen. A pair succeeds when the password or OTP is completely hidden and its clean twin has no mask. The ink measure counts lost bright strokes on public text before encoding.</p>
+<p>Receiver tests check for surviving pixels after local VP8 decoding. A space can fail span coverage without leaving visible pixels. The replay repeats a subset of the screens at 1080p and 30 frames per second. It excludes network and meeting software. Reused templates limit generalization. Keep these builds for synthetic rehearsal only.</p>
+<a href="BENCHMARK.md">Read the report</a><a href="results/comparison.json">All measurements</a><a href="results/freeze.json">Frozen choices</a><a href="data/README.md">Data notes</a><a id="other"></a></footer>
+</main>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const $=id=>document.getElementById(id);
+const d=JSON.parse($('data').textContent),models=d.models,by=id=>models.find(m=>m.id===id);
+const winner=models[0],pick=by(d.selected),prior=by(d.previous),s=pick.stats;
+const fmt=n=>n.toLocaleString('en-US'),pct=(n,d=1)=>(n/d*100).toFixed(2)+'%',ms=n=>Number.isFinite(n)?n.toFixed(2):'—';
+const fraction=x=>fmt(x.covered)+' / '+fmt(x.total);
+const safe=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+$('stamp').textContent='Round '+d.round+'   /   '+models.length+' configurations';
+$('subtitle').textContent='Frozen pick · '+pick.name+'    /    '+fmt(s.rows)+' synthetic screens    /    Chrome '+pick.meta.chrome+'    /    '+pick.meta.cpu;
+$('cards').innerHTML=[['Passwords',fraction(s.labels.password),pct(s.labels.password.covered,s.labels.password.total)+' fully covered'],['One-time codes',fraction(s.labels.otp),pct(s.labels.otp.covered,s.labels.otp.total)+' fully covered'],['Clean alarms',fmt(s.falseAlarms)+' / '+fmt(s.clean),pct(s.falseAlarms,s.clean)+' of public screens'],['Decoded leaks',fmt(pick.video.critical.rx),fmt(s.critical.total)+' credential frames']].map(([label,v,h])=>'<article><small>'+label+'</small><strong>'+v+'</strong><span>'+h+'</span></article>').join('');
+$('callout').textContent=(models.some(m=>m.pass)?'Experimental results. ':'No model passed every gate. ')+winner.name+' led on this test with '+fraction(winner.stats.critical)+' complete credentials and '+fmt(winner.stats.falseAlarms)+' clean alarms. '+(pick!==winner?'The preselected model was '+pick.name+'. ':'')+'Round 5 Wide covered '+fraction(prior.stats.critical)+' and raised '+fmt(prior.stats.falseAlarms)+' alarms.';
+$('other').href='../round5/comparison.html';$('other').textContent='Previous comparison';
+const col=(title,key,up=true,f=fmt)=>({title,key,up,f}),rate=(title,key,up=true)=>col(title,key,up,v=>pct(v)),time=(title,key)=>col(title,key,true,ms);
+const hit=(title,key)=>col(title,key,false,x=>'<span class="bar" style="--end:'+pct(x.covered,x.total)+'"></span>'+fraction(x));
+const sets={
+'Coverage':["Default order favors all complete credentials, then passwords and OTPs, fewer clean alarms, less character loss and lower p95. Click a model for details.",
+ [hit('Passwords',m=>m.stats.labels.password),hit('OTPs',m=>m.stats.labels.otp),hit('All credentials',m=>m.stats.critical),col('Pairs ✓',m=>m.pairs,false),col('Clean alarms',m=>m.stats.falseAlarms),rate('Public ink lost',m=>m.video.benignInk),time('p95 ms',m=>m.stats.p95)]],
+'Against Wide':['Fresh set. Gains and losses compare the exact same credentials and clean screens with the frozen Round 5 Wide hybrid. A negative alarm change is better.',
+ [hit('Credentials',m=>m.stats.critical),col('Recovered',m=>m.criticalChanges.improved,false),col('Lost',m=>m.criticalChanges.regressed),col('Alarm change',m=>m.stats.falseAlarms-prior.stats.falseAlarms),rate('Ink loss',m=>m.video.benignInk),col('Decoded leaks',m=>m.video.critical.rx)]],
+'PR #5':['Separate 800-row public-source holdout in Chrome. Text only. Unique credentials exclude two OTPs repeated in training.',
+ [hit('Credentials',m=>m.source.stats.critical),hit('Unique credentials',m=>m.source.uniqueCritical),hit('All spans',m=>m.source.stats),col('Alarms',m=>m.source.stats.falseAlarms),rate('Public loss',m=>m.source.stats.benignMasked),time('p95 ms',m=>m.source.stats.p95)]],
+'Readability':['Alarms count screens. Public character loss includes text next to private values. Decoded ink loss also includes codec effects.',
+ [hit('All private spans',m=>m.stats),col('Clean alarms',m=>m.stats.falseAlarms),rate('Alarm rate',m=>m.stats.falseAlarms/m.stats.clean),rate('Public chars lost',m=>m.stats.benignMasked),rate('Ink lost',m=>m.video.benignInk),rate('Decoded loss',m=>m.video.rxBenignLoss),rate('Char F1',m=>m.stats.f1,false)]],
+'Receiver':['Leaks count screens with visible credential pixels before and after the codec. Replay leaks count distinct episodes. Unknown frames provide no evidence of protection.',
+ [col('Before VP8',m=>m.video.critical.pre),col('Decoded',m=>m.video.critical.rx),col('Any private leak',m=>m.video.all.rx),col('Replay leaks',m=>m.live.episodes.leaked),col('Unknown frames',m=>m.live.frames.unknown),col('Black',m=>m.live.black),col('Skipped',m=>m.live.skipped),col('Receiver stalls',m=>m.live.receiver.stalls)]],
+'Speed & size':['Weights exclude code and runtime. Limited to local Chrome on this Mac. A dash means the specified percentile included a frame that was unavailable.',
+ [col('Weight bytes',m=>m.bytes),time('Load ms',m=>m.setupMs),time('Text p50',m=>m.stats.p50),time('Text p95',m=>m.stats.p95),time('Output p95',m=>m.live.output.p95),time('Output p99',m=>m.live.output.p99),time('Receiver p95',m=>m.live.receiver.p95),col('FPS',m=>m.live.fps,false,ms)]]};
+let tab='Coverage',sort=-1,dir=1,detail=pick,view='Layout',kind='password';
+function tabs(id,keys,current,change){
+ $(id).replaceChildren(...keys.map(k=>{const b=document.createElement('button');b.textContent=k;b.classList.toggle('active',k===current);b.setAttribute('aria-pressed',String(k===current));b.onclick=()=>change(k);return b}));
+}
+function grid(){
+ tabs('tabs',Object.keys(sets),tab,k=>{tab=k;sort=-1;grid()});
+ const [note,cols]=sets[tab];$('note').textContent=note;
+ const q=$('query').value.toLowerCase(),a=models.filter(m=>(m.name+' '+m.id).toLowerCase().includes(q));
+ if(sort>=0){const value=m=>{const x=cols[sort].key(m);return typeof x==='object'?x.covered:typeof x==='number'?x:Infinity};a.sort((x,y)=>dir*(value(x)-value(y)))}
+ $('board').innerHTML='<thead><tr><th><button data-sort="-1">Model · '+a.length+'</button></th>'+cols.map(({title},i)=>'<th><button data-sort="'+i+'">'+title+(i===sort?dir===1?' ↑':' ↓':'')+'</button></th>').join('')+'</tr></thead><tbody>'+a.map(m=>'<tr class="'+(m===pick?'picked':m===prior?'prior':'')+'"><td><button data-id="'+m.id+'">'+safe(m.name)+'</button>'+(m===pick?'<span class="tag">Frozen pick</span>':m===prior?'<span class="tag">Baseline</span>':'')+'</td>'+cols.map(c=>'<td>'+c.f(c.key(m))+'</td>').join('')+'</tr>').join('')+'</tbody>';
+ $('hint').textContent=a.length?'Select a column heading to sort. Choose Model to restore the coverage ranking.':'No matching configurations.';
+ $('board').querySelectorAll('[data-sort]').forEach(b=>b.onclick=()=>{const i=+b.dataset.sort;dir=i===sort?-dir:cols[i]?.up?1:-1;sort=i;grid()});
+ $('board').querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>{detail=by(b.dataset.id);inspect();$('detail').scrollIntoView()});
+}
+$('query').oninput=grid;
+$('config').replaceChildren(...models.map(m=>new Option(m.name,m.id)));
+$('config').onchange=()=>{detail=by($('config').value);inspect()};
+function group(){
+ const sets={Layout:detail.screens,App:detail.apps,Language:detail.languages,Label:detail.stats.labels};
+ tabs('views',Object.keys(sets),view,k=>{view=k;group()});
+ const headings=view==='Label'?['Label','Covered','Missed','Rate']:[view,'Passwords','OTPs','All sensitive','Clean alarms','Pairs ✓','Decoded leaks'];
+ const cell=x=>x.total?fraction(x):'—';
+ $('groups').innerHTML='<thead><tr>'+headings.map(k=>'<th>'+k+'</th>').join('')+'</tr></thead><tbody>'+Object.entries(sets[view]).sort((a,b)=>a[0].localeCompare(b[0])).map(([k,x])=>'<tr><td>'+safe(k.replace(/^test-/,'').replaceAll('_',' '))+'</td>'+(view==='Label'?[fmt(x.covered),fmt(x.total-x.covered),pct(x.covered,x.total)]:[cell(x.password),cell(x.otp),cell(x.all),x.alarms+' / '+x.clean,x.target.total?x.pairs:'—',x.target.total?x.leaks:'—']).map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody>';
+}
+function showExamples(){
+ const titles={password:'Passwords',otp:'OTPs',alarm:'False alarms',other:'Other misses'};
+ const names=Object.fromEntries(Object.keys(titles).map(k=>[titles[k]+' · '+detail.failures[k].length,k]));
+ tabs('categories',Object.keys(names),Object.keys(names).find(k=>names[k]===kind),k=>{kind=names[k];showExamples()});
+ $('examples').innerHTML=(detail.examples[kind]||[]).map(e=>'<article><small>'+safe(e.screen)+' · '+safe(e.id)+'</small><pre>'+safe(e.text)+'</pre><b>Expected</b><pre>'+safe(e.expected.join('  |  ')||'No masks')+'</pre><b>Masked</b><pre>'+safe(e.masked.join('  |  ')||'No masks')+'</pre></article>').join('')||'<p>No recorded errors in this category.</p>';
+}
+function inspect(){
+ $('config').value=detail.id;
+ $('description').textContent=detail.name+' covered '+fraction(detail.stats.target)+' targets. It raised '+detail.stats.falseAlarms+' clean alarms and exposed target pixels in '+detail.live.episodes.leaked+' of '+detail.live.episodes.total+' replay episodes.';
+ $('checklist').innerHTML=Object.entries(detail.checks).map(([k,ok])=>'<strong class="'+(ok?'good':'bad')+'">'+(ok?'✓ ':'✕ ')+k+'</strong>').join('');
+ group();kind=['password','otp','alarm','other'].find(k=>detail.failures[k].length)||'password';showExamples();
+}
+grid();inspect();
+</script></body></html>
