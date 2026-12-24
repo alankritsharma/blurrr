@@ -1,0 +1,103 @@
+=== vineyard | de | clean
+Weinlese am Südhang
+Die Trauben sind in diesem Jahr klein, aber süß.
+Gelesen wird von Hand, Beginn um {{~time}} Uhr.
+Zur Stärkung gibt es Zwiebelkuchen und Traubensaft.
+Der Jahrgang kommt frühestens im {{~month_year}} in den Verkauf.
+Eine Kiste kostet {{~price}}.
+Festes Schuhwerk ist Pflicht.
+
+=== fire-brigade | de | clean
+Einsatzbericht
+Alarmierung um {{~time}} Uhr wegen Rauch aus einem Schuppen
+Das Feuer war nach {{~num}} Minuten unter Kontrolle.
+Im Einsatz waren {{~digit}} Fahrzeuge und ein Rettungswagen.
+Verletzt wurde niemand, der Schaden liegt bei {{~price}}.
+Als Ursache gilt ein technischer Defekt am Ladegerät.
+
+=== theatre-season | de | clean
+Spielplan
+Die Komödie feiert am {{~date}} Premiere.
+Das Bühnenbild besteht aus Spiegeln und alten Türen.
+Karten gibt es an der Abendkasse, Ermäßigung für Schüler.
+Pause nach dem dritten Akt, Dauer {{~num}} Minuten
+Rollstuhlplätze befinden sich im Parkett.
+
+=== farm-shop | de | clean
+Aus dem Hofladen
+Frischer Spargel, Erdbeeren und Eier aus Freilandhaltung
+Das Kilo Kartoffeln kostet {{~price}}.
+Der Automat neben dem Tor nimmt Münzen und Scheine.
+Am {{~date}} zeigen wir den Kindern die Kälber im Stall.
+Bitte bringen Sie Ihre leeren Kartons zurück.
+
+=== harbour-info | de | clean
+Schifffahrt
+Wegen Sturm verkehren heute keine Boote zur Insel.
+Der Pegel liegt bei {{~num}} Zentimetern.
+Reisende erhalten den Fahrpreis am Schalter zurück.
+Die nächste Abfahrt ist für {{~time}} Uhr vorgesehen.
+Gepäck kann im Wartesaal gelagert werden.
+
+=== astronomy-club | de | clean
+Beobachtungsabend
+Bei Wolken weichen wir auf den {{~date}} aus.
+Das große Teleskop steht auf der Terrasse der Sternwarte.
+Warme Kleidung, Taschenlampe mit rotem Licht und Tee einpacken.
+Der Vortrag über Kometen dauert {{~num}} Minuten.
+
+=== city-archive | de | clean
+Fundstück des Monats
+Die Urkunde stammt aus der Zeit nach dem großen Brand.
+Das Siegel zeigt einen Turm und zwei Fische.
+Der Lesesaal ist ab {{~time}} Uhr geöffnet.
+Kopien kosten {{~price}} pro Blatt.
+Signatur {{~id}}
+
+=== recycling-info | de | clean
+Abfallkalender
+Die gelbe Tonne wird am {{~date}} geleert.
+Batterien und Farben gehören zum Schadstoffmobil.
+Sperrmüll bitte erst am Abend vorher an die Straße stellen.
+Der Wertstoffhof nimmt bis zu {{~num}} Säcke Laub an.
+Kompost gibt es dort kostenlos.
+
+=== app-support | de | clean
+Häufige Fragen zur Anmeldung
+Warum wird mein Kennwort abgelehnt?
+Achten Sie auf Leerzeichen am Ende und auf die Feststelltaste.
+Nach {{~digit}} Fehlversuchen wird das Konto für {{~num}} Minuten gesperrt.
+Den Bestätigungscode finden Sie in der App unter „Sicherheit“.
+Diese Hilfe gilt ab Version {{~version}}.
+
+=== model-railway | de | clean
+Werkstattbericht
+Das Stellpult hat neue Schalter und eine Lampe bekommen.
+Die Gleise im Bahnhof liegen jetzt auf Kork.
+Für die Landschaft brauchen wir Gips, Moos und Geduld.
+Die Lokomotive zieht {{~num}} Wagen ohne Mühe den Berg hinauf.
+Ausgaben im letzten Monat: {{~price}}
+
+=== opera-notes | en | clean
+Programme Notes
+Act Two takes place in a Forest near the Border.
+The Orchestra tunes at {{~time}}.
+Running time {{~duration}}, including one interval
+Programmes cost {{~price}} in the Foyer.
+Latecomers wait until the first Pause.
+
+=== canal-trust | en | clean
+Lock Gates to be Replaced
+Boats cannot pass between {{~date}} and the end of the month.
+Each gate weighs as much as {{~num}} cars.
+The Towpath stays open for walkers.
+Volunteers need gloves and Sturdy Boots.
+Budget {{~price}}
+
+=== app-support | en | clean
+Sign-in questions
+Why was my password rejected?
+Check Caps Lock and any space at the end.
+After {{~digit}} failed attempts the account is locked for {{~num}} minutes.
+Codes from the authenticator change every half minute.
+This page applies to version {{~version}}.

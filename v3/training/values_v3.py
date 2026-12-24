@@ -244,6 +244,10 @@ class Values:
         if style == "seed":
             words = [pick(self.words) for _ in range(12)]
             return " ".join(words if rng.random() < 0.6 else [f"{i}. {w}" for i, w in enumerate(words, 1)])
+        if style == "words":    # Round four: recovery phrases as wallets show them.
+            words = [pick(self.words).lower() for _ in range(pick([12, 12, 12, 15, 18, 24]))]
+            numbered = [f"{i}. {word}" for i, word in enumerate(words, 1)]
+            return pick([" ", " ", " ", ", "]).join(words) if rng.random() < 0.65 else pick([" ", "\n", "  "]).join(numbered)
         if style == "plain":
             return pick([self.word().lower() + self.word().capitalize() + self.digits(2), self.chars(ALNUM, 9, 14) + "7",
                          self.word().capitalize() + "-" + self.digits(4)])

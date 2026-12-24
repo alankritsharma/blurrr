@@ -23,6 +23,9 @@ GAP = re.compile(r"(?<=\S) {2,}(?=\S)")
 LITERAL = {"terminal", "code-editor", "ci-pipeline", "network-panel", "elements-panel", "log-viewer"}
 TECHNICAL = LITERAL | {"issue-tracker", "database-client", "error-tracker", "router-admin", "api-client"}
 CREDENTIAL = {"password", "api_key", "otp", "cookie", "link", "bearer", "connection", "private_key"}
+# Rows here must not appear in our data, because models are scored on them.
+EVALUATION = ("v1/data/test", "v2/data/test", "v2/data/dev", "v2/data/nemotron-fresh", "v2/data/documents-dev", "shared/data/nemotron",
+              "shared/data/screenleak")
 
 
 def units(text):

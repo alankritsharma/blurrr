@@ -2,7 +2,7 @@
 
 For people and coding agents. Start here to understand, rebuild or extend the data. For row counts, labeling rules and known limits, read the [data card](data/README.md).
 
-**In one sentence:** realistic text with empty slots comes from an AI model (rounds one and two) or public sources (round three), and code fills the slots with fake values, so every label position is known exactly.
+**In one sentence:** realistic text with empty slots comes from an AI model (rounds one, two and four) or public sources (round three), and code fills the slots with fake values, so every label position is known exactly.
 
 This folder holds data and a [capture tool](capture/README.md) for testing on real apps. No v3 model has been trained.
 
@@ -66,6 +66,29 @@ Rounds one and two came from one AI author. Round three takes its wording from t
 
 The `origin` field names the source of each row. For code, it gives the repository, file and license.
 
+## Round four
+
+Alankrit's Round 6 test showed a gap in this data: passwords that come before their label, as in "X is the password". Rounds one to three had only 7 of these among 2,259 training passwords, all in one sentence. Round four adds separate `*-round4.jsonl` files. The code is in [training/generate_round4.py](training/generate_round4.py), and the inputs are in [data/screens/round4/](data/screens/round4/).
+
+| `part` | What it adds |
+|---|---|
+| `value-first` | Secrets that mostly come before the words that explain them, in many formats |
+| `role-pair` | Two rows with the same value, once private and once harmless, in similar wording |
+| `everyday` | Ordinary text with nothing private in it. Three quarters is German |
+
+```text
+hide: {{value}} is the password for the boathouse tablet
+show: {{value}} is the name of the new rowing boat
+```
+
+In [pairs/](data/screens/round4/pairs/), each group starts with `=== app | language | slot`:
+
+- `hide:` lines use the value as a secret, and `show:` lines use it as something harmless. Some `show:` lines mention passwords on purpose.
+- `with:` lines are neutral text that may appear above or below.
+- `\n` starts a new line. Only public slots may stand beside `{{value}}`.
+
+Each `hide:` or `show:` line is one layout and has its own `screen` ID. The builder uses them evenly. Recovery phrases are also here, with 12 to 24 words, and their label may come first.
+
 ## One example
 
 The screen, as written:
@@ -98,7 +121,7 @@ Each screen starts with `=== app | language | difficulty`, followed by its text.
 | Private slot | Styles |
 |---|---|
 | `person` | `first`, `last`, `reversed`, `initial`, `upper` |
-| `password` | `phrase`, `seed`, `word`, `safe` |
+| `password` | `phrase`, `seed`, `words`, `word`, `plain`, `safe` |
 | `api_key` | `hex`, `uuid`, `opaque`, `base64`, `id`, `totp`, `prefixed` |
 | `otp` | `split`, `pin`, `alnum`, `giftcard`, `recovery` |
 | `cookie` | `value`, `pair`, `attributes` |
@@ -115,12 +138,13 @@ Each screen starts with `=== app | language | difficulty`, followed by its text.
 
 ## Rebuild and check
 
-Run from the repository root. Rounds one and two need only Python 3. The check needs only Node.
+Run from the repository root. Rounds one, two and four need only Python 3. The check needs only Node.
 
 ```sh
 python3 v3/training/generate_v3.py
 python3 v3/training/generate_round2.py
 python3 v3/training/generate_round3.py
+python3 v3/training/generate_round4.py
 node v3/check_data.mjs
 ```
 
@@ -137,9 +161,9 @@ curl -fL -o .cache/round3/code-pii/sample.jsonl https://huggingface.co/datasets/
 
 ## Common changes
 
-- **Add a screen:** add it to a `train-*.txt` file in `data/screens/round2/`, then rebuild and check. This keeps round one stable. The most useful additions cover app types or secret formats that are missing.
+- **Add a screen:** start a new round with its own folder and generator, so finished rounds stay the same. The most useful additions cover app types or secret formats that are missing.
 - **Add a value type:** add a `v_name` method to `values_v3.py` and a matching pattern to `shapes` in `check_data.mjs`.
-- **Add a lookalike pair:** add a group with `hide:` and `show:` lines to `pairs/train.txt`.
+- **Add a lookalike pair:** add a group with `hide:` and `show:` lines to `round4/pairs/train.txt`.
 - **Add a GitLab field:** add its English name to `gitlab-fields.txt`. The build stops if GitLab has no such message.
 - **Change the size or balance:** edit the settings at the top of that round's generator.
 

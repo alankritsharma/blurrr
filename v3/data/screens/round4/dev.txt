@@ -1,0 +1,43 @@
+=== bakery-news | de | clean
+Neue Öffnungszeiten der Backstube
+Sonntags gibt es Brötchen schon ab {{~time}} Uhr.
+Das Dinkelbrot der Woche kostet {{~price}}.
+Vorbestellungen nehmen wir bis zum Vortag entgegen.
+Der Verkaufswagen steht freitags vor dem Bahnhof in {{~city}}.
+Betriebsferien ab {{~date}}
+
+=== bee-keeping | de | clean
+Honigernte
+Die Völker sind stark durch den Winter gekommen.
+Der Raps liefert in diesem Jahr {{~num}} Kilo je Stock.
+Beim Schleudern darf die Temperatur nicht über {{~num}} Grad steigen.
+Gläser und Deckel bitte vorher auskochen.
+Nächster Termin am Lehrstand: {{~date}}
+
+=== tram-info | de | clean
+Linie {{~digit}} fährt eine Umleitung
+Die Haltestelle am Krankenhaus entfällt.
+Nutzen Sie den Fußweg durch den Park.
+Der Fahrplan am Abend bleibt unverändert, letzte Bahn {{~time}} Uhr.
+Grund ist ein Wasserrohrbruch.
+
+=== knitting | de | clean
+Anleitung Schal
+Schlagen Sie {{~num}} Maschen an und stricken Sie im Rippenmuster.
+Die Wolle reicht für einen Schal und eine Mütze.
+Nach {{~num}} Reihen wechselt die Farbe.
+Fäden vernähen, waschen und auf einem Handtuch trocknen.
+
+=== press-office | de | clean
+Pressemitteilung
+{{~company}} erweitert das Lager in {{~city}}.
+Dadurch entstehen {{~num}} Arbeitsplätze in der Region.
+Der Baubeginn ist für {{~month_year}} geplant.
+Die Zufahrt erfolgt über das Gewerbegebiet.
+
+=== chess-club | en | clean
+Winter Tournament
+Round {{~digit}} starts at {{~time}} in the Reading Room.
+Please switch off phones and keep the aisle clear.
+White won {{~percent}} of the games so far.
+Entry fee {{~price}}, juniors play free.

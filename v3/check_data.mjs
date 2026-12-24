@@ -7,11 +7,12 @@ import { candidates, assemble } from "../v2/tiny-v2.mjs";
 
 const splits = ["train", "dev", "test"];
 const read = path => readFileSync(path, "utf8").trim().split("\n").map(JSON.parse);
-const rounds = { splits: "", round2: "-round2", round3: "-round3" };
+const rounds = { splits: "", round2: "-round2", round3: "-round3", round4: "-round4" };
 const data = Object.fromEntries(splits.map(split => [split, read(`v3/data/${split}.jsonl`)]));
 const extra = Object.fromEntries(splits.map(split => [split, read(`v3/data/${split}-round2.jsonl`)]));
 const sourced = Object.fromEntries(splits.map(split => [split, read(`v3/data/${split}-round3.jsonl`)]));
-const byRound = { splits: data, round2: extra, round3: sourced };
+const fourth = Object.fromEntries(splits.map(split => [split, read(`v3/data/${split}-round4.jsonl`)]));
+const byRound = { splits: data, round2: extra, round3: sourced, round4: fourth };
 const critical = new Set(["password", "api_key", "otp", "cookie", "link", "bearer", "connection"]);
 
 // Each labeled slice must look like its label. A shifted offset breaks these quickly.
@@ -30,7 +31,7 @@ const shapes = {
   connection: /^[^\s@:/]{6,}$/,
   birthdate: /\d{4}/,
   gov_id: /^[A-Z\d][A-Z\d /-]{7,}$/,
-  password: /^\S(?:.*\S)?$/u,
+  password: /^\S(?:[^]*\S)?$/u,
   private_key: /^[\w+/]{64}(?:\n|\\n)(?:[\w+/]{64}(?:\n|\\n))*[\w+/]{20,}={0,2}$/,
   ip: /^(?:192\.0\.2|198\.51\.100|203\.0\.113)\.\d{1,3}$|^2001:db8:[\da-f:]+$/,
   customer_id: /^[A-Z\d][A-Z\d-]{7,}$/,
@@ -48,7 +49,7 @@ const iban = value => [...(value.slice(4) + value.slice(0, 4))].map(c => parseIn
 const vendorKey = /\b(?:gh[pousr]_\w{20}|github_pat_|glpat-|sk_(?:live|test)_|AKIA\w{12}|ASIA\w{12}|AIza\w|xox[abprs]-|sk-(?:ant|proj)|SG\.\w{10}|dop_v1_|npm_\w{20}|hooks\.slack)/;
 const publicIp = /(?<![\d.])(?!0\.0\.0\.0|10\.|127\.|192\.168\.|172\.(?:1[6-9]|2\d|3[01])\.)(?:\d{1,3}\.){3}\d{1,3}(?![\d.])/;
 
-const report = { splits: {}, round2: {}, round3: {} };
+const report = { splits: {}, round2: {}, round3: {}, round4: {} };
 const failures = [];
 const labelOf = new Map();
 const owner = { app: new Map(), screen: new Map(), text: new Map(), value: new Map() };
@@ -147,6 +148,38 @@ for (const split of splits) {
   report.round2[split].pairs = pairs.size;
 }
 
+// Round four: one value in two roles, everyday rows without anything private, and no phrasing shared between splits.
+const cue = /pass(?:word|wort|phrase)|kennwort|\bpw\b/i;
+const phrasing = {};
+for (const split of splits) {
+  const rows = fourth[split], pairs = Map.groupBy(rows.filter(row => row.pair), row => row.pair);
+  const values = new Map();
+  for (const [id, [secret, harmless, ...others]] of pairs) {
+    assert(!others.length && secret.spans.length === 1 && !harmless.spans.length, id);
+    const value = secret.text.slice(secret.spans[0].start, secret.spans[0].end);
+    assert(harmless.text.includes(value), id + " does not share its value");
+    values.set(harmless.id, value);
+  }
+  let after = 0;
+  const layouts = new Set();
+  phrasing[split] = new Set();
+  for (const { id, part, screen, text, spans } of rows) {
+    assert.equal(spans.length, part === "everyday" || values.has(id) ? 0 : 1, id);
+    const [{ label, start, end } = {}] = spans;
+    const value = spans.length ? text.slice(start, end) : values.get(id);
+    if (label === "password" && !cue.test(text.slice(0, start)) && cue.test(text.slice(end))) { after++; layouts.add(screen); }
+    for (const line of (value ? text.replaceAll(value, "<value>") : text).split("\n")) {
+      const plain = line.trim().toLowerCase().replace(/\d[\d.,:]*/g, "N");
+      if ((plain.replace("<value>", "").match(/\p{L}+/gu) ?? []).length > 3) phrasing[split].add(plain);
+    }
+  }
+  Object.assign(report.round4[split], { pairs: pairs.size, passwordsBeforeTheirLabel: after, layoutsWithPasswordFirst: layouts.size });
+}
+for (const [a, b] of [["train", "dev"], ["train", "test"], ["dev", "test"]]) {
+  const shared = [...phrasing[a]].filter(line => phrasing[b].has(line));
+  assert(!shared.length, `${a} and ${b} share round four text: ${shared.slice(0, 3).join(" / ")}`);
+}
+
 // GitLab wording of three words or more belongs to one split. Short labels such as Status may repeat.
 const wording = Object.fromEntries(splits.map(split => [split, new Set(sourced[split].filter(row => row.part === "interface").flatMap(row => {
   let last = 0, outside = "";
@@ -165,7 +198,7 @@ const heldText = held.map(row => (row.text ?? row.window).toLowerCase());
 const known = new Set(heldText);
 const blob = heldText.join("\n");
 report.overlapWithEvaluation = {
-  identicalRows: [...data.train, ...extra.train, ...sourced.train].filter(r => known.has(r.text.toLowerCase())).length,
+  identicalRows: [...data.train, ...extra.train, ...sourced.train, ...fourth.train].filter(r => known.has(r.text.toLowerCase())).length,
   sharedPrivateValues: [...owner.value].filter(([value, split]) => split === "train" && blob.includes(value)).map(([v]) => v),
 };
 assert.equal(report.overlapWithEvaluation.identicalRows, 0);
@@ -175,7 +208,7 @@ assert(report.overlapWithEvaluation.sharedPrivateValues.every(value =>
   ["phone", "birthdate"].includes(labelOf.get(value)) || labelOf.get(value) === "person" && !value.includes(" ")));
 
 // Screens written for different splits should not be paraphrases of each other.
-const files = ["", "round2/"].flatMap(folder => readdirSync("v3/data/screens/" + folder)
+const files = ["", "round2/", "round4/"].flatMap(folder => readdirSync("v3/data/screens/" + folder)
   .filter(name => name.endsWith(".txt")).map(name => folder + name));
 const screens = files.flatMap(file => {
   const body = readFileSync("v3/data/screens/" + file, "utf8");
@@ -220,7 +253,8 @@ function variety(rows) {
            distinctNames: names.size, multiwordPasswords: phrases, multilineRows: multiline };
 }
 report.variety = { v2First10000: variety(read("v2/data/train.jsonl").slice(0, 10000)), v3: variety(data.train), v3WithRound2: variety([...data.train, ...extra.train]),
-  v3WithRound3: variety([...data.train, ...extra.train, ...sourced.train]) };
+  v3WithRound3: variety([...data.train, ...extra.train, ...sourced.train]),
+  v3WithRound4: variety([...data.train, ...extra.train, ...sourced.train, ...fourth.train]) };
 writeFileSync("v3/data/stats.json", JSON.stringify(report, null, 2) + "\n");
 console.log(JSON.stringify(report, null, 1));
 console.log("All checks passed");

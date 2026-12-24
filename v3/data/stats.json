@@ -413,6 +413,100 @@
       }
     }
   },
+  "round4": {
+    "train": {
+      "sha256": "81777b87e42cea48657d4eeb4293addabc1413f32d6231bad3e099da67a94a8e",
+      "kinds": {
+        "value-first": 1500,
+        "role-pair": 1700,
+        "everyday": 1300
+      },
+      "rows": 4500,
+      "clean": 2150,
+      "langs": {
+        "en": 2116,
+        "de": 2384
+      },
+      "apps": 66,
+      "screens": 442,
+      "medianLength": 86,
+      "p95Length": 262,
+      "labels": {
+        "password": 1643,
+        "otp": 404,
+        "api_key": 139,
+        "birthdate": 82,
+        "finance": 41,
+        "customer_id": 41
+      },
+      "credentialSpans": 2186,
+      "v2CandidateMisses": {
+        "password": 39
+      },
+      "pairs": 850,
+      "passwordsBeforeTheirLabel": 1464,
+      "layoutsWithPasswordFirst": 126
+    },
+    "dev": {
+      "sha256": "ffd66ea405787f5f930605afaecdff24a2fa3e6f5d46402576142330dfba98ff",
+      "kinds": {
+        "value-first": 100,
+        "role-pair": 100,
+        "everyday": 100
+      },
+      "rows": 300,
+      "clean": 150,
+      "langs": {
+        "en": 142,
+        "de": 158
+      },
+      "apps": 10,
+      "screens": 40,
+      "medianLength": 81,
+      "p95Length": 217,
+      "labels": {
+        "password": 112,
+        "otp": 38
+      },
+      "credentialSpans": 150,
+      "v2CandidateMisses": {
+        "password": 2
+      },
+      "pairs": 50,
+      "passwordsBeforeTheirLabel": 93,
+      "layoutsWithPasswordFirst": 11
+    },
+    "test": {
+      "sha256": "b8194fe98a9296481a4c07b7257b89cff033b364302cb33aadbeafc280aa1902",
+      "kinds": {
+        "value-first": 250,
+        "role-pair": 300,
+        "everyday": 250
+      },
+      "rows": 800,
+      "clean": 400,
+      "langs": {
+        "de": 419,
+        "en": 381
+      },
+      "apps": 21,
+      "screens": 139,
+      "medianLength": 89,
+      "p95Length": 248,
+      "labels": {
+        "password": 321,
+        "otp": 42,
+        "api_key": 37
+      },
+      "credentialSpans": 400,
+      "v2CandidateMisses": {
+        "password": 9
+      },
+      "pairs": 150,
+      "passwordsBeforeTheirLabel": 285,
+      "layoutsWithPasswordFirst": 47
+    }
+  },
   "overlapWithEvaluation": {
     "identicalRows": 0,
     "sharedPrivateValues": [
@@ -439,7 +533,7 @@
     ]
   },
   "screens": {
-    "total": 355,
+    "total": 420,
     "closestAcrossSplits": {
       "score": 0.4,
       "cross": true,
@@ -489,6 +583,14 @@
       "distinctNames": 4317,
       "multiwordPasswords": 593,
       "multilineRows": 14705
+    },
+    "v3WithRound4": {
+      "rows": 26500,
+      "distinctLayoutsPer1000": 805,
+      "contextWordsSeen10Times": 3469,
+      "distinctNames": 4317,
+      "multiwordPasswords": 1153,
+      "multilineRows": 17830
     }
   }
 }
