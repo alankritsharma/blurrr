@@ -1,0 +1,2508 @@
+{
+ "sources": {
+  "newmean": "adf5315b3415f1fb4f636c585a090fb2b2eb510757cc4cf9164b6a0db667e975",
+  "piimb": "5ff46f3a80316318794f94596fa374060d70f2f32a85909f958cbabc70bae41f"
+ },
+ "results": {
+  "newmean": {
+   "v1": {
+    "all 54 languages": {
+     "characters": 3586622,
+     "private": 295444,
+     "masked": 660524,
+     "hit": 182205,
+     "values": 17147,
+     "hidden": 9053,
+     "rows": 10196,
+     "rowsHidden": 4141,
+     "clean": 6862,
+     "flagged": 5626,
+     "labels": {
+      "ADDRESS": [
+       246,
+       1129
+      ],
+      "DATE_OF_BIRTH": [
+       273,
+       370
+      ],
+      "EMAIL": [
+       955,
+       1221
+      ],
+      "FINANCIAL": [
+       782,
+       1231
+      ],
+      "ID_NUMBER": [
+       2249,
+       2691
+      ],
+      "IP_ADDRESS": [
+       129,
+       183
+      ],
+      "ORG": [
+       191,
+       902
+      ],
+      "PERSON": [
+       2059,
+       5878
+      ],
+      "PHONE": [
+       1559,
+       1980
+      ],
+      "SECRET access_token": [
+       74,
+       82
+      ],
+      "SECRET api_key": [
+       88,
+       88
+      ],
+      "SECRET credential_url": [
+       0,
+       89
+      ],
+      "SECRET other": [
+       1,
+       1
+      ],
+      "SECRET otp": [
+       108,
+       118
+      ],
+      "SECRET password": [
+       66,
+       89
+      ],
+      "SECRET private_key": [
+       42,
+       88
+      ],
+      "SECRET recovery_phrase": [
+       0,
+       63
+      ],
+      "SECRET unknown": [
+       2,
+       2
+      ],
+      "URL": [
+       16,
+       330
+      ],
+      "USERNAME": [
+       213,
+       612
+      ]
+     },
+     "precision": 0.2758491742919258,
+     "recall": 0.6167158581660145,
+     "f1": 0.38119476802570795,
+     "f2": 0.4945041524181729,
+     "miss": 0.3832841418339855,
+     "over": 0.14533367687800539
+    },
+    "English": {
+     "characters": 71001,
+     "private": 5414,
+     "masked": 9835,
+     "hit": 3460,
+     "values": 327,
+     "hidden": 186,
+     "rows": 191,
+     "rowsHidden": 88,
+     "clean": 124,
+     "flagged": 101,
+     "labels": {
+      "ADDRESS": [
+       10,
+       25
+      ],
+      "DATE_OF_BIRTH": [
+       7,
+       8
+      ],
+      "EMAIL": [
+       11,
+       17
+      ],
+      "FINANCIAL": [
+       17,
+       26
+      ],
+      "ID_NUMBER": [
+       45,
+       60
+      ],
+      "ORG": [
+       9,
+       19
+      ],
+      "PERSON": [
+       58,
+       125
+      ],
+      "PHONE": [
+       26,
+       32
+      ],
+      "SECRET api_key": [
+       3,
+       3
+      ],
+      "SECRET credential_url": [
+       0,
+       1
+      ],
+      "URL": [
+       0,
+       4
+      ],
+      "USERNAME": [
+       0,
+       7
+      ]
+     },
+     "precision": 0.3518047788510422,
+     "recall": 0.639083856667898,
+     "f1": 0.4538002491966686,
+     "f2": 0.5493633101521069,
+     "miss": 0.360916143332102,
+     "over": 0.09719914007349018
+    },
+    "German": {
+     "characters": 74371,
+     "private": 5372,
+     "masked": 14249,
+     "hit": 3677,
+     "values": 299,
+     "hidden": 182,
+     "rows": 185,
+     "rowsHidden": 88,
+     "clean": 129,
+     "flagged": 120,
+     "labels": {
+      "ADDRESS": [
+       12,
+       18
+      ],
+      "DATE_OF_BIRTH": [
+       4,
+       6
+      ],
+      "EMAIL": [
+       20,
+       22
+      ],
+      "FINANCIAL": [
+       16,
+       22
+      ],
+      "ID_NUMBER": [
+       37,
+       44
+      ],
+      "IP_ADDRESS": [
+       2,
+       6
+      ],
+      "ORG": [
+       2,
+       12
+      ],
+      "PERSON": [
+       52,
+       109
+      ],
+      "PHONE": [
+       27,
+       32
+      ],
+      "SECRET access_token": [
+       3,
+       5
+      ],
+      "SECRET api_key": [
+       2,
+       2
+      ],
+      "SECRET credential_url": [
+       0,
+       3
+      ],
+      "SECRET otp": [
+       1,
+       1
+      ],
+      "SECRET password": [
+       2,
+       2
+      ],
+      "SECRET private_key": [
+       0,
+       4
+      ],
+      "SECRET recovery_phrase": [
+       0,
+       1
+      ],
+      "URL": [
+       0,
+       5
+      ],
+      "USERNAME": [
+       2,
+       5
+      ]
+     },
+     "precision": 0.258053196715559,
+     "recall": 0.6844750558451228,
+     "f1": 0.3748025075174558,
+     "f2": 0.514452808014103,
+     "miss": 0.3155249441548772,
+     "over": 0.15321961187843303
+    },
+    "English and German, our rules": {
+     "characters": 144452,
+     "private": 9866,
+     "masked": 23500,
+     "hit": 6553,
+     "values": 591,
+     "hidden": 357,
+     "rows": 359,
+     "rowsHidden": 175,
+     "clean": 270,
+     "flagged": 234,
+     "labels": {
+      "ADDRESS": [
+       22,
+       43
+      ],
+      "DATE_OF_BIRTH": [
+       11,
+       14
+      ],
+      "EMAIL": [
+       31,
+       39
+      ],
+      "FINANCIAL": [
+       33,
+       48
+      ],
+      "ID_NUMBER": [
+       82,
+       104
+      ],
+      "IP_ADDRESS": [
+       2,
+       6
+      ],
+      "PERSON": [
+       110,
+       234
+      ],
+      "PHONE": [
+       53,
+       64
+      ],
+      "SECRET access_token": [
+       3,
+       5
+      ],
+      "SECRET api_key": [
+       5,
+       5
+      ],
+      "SECRET credential_url": [
+       0,
+       4
+      ],
+      "SECRET otp": [
+       1,
+       1
+      ],
+      "SECRET password": [
+       2,
+       2
+      ],
+      "SECRET private_key": [
+       0,
+       4
+      ],
+      "SECRET recovery_phrase": [
+       0,
+       1
+      ],
+      "URL": [
+       0,
+       5
+      ],
+      "USERNAME": [
+       2,
+       12
+      ]
+     },
+     "precision": 0.27885106382978725,
+     "recall": 0.6642002838029597,
+     "f1": 0.39279506084037646,
+     "f2": 0.5203767232069119,
+     "miss": 0.3357997161970403,
+     "over": 0.12591948642503678
+    }
+   },
+   "v2": {
+    "all 54 languages": {
+     "characters": 3586622,
+     "private": 295444,
+     "masked": 583970,
+     "hit": 190531,
+     "values": 17147,
+     "hidden": 9966,
+     "rows": 10196,
+     "rowsHidden": 4833,
+     "clean": 6862,
+     "flagged": 4843,
+     "labels": {
+      "ADDRESS": [
+       262,
+       1129
+      ],
+      "DATE_OF_BIRTH": [
+       287,
+       370
+      ],
+      "EMAIL": [
+       955,
+       1221
+      ],
+      "FINANCIAL": [
+       821,
+       1231
+      ],
+      "ID_NUMBER": [
+       2143,
+       2691
+      ],
+      "IP_ADDRESS": [
+       129,
+       183
+      ],
+      "ORG": [
+       301,
+       902
+      ],
+      "PERSON": [
+       3235,
+       5878
+      ],
+      "PHONE": [
+       1187,
+       1980
+      ],
+      "SECRET access_token": [
+       74,
+       82
+      ],
+      "SECRET api_key": [
+       88,
+       88
+      ],
+      "SECRET credential_url": [
+       1,
+       89
+      ],
+      "SECRET other": [
+       1,
+       1
+      ],
+      "SECRET otp": [
+       106,
+       118
+      ],
+      "SECRET password": [
+       81,
+       89
+      ],
+      "SECRET private_key": [
+       42,
+       88
+      ],
+      "SECRET recovery_phrase": [
+       0,
+       63
+      ],
+      "SECRET unknown": [
+       1,
+       2
+      ],
+      "URL": [
+       17,
+       330
+      ],
+      "USERNAME": [
+       235,
+       612
+      ]
+     },
+     "precision": 0.3262684726955152,
+     "recall": 0.6448971717144366,
+     "f1": 0.43331354743044803,
+     "f2": 0.5395198403394372,
+     "miss": 0.3551028282855634,
+     "over": 0.1195435190682485
+    },
+    "English": {
+     "characters": 71001,
+     "private": 5414,
+     "masked": 10102,
+     "hit": 3874,
+     "values": 327,
+     "hidden": 216,
+     "rows": 191,
+     "rowsHidden": 111,
+     "clean": 124,
+     "flagged": 92,
+     "labels": {
+      "ADDRESS": [
+       13,
+       25
+      ],
+      "DATE_OF_BIRTH": [
+       7,
+       8
+      ],
+      "EMAIL": [
+       11,
+       17
+      ],
+      "FINANCIAL": [
+       18,
+       26
+      ],
+      "ID_NUMBER": [
+       48,
+       60
+      ],
+      "ORG": [
+       12,
+       19
+      ],
+      "PERSON": [
+       80,
+       125
+      ],
+      "PHONE": [
+       23,
+       32
+      ],
+      "SECRET api_key": [
+       3,
+       3
+      ],
+      "SECRET credential_url": [
+       0,
+       1
+      ],
+      "URL": [
+       0,
+       4
+      ],
+      "USERNAME": [
+       1,
+       7
+      ]
+     },
+     "precision": 0.38348841813502277,
+     "recall": 0.7155522718876985,
+     "f1": 0.4993555039958753,
+     "f2": 0.6099250582530387,
+     "miss": 0.28444772811230146,
+     "over": 0.09495784225532498
+    },
+    "German": {
+     "characters": 74371,
+     "private": 5372,
+     "masked": 21042,
+     "hit": 3809,
+     "values": 299,
+     "hidden": 205,
+     "rows": 185,
+     "rowsHidden": 107,
+     "clean": 129,
+     "flagged": 118,
+     "labels": {
+      "ADDRESS": [
+       12,
+       18
+      ],
+      "DATE_OF_BIRTH": [
+       6,
+       6
+      ],
+      "EMAIL": [
+       20,
+       22
+      ],
+      "FINANCIAL": [
+       15,
+       22
+      ],
+      "ID_NUMBER": [
+       36,
+       44
+      ],
+      "IP_ADDRESS": [
+       2,
+       6
+      ],
+      "ORG": [
+       6,
+       12
+      ],
+      "PERSON": [
+       72,
+       109
+      ],
+      "PHONE": [
+       26,
+       32
+      ],
+      "SECRET access_token": [
+       3,
+       5
+      ],
+      "SECRET api_key": [
+       2,
+       2
+      ],
+      "SECRET credential_url": [
+       0,
+       3
+      ],
+      "SECRET otp": [
+       1,
+       1
+      ],
+      "SECRET password": [
+       2,
+       2
+      ],
+      "SECRET private_key": [
+       0,
+       4
+      ],
+      "SECRET recovery_phrase": [
+       0,
+       1
+      ],
+      "URL": [
+       0,
+       5
+      ],
+      "USERNAME": [
+       2,
+       5
+      ]
+     },
+     "precision": 0.18101891455184868,
+     "recall": 0.7090469099032017,
+     "f1": 0.288407662603165,
+     "f2": 0.447801551845756,
+     "miss": 0.29095309009679826,
+     "over": 0.24975724285859216
+    },
+    "English and German, our rules": {
+     "characters": 144452,
+     "private": 9866,
+     "masked": 30385,
+     "hit": 6924,
+     "values": 591,
+     "hidden": 403,
+     "rows": 359,
+     "rowsHidden": 216,
+     "clean": 270,
+     "flagged": 220,
+     "labels": {
+      "ADDRESS": [
+       25,
+       43
+      ],
+      "DATE_OF_BIRTH": [
+       13,
+       14
+      ],
+      "EMAIL": [
+       31,
+       39
+      ],
+      "FINANCIAL": [
+       33,
+       48
+      ],
+      "ID_NUMBER": [
+       84,
+       104
+      ],
+      "IP_ADDRESS": [
+       2,
+       6
+      ],
+      "PERSON": [
+       152,
+       234
+      ],
+      "PHONE": [
+       49,
+       64
+      ],
+      "SECRET access_token": [
+       3,
+       5
+      ],
+      "SECRET api_key": [
+       5,
+       5
+      ],
+      "SECRET credential_url": [
+       0,
+       4
+      ],
+      "SECRET otp": [
+       1,
+       1
+      ],
+      "SECRET password": [
+       2,
+       2
+      ],
+      "SECRET private_key": [
+       0,
+       4
+      ],
+      "SECRET recovery_phrase": [
+       0,
+       1
+      ],
+      "URL": [
+       0,
+       5
+      ],
+      "USERNAME": [
+       3,
+       12
+      ]
+     },
+     "precision": 0.22787559651143657,
+     "recall": 0.701804175957835,
+     "f1": 0.3440411418349854,
+     "f2": 0.49564059614310874,
+     "miss": 0.29819582404216505,
+     "over": 0.17431976580030611
+    }
+   }
+  },
+  "piimb": {
+   "v1": {
+    "ai4privacy-en": {
+     "characters": 1774805,
+     "private": 394457,
+     "masked": 408775,
+     "hit": 314690,
+     "values": 38484,
+     "hidden": 28022,
+     "rows": 14345,
+     "rowsHidden": 7735,
+     "clean": 4193,
+     "flagged": 2332,
+     "labels": {
+      "AGE": [
+       1764,
+       1837
+      ],
+      "BUILDINGNUM": [
+       1648,
+       1778
+      ],
+      "CITY": [
+       1504,
+       2654
+      ],
+      "CREDITCARDNUMBER": [
+       1089,
+       1090
+      ],
+      "DATE": [
+       2301,
+       4695
+      ],
+      "DRIVERLICENSENUM": [
+       935,
+       1053
+      ],
+      "EMAIL": [
+       2336,
+       2877
+      ],
+      "GENDER": [
+       351,
+       1048
+      ],
+      "GIVENNAME": [
+       3065,
+       4678
+      ],
+      "IDCARDNUM": [
+       1164,
+       1242
+      ],
+      "PASSPORTNUM": [
+       745,
+       750
+      ],
+      "SEX": [
+       259,
+       737
+      ],
+      "SOCIALNUM": [
+       796,
+       830
+      ],
+      "STREET": [
+       1269,
+       1870
+      ],
+      "SURNAME": [
+       2848,
+       4050
+      ],
+      "TAXNUM": [
+       905,
+       927
+      ],
+      "TELEPHONENUM": [
+       1845,
+       2079
+      ],
+      "TITLE": [
+       1989,
+       2668
+      ],
+      "ZIPCODE": [
+       1209,
+       1621
+      ]
+     },
+     "precision": 0.7698367072350315,
+     "recall": 0.7977802396712442,
+     "f1": 0.7835594199434286,
+     "f2": 0.7920304157398332,
+     "miss": 0.20221976032875577,
+     "over": 0.068160347970222
+    },
+    "ai4privacy-multi": {
+     "characters": 1640283,
+     "private": 362682,
+     "masked": 346201,
+     "hit": 266325,
+     "values": 35591,
+     "hidden": 24407,
+     "rows": 13304,
+     "rowsHidden": 6468,
+     "clean": 3109,
+     "flagged": 1357,
+     "labels": {
+      "AGE": [
+       1702,
+       1736
+      ],
+      "BUILDINGNUM": [
+       1623,
+       1685
+      ],
+      "CITY": [
+       991,
+       2609
+      ],
+      "CREDITCARDNUMBER": [
+       1126,
+       1126
+      ],
+      "DATE": [
+       2027,
+       4113
+      ],
+      "DRIVERLICENSENUM": [
+       920,
+       988
+      ],
+      "EMAIL": [
+       2128,
+       2677
+      ],
+      "GENDER": [
+       192,
+       925
+      ],
+      "GIVENNAME": [
+       2493,
+       4125
+      ],
+      "IDCARDNUM": [
+       1115,
+       1165
+      ],
+      "PASSPORTNUM": [
+       671,
+       676
+      ],
+      "SEX": [
+       228,
+       869
+      ],
+      "SOCIALNUM": [
+       756,
+       771
+      ],
+      "STREET": [
+       286,
+       1710
+      ],
+      "SURNAME": [
+       2445,
+       3661
+      ],
+      "TAXNUM": [
+       850,
+       860
+      ],
+      "TELEPHONENUM": [
+       1728,
+       1948
+      ],
+      "TITLE": [
+       1607,
+       2356
+      ],
+      "ZIPCODE": [
+       1519,
+       1591
+      ]
+     },
+     "precision": 0.7692785405010384,
+     "recall": 0.7343209753999371,
+     "f1": 0.7513933893181243,
+     "f2": 0.7410559905260586,
+     "miss": 0.2656790246000629,
+     "over": 0.06252030172174254
+    },
+    "nemotron-pii": {
+     "characters": 4737260,
+     "private": 620958,
+     "masked": 948878,
+     "hit": 455710,
+     "values": 42626,
+     "hidden": 26447,
+     "rows": 30232,
+     "rowsHidden": 16679,
+     "clean": 47675,
+     "flagged": 26568,
+     "labels": {
+      "account_number": [
+       744,
+       788
+      ],
+      "age": [
+       340,
+       345
+      ],
+      "api_key": [
+       222,
+       222
+      ],
+      "bank_routing_number": [
+       376,
+       386
+      ],
+      "biometric_identifier": [
+       630,
+       632
+      ],
+      "blood_type": [
+       2,
+       289
+      ],
+      "certificate_license_number": [
+       131,
+       141
+      ],
+      "city": [
+       620,
+       893
+      ],
+      "company_name": [
+       1174,
+       2754
+      ],
+      "coordinate": [
+       242,
+       389
+      ],
+      "country": [
+       676,
+       1224
+      ],
+      "county": [
+       370,
+       441
+      ],
+      "credit_debit_card": [
+       618,
+       628
+      ],
+      "customer_id": [
+       984,
+       1014
+      ],
+      "cvv": [
+       232,
+       233
+      ],
+      "date": [
+       3064,
+       3816
+      ],
+      "date_of_birth": [
+       840,
+       897
+      ],
+      "date_time": [
+       4,
+       651
+      ],
+      "device_identifier": [
+       129,
+       129
+      ],
+      "education_level": [
+       17,
+       516
+      ],
+      "email": [
+       2621,
+       2650
+      ],
+      "employee_id": [
+       426,
+       434
+      ],
+      "employment_status": [
+       8,
+       554
+      ],
+      "fax_number": [
+       324,
+       342
+      ],
+      "first_name": [
+       2490,
+       4219
+      ],
+      "gender": [
+       21,
+       417
+      ],
+      "health_plan_beneficiary_number": [
+       506,
+       532
+      ],
+      "http_cookie": [
+       0,
+       241
+      ],
+      "ipv4": [
+       323,
+       323
+      ],
+      "ipv6": [
+       0,
+       186
+      ],
+      "language": [
+       138,
+       423
+      ],
+      "last_name": [
+       2400,
+       2960
+      ],
+      "license_plate": [
+       98,
+       185
+      ],
+      "mac_address": [
+       1,
+       218
+      ],
+      "medical_record_number": [
+       547,
+       574
+      ],
+      "national_id": [
+       119,
+       135
+      ],
+      "occupation": [
+       248,
+       1805
+      ],
+      "password": [
+       91,
+       331
+      ],
+      "phone_number": [
+       1075,
+       1127
+      ],
+      "pin": [
+       309,
+       311
+      ],
+      "political_view": [
+       87,
+       331
+      ],
+      "postcode": [
+       305,
+       315
+      ],
+      "race_ethnicity": [
+       108,
+       453
+      ],
+      "religious_belief": [
+       129,
+       351
+      ],
+      "sexuality": [
+       5,
+       158
+      ],
+      "ssn": [
+       305,
+       322
+      ],
+      "state": [
+       607,
+       887
+      ],
+      "street_address": [
+       543,
+       869
+      ],
+      "swift_bic": [
+       284,
+       288
+      ],
+      "tax_id": [
+       61,
+       63
+      ],
+      "time": [
+       74,
+       1234
+      ],
+      "unique_id": [
+       95,
+       101
+      ],
+      "url": [
+       0,
+       1949
+      ],
+      "user_name": [
+       457,
+       723
+      ],
+      "vehicle_identifier": [
+       227,
+       227
+      ]
+     },
+     "precision": 0.4802619514837524,
+     "recall": 0.7338821627227606,
+     "f1": 0.580582939873974,
+     "f2": 0.6637758505670447,
+     "miss": 0.26611783727723937,
+     "over": 0.1198085077333976
+    },
+    "gretel": {
+     "characters": 1069851,
+     "private": 284533,
+     "masked": 378996,
+     "hit": 260453,
+     "values": 21396,
+     "hidden": 18229,
+     "rows": 12125,
+     "rowsHidden": 9481,
+     "clean": 7476,
+     "flagged": 5043,
+     "labels": {
+      "account_number": [
+       141,
+       141
+      ],
+      "address": [
+       347,
+       566
+      ],
+      "api_key": [
+       60,
+       60
+      ],
+      "bank_routing_number": [
+       252,
+       257
+      ],
+      "biometric_identifier": [
+       136,
+       137
+      ],
+      "certificate_license_number": [
+       124,
+       124
+      ],
+      "city": [
+       99,
+       128
+      ],
+      "company_name": [
+       60,
+       185
+      ],
+      "coordinate": [
+       49,
+       85
+      ],
+      "country": [
+       35,
+       71
+      ],
+      "credit_card_number": [
+       658,
+       663
+      ],
+      "customer_id": [
+       986,
+       1033
+      ],
+      "cvv": [
+       3,
+       3
+      ],
+      "date": [
+       822,
+       1157
+      ],
+      "date_of_birth": [
+       2296,
+       2331
+      ],
+      "date_time": [
+       0,
+       211
+      ],
+      "device_identifier": [
+       249,
+       249
+      ],
+      "email": [
+       1049,
+       1049
+      ],
+      "employee_id": [
+       987,
+       1005
+      ],
+      "first_name": [
+       763,
+       1172
+      ],
+      "health_plan_beneficiary_number": [
+       41,
+       41
+      ],
+      "ipv4": [
+       896,
+       896
+      ],
+      "ipv6": [
+       0,
+       66
+      ],
+      "last_name": [
+       970,
+       1057
+      ],
+      "license_plate": [
+       575,
+       579
+      ],
+      "medical_record_number": [
+       2616,
+       2658
+      ],
+      "name": [
+       441,
+       982
+      ],
+      "national_id": [
+       45,
+       46
+      ],
+      "password": [
+       2,
+       59
+      ],
+      "phone_number": [
+       820,
+       905
+      ],
+      "pin": [
+       2,
+       2
+      ],
+      "postcode": [
+       84,
+       104
+      ],
+      "ssn": [
+       1430,
+       1669
+      ],
+      "state": [
+       22,
+       27
+      ],
+      "street_address": [
+       605,
+       873
+      ],
+      "swift_bic": [
+       28,
+       28
+      ],
+      "tax_id": [
+       23,
+       23
+      ],
+      "time": [
+       0,
+       106
+      ],
+      "unique_identifier": [
+       177,
+       189
+      ],
+      "url": [
+       0,
+       23
+      ],
+      "user_name": [
+       238,
+       338
+      ],
+      "vehicle_identifier": [
+       98,
+       98
+      ]
+     },
+     "precision": 0.6872183347581505,
+     "recall": 0.9153700976688117,
+     "f1": 0.7850538559731376,
+     "f2": 0.8583751667624618,
+     "miss": 0.08462990233118828,
+     "over": 0.15094904229878853
+    },
+    "privy": {
+     "characters": 1511343,
+     "private": 103065,
+     "masked": 349861,
+     "hit": 71259,
+     "values": 9497,
+     "hidden": 5250,
+     "rows": 4300,
+     "rowsHidden": 1650,
+     "clean": 1063,
+     "flagged": 947,
+     "labels": {
+      "AGE": [
+       140,
+       159
+      ],
+      "COORDINATE": [
+       373,
+       409
+      ],
+      "CREDIT_CARD": [
+       146,
+       150
+      ],
+      "DATE_TIME": [
+       661,
+       943
+      ],
+      "EMAIL_ADDRESS": [
+       162,
+       162
+      ],
+      "FINANCIAL": [
+       206,
+       415
+      ],
+      "IBAN_CODE": [
+       130,
+       130
+      ],
+      "IMEI": [
+       145,
+       145
+      ],
+      "IP_ADDRESS": [
+       117,
+       146
+      ],
+      "LOCATION": [
+       604,
+       2135
+      ],
+      "MAC_ADDRESS": [
+       58,
+       150
+      ],
+      "NRP": [
+       60,
+       662
+      ],
+      "ORGANIZATION": [
+       132,
+       279
+      ],
+      "PASSWORD": [
+       85,
+       147
+      ],
+      "PERSON": [
+       1238,
+       1442
+      ],
+      "PHONE_NUMBER": [
+       136,
+       142
+      ],
+      "TITLE": [
+       14,
+       730
+      ],
+      "URL": [
+       88,
+       299
+      ],
+      "US_BANK_NUMBER": [
+       149,
+       149
+      ],
+      "US_DRIVER_LICENSE": [
+       139,
+       141
+      ],
+      "US_ITIN": [
+       131,
+       138
+      ],
+      "US_LICENSE_PLATE": [
+       74,
+       145
+      ],
+      "US_PASSPORT": [
+       143,
+       149
+      ],
+      "US_SSN": [
+       119,
+       130
+      ]
+     },
+     "precision": 0.20367803213276128,
+     "recall": 0.6913986319313055,
+     "f1": 0.31466067304592804,
+     "f2": 0.46750450387799314,
+     "miss": 0.30860136806869454,
+     "over": 0.1978316781203711
+    },
+    "mapa-eur-lex": {
+     "characters": 2182839,
+     "private": 66838,
+     "masked": 231354,
+     "hit": 23067,
+     "values": 4631,
+     "hidden": 1079,
+     "rows": 2353,
+     "rowsHidden": 136,
+     "clean": 9847,
+     "flagged": 7909,
+     "labels": {
+      "age": [
+       56,
+       63
+      ],
+      "date": [
+       122,
+       1790
+      ],
+      "education_level": [
+       8,
+       283
+      ],
+      "employer": [
+       106,
+       212
+      ],
+      "first_name": [
+       130,
+       173
+      ],
+      "honorific": [
+       47,
+       174
+      ],
+      "last_name": [
+       541,
+       1037
+      ],
+      "nationality": [
+       0,
+       21
+      ],
+      "occupation": [
+       69,
+       834
+      ],
+      "race_ethnicity": [
+       0,
+       23
+      ],
+      "url": [
+       0,
+       21
+      ]
+     },
+     "precision": 0.09970434917917996,
+     "recall": 0.34511804662018614,
+     "f1": 0.15471240006438805,
+     "f2": 0.23126852293736191,
+     "miss": 0.6548819533798138,
+     "over": 0.09843426349987547
+    },
+    "ai4privacy-multi, German": {
+     "characters": 72448,
+     "private": 15212,
+     "masked": 17350,
+     "hit": 11647,
+     "values": 1461,
+     "hidden": 1056,
+     "rows": 545,
+     "rowsHidden": 294,
+     "clean": 117,
+     "flagged": 87,
+     "labels": {
+      "AGE": [
+       67,
+       68
+      ],
+      "BUILDINGNUM": [
+       69,
+       72
+      ],
+      "CITY": [
+       61,
+       108
+      ],
+      "CREDITCARDNUMBER": [
+       44,
+       44
+      ],
+      "DATE": [
+       84,
+       179
+      ],
+      "DRIVERLICENSENUM": [
+       33,
+       36
+      ],
+      "EMAIL": [
+       100,
+       114
+      ],
+      "GENDER": [
+       8,
+       34
+      ],
+      "GIVENNAME": [
+       104,
+       167
+      ],
+      "IDCARDNUM": [
+       49,
+       50
+      ],
+      "PASSPORTNUM": [
+       31,
+       31
+      ],
+      "SEX": [
+       12,
+       25
+      ],
+      "SOCIALNUM": [
+       33,
+       33
+      ],
+      "STREET": [
+       42,
+       74
+      ],
+      "SURNAME": [
+       94,
+       152
+      ],
+      "TAXNUM": [
+       33,
+       33
+      ],
+      "TELEPHONENUM": [
+       69,
+       82
+      ],
+      "TITLE": [
+       53,
+       88
+      ],
+      "ZIPCODE": [
+       70,
+       71
+      ]
+     },
+     "precision": 0.6712968299711816,
+     "recall": 0.7656455429923744,
+     "f1": 0.7153737485412444,
+     "f2": 0.7447121409754726,
+     "miss": 0.23435445700762558,
+     "over": 0.09964008665874624
+    }
+   },
+   "v2": {
+    "ai4privacy-en": {
+     "characters": 1774805,
+     "private": 394457,
+     "masked": 476509,
+     "hit": 369904,
+     "values": 38484,
+     "hidden": 32902,
+     "rows": 14345,
+     "rowsHidden": 9724,
+     "clean": 4193,
+     "flagged": 1891,
+     "labels": {
+      "AGE": [
+       434,
+       1837
+      ],
+      "BUILDINGNUM": [
+       1657,
+       1778
+      ],
+      "CITY": [
+       2543,
+       2654
+      ],
+      "CREDITCARDNUMBER": [
+       1090,
+       1090
+      ],
+      "DATE": [
+       3280,
+       4695
+      ],
+      "DRIVERLICENSENUM": [
+       982,
+       1053
+      ],
+      "EMAIL": [
+       2853,
+       2877
+      ],
+      "GENDER": [
+       607,
+       1048
+      ],
+      "GIVENNAME": [
+       4261,
+       4678
+      ],
+      "IDCARDNUM": [
+       1201,
+       1242
+      ],
+      "PASSPORTNUM": [
+       750,
+       750
+      ],
+      "SEX": [
+       507,
+       737
+      ],
+      "SOCIALNUM": [
+       797,
+       830
+      ],
+      "STREET": [
+       1746,
+       1870
+      ],
+      "SURNAME": [
+       3690,
+       4050
+      ],
+      "TAXNUM": [
+       927,
+       927
+      ],
+      "TELEPHONENUM": [
+       1757,
+       2079
+      ],
+      "TITLE": [
+       2276,
+       2668
+      ],
+      "ZIPCODE": [
+       1544,
+       1621
+      ]
+     },
+     "precision": 0.7762791468786528,
+     "recall": 0.9377549390681367,
+     "f1": 0.8494108840069532,
+     "f2": 0.9003001941745683,
+     "miss": 0.06224506093186333,
+     "over": 0.07723052447643637
+    },
+    "ai4privacy-multi": {
+     "characters": 1640283,
+     "private": 362682,
+     "masked": 403533,
+     "hit": 326811,
+     "values": 35591,
+     "hidden": 28139,
+     "rows": 13304,
+     "rowsHidden": 7744,
+     "clean": 3109,
+     "flagged": 932,
+     "labels": {
+      "AGE": [
+       204,
+       1736
+      ],
+      "BUILDINGNUM": [
+       981,
+       1685
+      ],
+      "CITY": [
+       2078,
+       2609
+      ],
+      "CREDITCARDNUMBER": [
+       1126,
+       1126
+      ],
+      "DATE": [
+       2667,
+       4113
+      ],
+      "DRIVERLICENSENUM": [
+       899,
+       988
+      ],
+      "EMAIL": [
+       2650,
+       2677
+      ],
+      "GENDER": [
+       527,
+       925
+      ],
+      "GIVENNAME": [
+       3685,
+       4125
+      ],
+      "IDCARDNUM": [
+       1097,
+       1165
+      ],
+      "PASSPORTNUM": [
+       676,
+       676
+      ],
+      "SEX": [
+       471,
+       869
+      ],
+      "SOCIALNUM": [
+       734,
+       771
+      ],
+      "STREET": [
+       1023,
+       1710
+      ],
+      "SURNAME": [
+       3304,
+       3661
+      ],
+      "TAXNUM": [
+       849,
+       860
+      ],
+      "TELEPHONENUM": [
+       1647,
+       1948
+      ],
+      "TITLE": [
+       2159,
+       2356
+      ],
+      "ZIPCODE": [
+       1362,
+       1591
+      ]
+     },
+     "precision": 0.8098742853744303,
+     "recall": 0.9010951742849107,
+     "f1": 0.853052994264012,
+     "f2": 0.8812432553993209,
+     "miss": 0.0989048257150893,
+     "over": 0.06005161235784881
+    },
+    "nemotron-pii": {
+     "characters": 4737260,
+     "private": 620958,
+     "masked": 877263,
+     "hit": 517916,
+     "values": 42626,
+     "hidden": 31548,
+     "rows": 30232,
+     "rowsHidden": 20335,
+     "clean": 47675,
+     "flagged": 18076,
+     "labels": {
+      "account_number": [
+       764,
+       788
+      ],
+      "age": [
+       47,
+       345
+      ],
+      "api_key": [
+       222,
+       222
+      ],
+      "bank_routing_number": [
+       386,
+       386
+      ],
+      "biometric_identifier": [
+       632,
+       632
+      ],
+      "blood_type": [
+       107,
+       289
+      ],
+      "certificate_license_number": [
+       137,
+       141
+      ],
+      "city": [
+       859,
+       893
+      ],
+      "company_name": [
+       2347,
+       2754
+      ],
+      "coordinate": [
+       304,
+       389
+      ],
+      "country": [
+       1078,
+       1224
+      ],
+      "county": [
+       416,
+       441
+      ],
+      "credit_debit_card": [
+       625,
+       628
+      ],
+      "customer_id": [
+       1013,
+       1014
+      ],
+      "cvv": [
+       31,
+       233
+      ],
+      "date": [
+       3457,
+       3816
+      ],
+      "date_of_birth": [
+       897,
+       897
+      ],
+      "date_time": [
+       5,
+       651
+      ],
+      "device_identifier": [
+       129,
+       129
+      ],
+      "education_level": [
+       24,
+       516
+      ],
+      "email": [
+       2634,
+       2650
+      ],
+      "employee_id": [
+       412,
+       434
+      ],
+      "employment_status": [
+       107,
+       554
+      ],
+      "fax_number": [
+       324,
+       342
+      ],
+      "first_name": [
+       3585,
+       4219
+      ],
+      "gender": [
+       27,
+       417
+      ],
+      "health_plan_beneficiary_number": [
+       499,
+       532
+      ],
+      "http_cookie": [
+       165,
+       241
+      ],
+      "ipv4": [
+       323,
+       323
+      ],
+      "ipv6": [
+       1,
+       186
+      ],
+      "language": [
+       389,
+       423
+      ],
+      "last_name": [
+       2846,
+       2960
+      ],
+      "license_plate": [
+       120,
+       185
+      ],
+      "mac_address": [
+       2,
+       218
+      ],
+      "medical_record_number": [
+       574,
+       574
+      ],
+      "national_id": [
+       103,
+       135
+      ],
+      "occupation": [
+       331,
+       1805
+      ],
+      "password": [
+       312,
+       331
+      ],
+      "phone_number": [
+       995,
+       1127
+      ],
+      "pin": [
+       310,
+       311
+      ],
+      "political_view": [
+       211,
+       331
+      ],
+      "postcode": [
+       310,
+       315
+      ],
+      "race_ethnicity": [
+       292,
+       453
+      ],
+      "religious_belief": [
+       274,
+       351
+      ],
+      "sexuality": [
+       12,
+       158
+      ],
+      "ssn": [
+       322,
+       322
+      ],
+      "state": [
+       808,
+       887
+      ],
+      "street_address": [
+       666,
+       869
+      ],
+      "swift_bic": [
+       276,
+       288
+      ],
+      "tax_id": [
+       59,
+       63
+      ],
+      "time": [
+       67,
+       1234
+      ],
+      "unique_id": [
+       95,
+       101
+      ],
+      "url": [
+       1,
+       1949
+      ],
+      "user_name": [
+       389,
+       723
+      ],
+      "vehicle_identifier": [
+       227,
+       227
+      ]
+     },
+     "precision": 0.590377116098593,
+     "recall": 0.8340596304419945,
+     "f1": 0.6913746369861322,
+     "f2": 0.7704572468198608,
+     "miss": 0.1659403695580055,
+     "over": 0.08729850239365333
+    },
+    "gretel": {
+     "characters": 1069851,
+     "private": 284533,
+     "masked": 383630,
+     "hit": 265739,
+     "values": 21396,
+     "hidden": 18720,
+     "rows": 12125,
+     "rowsHidden": 9698,
+     "clean": 7476,
+     "flagged": 3807,
+     "labels": {
+      "account_number": [
+       141,
+       141
+      ],
+      "address": [
+       395,
+       566
+      ],
+      "api_key": [
+       59,
+       60
+      ],
+      "bank_routing_number": [
+       257,
+       257
+      ],
+      "biometric_identifier": [
+       137,
+       137
+      ],
+      "certificate_license_number": [
+       124,
+       124
+      ],
+      "city": [
+       122,
+       128
+      ],
+      "company_name": [
+       100,
+       185
+      ],
+      "coordinate": [
+       62,
+       85
+      ],
+      "country": [
+       60,
+       71
+      ],
+      "credit_card_number": [
+       618,
+       663
+      ],
+      "customer_id": [
+       966,
+       1033
+      ],
+      "cvv": [
+       0,
+       3
+      ],
+      "date": [
+       1022,
+       1157
+      ],
+      "date_of_birth": [
+       2330,
+       2331
+      ],
+      "date_time": [
+       0,
+       211
+      ],
+      "device_identifier": [
+       249,
+       249
+      ],
+      "email": [
+       1049,
+       1049
+      ],
+      "employee_id": [
+       966,
+       1005
+      ],
+      "first_name": [
+       1018,
+       1172
+      ],
+      "health_plan_beneficiary_number": [
+       41,
+       41
+      ],
+      "ipv4": [
+       896,
+       896
+      ],
+      "ipv6": [
+       0,
+       66
+      ],
+      "last_name": [
+       1043,
+       1057
+      ],
+      "license_plate": [
+       579,
+       579
+      ],
+      "medical_record_number": [
+       2651,
+       2658
+      ],
+      "name": [
+       648,
+       982
+      ],
+      "national_id": [
+       46,
+       46
+      ],
+      "password": [
+       41,
+       59
+      ],
+      "phone_number": [
+       750,
+       905
+      ],
+      "pin": [
+       2,
+       2
+      ],
+      "postcode": [
+       90,
+       104
+      ],
+      "ssn": [
+       1304,
+       1669
+      ],
+      "state": [
+       23,
+       27
+      ],
+      "street_address": [
+       498,
+       873
+      ],
+      "swift_bic": [
+       26,
+       28
+      ],
+      "tax_id": [
+       23,
+       23
+      ],
+      "time": [
+       0,
+       106
+      ],
+      "unique_identifier": [
+       151,
+       189
+      ],
+      "url": [
+       0,
+       23
+      ],
+      "user_name": [
+       135,
+       338
+      ],
+      "vehicle_identifier": [
+       98,
+       98
+      ]
+     },
+     "precision": 0.692696087375857,
+     "recall": 0.9339479076240718,
+     "f1": 0.7954316536533751,
+     "f2": 0.8731293066852767,
+     "miss": 0.06605209237592824,
+     "over": 0.15011880537565675
+    },
+    "privy": {
+     "characters": 1511343,
+     "private": 103065,
+     "masked": 366773,
+     "hit": 80866,
+     "values": 9497,
+     "hidden": 5953,
+     "rows": 4300,
+     "rowsHidden": 1895,
+     "clean": 1063,
+     "flagged": 851,
+     "labels": {
+      "AGE": [
+       61,
+       159
+      ],
+      "COORDINATE": [
+       409,
+       409
+      ],
+      "CREDIT_CARD": [
+       150,
+       150
+      ],
+      "DATE_TIME": [
+       600,
+       943
+      ],
+      "EMAIL_ADDRESS": [
+       162,
+       162
+      ],
+      "FINANCIAL": [
+       257,
+       415
+      ],
+      "IBAN_CODE": [
+       130,
+       130
+      ],
+      "IMEI": [
+       145,
+       145
+      ],
+      "IP_ADDRESS": [
+       117,
+       146
+      ],
+      "LOCATION": [
+       1168,
+       2135
+      ],
+      "MAC_ADDRESS": [
+       65,
+       150
+      ],
+      "NRP": [
+       186,
+       662
+      ],
+      "ORGANIZATION": [
+       179,
+       279
+      ],
+      "PASSWORD": [
+       135,
+       147
+      ],
+      "PERSON": [
+       1074,
+       1442
+      ],
+      "PHONE_NUMBER": [
+       142,
+       142
+      ],
+      "TITLE": [
+       73,
+       730
+      ],
+      "URL": [
+       91,
+       299
+      ],
+      "US_BANK_NUMBER": [
+       149,
+       149
+      ],
+      "US_DRIVER_LICENSE": [
+       141,
+       141
+      ],
+      "US_ITIN": [
+       138,
+       138
+      ],
+      "US_LICENSE_PLATE": [
+       102,
+       145
+      ],
+      "US_PASSPORT": [
+       149,
+       149
+      ],
+      "US_SSN": [
+       130,
+       130
+      ]
+     },
+     "precision": 0.22047969725143346,
+     "recall": 0.7846116528404405,
+     "f1": 0.3442292875416633,
+     "f2": 0.5190152406894188,
+     "miss": 0.21538834715955946,
+     "over": 0.2030188641731249
+    },
+    "mapa-eur-lex": {
+     "characters": 2182839,
+     "private": 66838,
+     "masked": 224640,
+     "hit": 29490,
+     "values": 4631,
+     "hidden": 1586,
+     "rows": 2353,
+     "rowsHidden": 330,
+     "clean": 9847,
+     "flagged": 5693,
+     "labels": {
+      "age": [
+       6,
+       63
+      ],
+      "date": [
+       299,
+       1790
+      ],
+      "education_level": [
+       24,
+       283
+      ],
+      "employer": [
+       116,
+       212
+      ],
+      "first_name": [
+       158,
+       173
+      ],
+      "honorific": [
+       47,
+       174
+      ],
+      "last_name": [
+       792,
+       1037
+      ],
+      "nationality": [
+       1,
+       21
+      ],
+      "occupation": [
+       142,
+       834
+      ],
+      "race_ethnicity": [
+       1,
+       23
+      ],
+      "url": [
+       0,
+       21
+      ]
+     },
+     "precision": 0.1312767094017094,
+     "recall": 0.4412160746880517,
+     "f1": 0.2023480331277146,
+     "f2": 0.2996999951218719,
+     "miss": 0.5587839253119483,
+     "over": 0.0922258543356076
+    },
+    "ai4privacy-multi, German": {
+     "characters": 72448,
+     "private": 15212,
+     "masked": 31465,
+     "hit": 13815,
+     "values": 1461,
+     "hidden": 1191,
+     "rows": 545,
+     "rowsHidden": 329,
+     "clean": 117,
+     "flagged": 105,
+     "labels": {
+      "AGE": [
+       39,
+       68
+      ],
+      "BUILDINGNUM": [
+       53,
+       72
+      ],
+      "CITY": [
+       86,
+       108
+      ],
+      "CREDITCARDNUMBER": [
+       44,
+       44
+      ],
+      "DATE": [
+       103,
+       179
+      ],
+      "DRIVERLICENSENUM": [
+       31,
+       36
+      ],
+      "EMAIL": [
+       113,
+       114
+      ],
+      "GENDER": [
+       10,
+       34
+      ],
+      "GIVENNAME": [
+       153,
+       167
+      ],
+      "IDCARDNUM": [
+       50,
+       50
+      ],
+      "PASSPORTNUM": [
+       31,
+       31
+      ],
+      "SEX": [
+       10,
+       25
+      ],
+      "SOCIALNUM": [
+       30,
+       33
+      ],
+      "STREET": [
+       57,
+       74
+      ],
+      "SURNAME": [
+       142,
+       152
+      ],
+      "TAXNUM": [
+       31,
+       33
+      ],
+      "TELEPHONENUM": [
+       68,
+       82
+      ],
+      "TITLE": [
+       69,
+       88
+      ],
+      "ZIPCODE": [
+       71,
+       71
+      ]
+     },
+     "precision": 0.43905927220721436,
+     "recall": 0.9081646068892979,
+     "f1": 0.5919403560640144,
+     "f2": 0.7482694745052159,
+     "miss": 0.0918353931107021,
+     "over": 0.30837235306450483
+    }
+   }
+  }
+ }
+}

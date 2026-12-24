@@ -21,3 +21,11 @@ The [v3 round three files](../v3/data/README.md) use wording from three public s
 ## ScreenLeak
 
 Louis Beaumont (2026), *ScreenLeak: A Multi-Modal Benchmark for Sensitive Information Disclosure in Computer-Use Agents*. The [local file](data/screenleak.jsonl) is the upstream public sample unchanged, Git blob `55ba77571aeff21fb416fc5a7fc12e23bf2c7c52`. The adapter converts annotated substrings to offsets for scoring. The sample is licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). [Upstream source and attribution notice](https://github.com/screenpipe/screenleak/blob/main/LICENSE-DATA)
+
+## Benchmarks used for testing only
+
+These files are downloaded to `.cache` and are not redistributed here. Both are licensed under [Creative Commons Attribution-NonCommercial 4.0](https://creativecommons.org/licenses/by-nc/4.0/). They are used to score detectors, never to train them. [How to run them](benchmarks/OUTSIDE.md)
+
+**Newmean public test.** newmean-ai, *pii-dataset*, revision `062c374e34f9805b9344a0ef06c5385e616642ae`. [Source dataset](https://huggingface.co/datasets/newmean-ai/pii-dataset/tree/062c374e34f9805b9344a0ef06c5385e616642ae)
+
+**PIIMB.** piimb, *PII Masking Benchmark*, revision `72ea3393522295a680dd46f2f37caf9856d01a7c`. [Source dataset](https://huggingface.co/datasets/piimb/pii-masking-benchmark/tree/72ea3393522295a680dd46f2f37caf9856d01a7c)
