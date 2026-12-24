@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "blurrr capture",
+  "version": "1.0",
+  "description": "Save the text of a browser page and mark what should be hidden. Everything stays on this computer.",
+  "minimum_chrome_version": "123",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_popup": "popup.html", "default_title": "blurrr capture" },
+  "options_page": "label.html",
+  "commands": {
+    "capture": { "suggested_key": { "default": "Alt+Shift+C" }, "description": "Capture this screen" }
+  },
+  "content_security_policy": {
+    "extension_pages": "default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'"
+  }
+}

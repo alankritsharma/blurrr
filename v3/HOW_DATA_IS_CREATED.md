@@ -4,7 +4,7 @@ For people and coding agents. Start here to understand, rebuild or extend the da
 
 **In one sentence:** an AI model writes realistic screens with empty slots, and code fills the slots with fake values, so every label position is known exactly.
 
-This folder holds data only. No v3 model has been trained.
+This folder holds data and a [capture tool](capture/README.md) for testing on real apps. No v3 model has been trained.
 
 ## The steps
 

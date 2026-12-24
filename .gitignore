@@ -3,3 +3,5 @@ node_modules/
 .cache/
 __pycache__/
 .DS_Store
+# Text captured from real apps. It is not ours to publish.
+v3/data/real/
