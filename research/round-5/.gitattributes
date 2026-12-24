@@ -1,0 +1,7 @@
+results/** linguist-generated=true
+failure-analysis/*.gz linguist-generated=true
+history/** linguist-generated=true
+data/test.jsonl linguist-generated=true
+comparison.html linguist-generated=true
+extension/**/*.json linguist-generated=true
+runtime/**/*.json linguist-generated=true
