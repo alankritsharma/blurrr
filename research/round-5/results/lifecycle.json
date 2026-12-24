@@ -1,0 +1,74 @@
+{
+  "chrome": "158.0.8127.108",
+  "offline": true,
+  "before": {
+    "pre": {
+      "all": 12115,
+      "project": 540,
+      "key": 0,
+      "user": 365,
+      "domain": 855,
+      "copy": 0,
+      "password": 0,
+      "release": 275
+    },
+    "decoded": {
+      "all": 12005,
+      "project": 532,
+      "key": 0,
+      "user": 356,
+      "domain": 838,
+      "copy": 0,
+      "password": 0,
+      "release": 269
+    }
+  },
+  "hidden": false,
+  "events": [],
+  "didFreeze": false,
+  "frozen": {
+    "pre": {
+      "all": 12115,
+      "project": 540,
+      "key": 0,
+      "user": 365,
+      "domain": 855,
+      "copy": 0,
+      "password": 0,
+      "release": 275
+    },
+    "decoded": {
+      "all": 12282,
+      "project": 557,
+      "key": 0,
+      "user": 371,
+      "domain": 866,
+      "copy": 0,
+      "password": 0,
+      "release": 280
+    }
+  },
+  "status": "Live · Includes a reveal",
+  "closed": {
+    "pre": {
+      "all": 0,
+      "project": 0,
+      "key": 0,
+      "user": 0,
+      "domain": 0,
+      "copy": 0,
+      "password": 0,
+      "release": 0
+    },
+    "decoded": {
+      "all": 0,
+      "project": 0,
+      "key": 0,
+      "user": 0,
+      "domain": 0,
+      "copy": 0,
+      "password": 0,
+      "release": 0
+    }
+  }
+}

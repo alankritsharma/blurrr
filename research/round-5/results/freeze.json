@@ -1,0 +1,131 @@
+{
+  "created": "2026-12-24T10:02:37.463Z",
+  "all": [
+    "contextual",
+    "aligned",
+    "wide",
+    "layout",
+    "refined",
+    "guard",
+    "balanced",
+    "slots",
+    "one-fp32",
+    "one-int8",
+    "both-fp32",
+    "both-int8",
+    "v3+both-int8",
+    "varied",
+    "varied+both-int8",
+    "rules",
+    "parser2",
+    "v1",
+    "compact",
+    "subset",
+    "standard",
+    "v2",
+    "nano",
+    "parser3",
+    "v3",
+    "fp32",
+    "int8",
+    "parser3+int8",
+    "v3+int8",
+    "parser3+nano",
+    "v3+selective"
+  ],
+  "selected": "contextual",
+  "hashes": {
+    "context.mjs": "71600334a3ee2a2954f49c7d39eaea1e990a8939ed3eaceb415d5e46f2745d56",
+    "models.mjs": "afa88b9aa61d637ef89c6d0b2a0c52032bf7dcbd8afd8ab56ae619680a78fcbd",
+    "common.mjs": "1688fe3f454602a843d92ebcaff5b206bb9796cf438afe592af4acaaafc225d5",
+    "run.mjs": "2f2407bc7164af1d915c00481974e2f175935f804528232d1bd2c36743f5cab7",
+    "data/SHA256SUMS": "53afdca55c73c199e5fde28d9b10255aef4507a171b260ef2379b2763cd1a1b1",
+    "data/test.jsonl": "3bde86768cbf6d8fc6636966f116cb13597e088bdf482936d5fb6c8ee63a72ae",
+    "data/test-replay.json": "dcfaac112ecf62c6c5ffd182337c32b42dfa75e3755ccc4b95bd9b858a6f0ec6"
+  },
+  "old": "fc4e02f166a063f29bb91f6ac425dd33b16799b471967fb7c363c7f1a5699121",
+  "development": [
+    {
+      "id": "contextual",
+      "stats": {
+        "rows": 2640,
+        "positiveRows": 1320,
+        "positiveRowsCovered": 1318,
+        "clean": 1320,
+        "falseAlarms": 7,
+        "covered": 1458,
+        "total": 1460,
+        "precision": 0.850748780077402,
+        "recall": 0.9989133656030821,
+        "f1": 0.9188968149393429,
+        "benignMasked": 0.025104898568567933,
+        "p50": 0.6299999952316284,
+        "p95": 1.0199999809265137,
+        "labels": {
+          "password": {
+            "covered": 600,
+            "total": 600
+          },
+          "api_key": {
+            "covered": 12,
+            "total": 12
+          },
+          "otp": {
+            "covered": 600,
+            "total": 600
+          },
+          "email": {
+            "covered": 152,
+            "total": 152
+          },
+          "person": {
+            "covered": 10,
+            "total": 12
+          },
+          "connection": {
+            "covered": 12,
+            "total": 12
+          },
+          "cookie": {
+            "covered": 12,
+            "total": 12
+          },
+          "phone": {
+            "covered": 12,
+            "total": 12
+          },
+          "bearer": {
+            "covered": 12,
+            "total": 12
+          },
+          "link": {
+            "covered": 12,
+            "total": 12
+          },
+          "private_key": {
+            "covered": 12,
+            "total": 12
+          },
+          "finance": {
+            "covered": 12,
+            "total": 12
+          }
+        },
+        "critical": {
+          "covered": 1272,
+          "total": 1272
+        },
+        "events": {
+          "covered": 1272,
+          "total": 1272
+        },
+        "target": {
+          "covered": 1200,
+          "total": 1200
+        }
+      },
+      "digest": "2e888ed596bf4b1561efee792653efe3cf56391bbcbf3cd4f6b7a68114c7bedd"
+    }
+  ],
+  "goal": "Maximize complete password and OTP spans, then all credentials, minimize clean alarms, benign loss and text p95. One final hybrid nominated before evaluation."
+}

@@ -1,0 +1,350 @@
+{
+  "chrome": "158.0.8127.108",
+  "frozen": false,
+  "checks": [
+    {
+      "label": "initial masks",
+      "pre": {
+        "all": 10895,
+        "project": 540,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "release": 275
+      },
+      "decoded": {
+        "all": 10810,
+        "project": 532,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "release": 269
+      }
+    },
+    {
+      "label": "selected domain",
+      "pre": {
+        "all": 11750,
+        "project": 540,
+        "key": 0,
+        "user": 0,
+        "domain": 855,
+        "copy": 0,
+        "password": 0,
+        "release": 275
+      },
+      "decoded": {
+        "all": 11911,
+        "project": 557,
+        "key": 0,
+        "user": 0,
+        "domain": 866,
+        "copy": 0,
+        "password": 0,
+        "release": 280
+      }
+    },
+    {
+      "label": "redact again",
+      "pre": {
+        "all": 10895,
+        "project": 540,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "release": 275
+      },
+      "decoded": {
+        "all": 11045,
+        "project": 557,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "release": 280
+      }
+    },
+    {
+      "label": "first occurrence",
+      "pre": {
+        "all": 12115,
+        "project": 540,
+        "key": 0,
+        "user": 365,
+        "domain": 855,
+        "copy": 0,
+        "password": 0,
+        "release": 275
+      },
+      "decoded": {
+        "all": 12282,
+        "project": 557,
+        "key": 0,
+        "user": 371,
+        "domain": 866,
+        "copy": 0,
+        "password": 0,
+        "release": 280
+      }
+    },
+    {
+      "label": "recycled field cancels reveal",
+      "pre": {
+        "all": 11015,
+        "project": 572,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "release": 275
+      },
+      "decoded": {
+        "all": 11162,
+        "project": 588,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "release": 280
+      }
+    },
+    {
+      "label": "manual whole field",
+      "pre": {
+        "all": 9852,
+        "project": 0,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "release": 275
+      },
+      "decoded": {
+        "all": 9975,
+        "project": 0,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "release": 280
+      }
+    },
+    {
+      "label": "return to automatic",
+      "pre": {
+        "all": 10895,
+        "project": 540,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "release": 275
+      },
+      "decoded": {
+        "all": 11045,
+        "project": 557,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "release": 280
+      }
+    },
+    {
+      "label": "credential rejected",
+      "pre": {
+        "all": 10895,
+        "project": 540,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "release": 275
+      },
+      "decoded": {
+        "all": 11045,
+        "project": 557,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "release": 280
+      }
+    },
+    {
+      "label": "credential approved",
+      "pre": {
+        "all": 11760,
+        "project": 540,
+        "key": 865,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "release": 275
+      },
+      "decoded": {
+        "all": 11932,
+        "project": 557,
+        "key": 887,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "release": 280
+      }
+    },
+    {
+      "label": "emergency blackout",
+      "pre": {
+        "all": 0,
+        "project": 0,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "release": 0
+      },
+      "decoded": {
+        "all": 0,
+        "project": 0,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "release": 0
+      }
+    },
+    {
+      "label": "resume with masks",
+      "pre": {
+        "all": 10895,
+        "project": 540,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "release": 275
+      },
+      "decoded": {
+        "all": 11045,
+        "project": 557,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "release": 280
+      }
+    },
+    {
+      "label": "20 reveal cycles",
+      "pre": {
+        "all": 10895,
+        "project": 540,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "release": 275
+      },
+      "decoded": {
+        "all": 11045,
+        "project": 557,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "release": 280
+      }
+    },
+    {
+      "label": "missing heartbeat",
+      "pre": {
+        "all": 0,
+        "project": 0,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "release": 0
+      },
+      "decoded": {
+        "all": 0,
+        "project": 0,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "release": 0
+      }
+    },
+    {
+      "label": "navigation",
+      "pre": {
+        "all": 0,
+        "project": 0,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "release": 0
+      },
+      "decoded": {
+        "all": 0,
+        "project": 0,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "release": 0
+      }
+    }
+  ],
+  "remask": [
+    10.600000023841858,
+    6.800000011920929,
+    15.100000023841858,
+    13.099999964237213,
+    7,
+    7.599999964237213,
+    8.600000023841858,
+    7.699999988079071,
+    13.699999988079071,
+    16.100000023841858,
+    15.600000023841858,
+    11.600000023841858,
+    8.899999976158142,
+    14.5,
+    13.100000023841858,
+    15.5,
+    7.900000035762787,
+    6.399999976158142,
+    12,
+    9.399999976158142
+  ]
+}
