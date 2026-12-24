@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>blurrr labelling</title>
+<link rel="stylesheet" href="label.css">
+<body>
+  <header>
+    <h1>Label screens</h1>
+    <p id="progress"></p>
+    <button id="import">Import</button>
+    <button id="export">Export checked screens</button>
+    <input id="file" type="file" accept=".jsonl" hidden>
+  </header>
+  <nav id="list" aria-label="Captured screens"></nav>
+  <main>
+    <div id="fields">
+      <label>App <input id="app" list="apps" autocomplete="off" spellcheck="false"></label>
+      <datalist id="apps"></datalist>
+      <label>Language <input id="lang" maxlength="2" size="2" autocomplete="off" spellcheck="false"></label>
+      <button id="preview" aria-pressed="false">Preview the blur <kbd>Space</kbd></button>
+    </div>
+    <div id="text"></div>
+    <div id="actions">
+      <button id="unlabel">Remove label <kbd>⌫</kbd></button>
+      <button id="cut" title="Take the selected text out of this capture">Cut text out</button>
+      <button id="undo">Undo <kbd>Z</kbd></button>
+      <p id="message" role="status"></p>
+      <button id="copies" hidden></button>
+      <button id="done" class="main"></button>
+    </div>
+    <p id="empty">No screens yet. Open an app with a fake account, click the blurrr capture button in the toolbar, then choose “Capture this screen”.</p>
+  </main>
+  <aside id="panel" aria-label="Labels">
+    <p class="hint">Select private text, then press a letter or click its label.</p>
+    <div id="labels"></div>
+    <details>
+      <summary>What counts as private?</summary>
+      <p><b>Hide:</b> anything that identifies a person or gives access to something. This includes part of a secret, such as the last four card digits or a cut-off token.</p>
+      <p><b>Leave visible:</b> times, ordinary dates, prices, versions, commits, order and ticket numbers, company and product names, cities alone, public links, dots that mask a password, and local addresses such as 127.0.0.1.</p>
+      <p><b>In links and database addresses,</b> label only the secret part. For a cookie, label the whole value.</p>
+    </details>
+    <button id="delete" class="quiet">Delete this capture</button>
+  </aside>
+  <script type="module" src="label.js"></script>
+</body>
+</html>
