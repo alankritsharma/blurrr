@@ -1,0 +1,219 @@
+{
+  "splits": {
+    "train": {
+      "sha256": "abf2c0753ee566283247d4d188069fd8e03b223a3dd673e7829806ff9140f456",
+      "rows": 6000,
+      "duplicate": 3,
+      "labels": {
+        "api_key": 1053,
+        "username": 513,
+        "password": 299,
+        "email": 763,
+        "person": 1265,
+        "link": 41,
+        "ip": 266,
+        "phone": 302,
+        "otp": 56,
+        "finance": 263,
+        "license_plate": 111,
+        "gov_id": 437,
+        "address": 468,
+        "birthdate": 406,
+        "customer_id": 319,
+        "private_key": 23,
+        "bearer": 1
+      },
+      "parts": {
+        "interface": 4200,
+        "documents": 1200,
+        "code": 600
+      },
+      "partLabels": {
+        "interface/api_key": 888,
+        "interface/username": 412,
+        "interface/password": 205,
+        "interface/email": 249,
+        "interface/person": 740,
+        "interface/link": 41,
+        "interface/ip": 150,
+        "interface/phone": 30,
+        "interface/otp": 52,
+        "interface/finance": 24,
+        "documents/person": 512,
+        "documents/license_plate": 111,
+        "documents/gov_id": 437,
+        "documents/address": 468,
+        "documents/phone": 272,
+        "documents/birthdate": 406,
+        "documents/username": 89,
+        "documents/ip": 116,
+        "documents/email": 444,
+        "documents/password": 54,
+        "documents/customer_id": 319,
+        "documents/finance": 239,
+        "documents/otp": 4,
+        "documents/api_key": 10,
+        "code/api_key": 155,
+        "code/email": 70,
+        "code/password": 40,
+        "code/person": 13,
+        "code/private_key": 23,
+        "code/username": 12,
+        "code/bearer": 1
+      },
+      "clean": 2886
+    },
+    "dev": {
+      "sha256": "6f46b0d961cfe532be80287ee3e1455cdeed25755292fc1b2bfb35dbb8ba8209",
+      "rows": 400,
+      "duplicate": 0,
+      "labels": {
+        "email": 49,
+        "phone": 30,
+        "api_key": 73,
+        "person": 98,
+        "otp": 5,
+        "password": 14,
+        "username": 7,
+        "ip": 2,
+        "birthdate": 34,
+        "address": 33,
+        "gov_id": 34,
+        "customer_id": 17,
+        "license_plate": 10,
+        "finance": 2,
+        "bearer": 3
+      },
+      "parts": {
+        "interface": 260,
+        "documents": 90,
+        "code": 50
+      },
+      "partLabels": {
+        "interface/email": 19,
+        "interface/phone": 11,
+        "interface/api_key": 61,
+        "interface/person": 50,
+        "interface/otp": 5,
+        "interface/password": 10,
+        "interface/username": 7,
+        "interface/ip": 2,
+        "documents/person": 47,
+        "documents/birthdate": 34,
+        "documents/address": 33,
+        "documents/gov_id": 34,
+        "documents/customer_id": 17,
+        "documents/email": 22,
+        "documents/license_plate": 10,
+        "documents/phone": 19,
+        "documents/finance": 2,
+        "code/email": 8,
+        "code/bearer": 3,
+        "code/api_key": 12,
+        "code/password": 4,
+        "code/person": 1
+      },
+      "clean": 197
+    },
+    "test": {
+      "sha256": "81a035e9f184010e9fb0a07a4504c74f862a9ddb062ee2548cc37f8374dc035a",
+      "rows": 800,
+      "duplicate": 0,
+      "labels": {
+        "finance": 29,
+        "otp": 27,
+        "api_key": 94,
+        "person": 165,
+        "email": 137,
+        "username": 25,
+        "password": 26,
+        "phone": 69,
+        "ip": 17,
+        "private_key": 7,
+        "customer_id": 76,
+        "gov_id": 58,
+        "address": 70,
+        "birthdate": 36,
+        "license_plate": 6
+      },
+      "parts": {
+        "interface": 520,
+        "documents": 180,
+        "code": 100
+      },
+      "partLabels": {
+        "interface/finance": 8,
+        "interface/otp": 27,
+        "interface/api_key": 69,
+        "interface/person": 93,
+        "interface/email": 66,
+        "interface/username": 23,
+        "interface/password": 17,
+        "interface/phone": 14,
+        "interface/ip": 7,
+        "interface/private_key": 4,
+        "documents/customer_id": 76,
+        "documents/person": 72,
+        "documents/gov_id": 58,
+        "documents/phone": 55,
+        "documents/address": 70,
+        "documents/email": 56,
+        "documents/birthdate": 36,
+        "documents/license_plate": 6,
+        "documents/finance": 21,
+        "documents/username": 1,
+        "documents/ip": 10,
+        "code/password": 9,
+        "code/api_key": 25,
+        "code/email": 15,
+        "code/private_key": 3,
+        "code/username": 1
+      },
+      "clean": 376
+    }
+  },
+  "overlap": {
+    "history-train": {
+      "text": 1,
+      "values": 549,
+      "apps": 0,
+      "screens": 0,
+      "sources": 0
+    },
+    "history-dev": {
+      "text": 0,
+      "values": 57,
+      "apps": 0,
+      "screens": 0,
+      "sources": 0
+    },
+    "train-dev": {
+      "text": 0,
+      "values": 0,
+      "apps": 0,
+      "screens": 0,
+      "sources": 0
+    },
+    "history-test": {
+      "text": 0,
+      "values": 53,
+      "apps": 0,
+      "screens": 0,
+      "sources": 0
+    },
+    "train-test": {
+      "text": 0,
+      "values": 0,
+      "apps": 0,
+      "screens": 0,
+      "sources": 0
+    },
+    "dev-test": {
+      "text": 0,
+      "values": 0,
+      "apps": 0,
+      "screens": 0,
+      "sources": 0
+    }
+  }
+}

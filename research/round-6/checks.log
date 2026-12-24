@@ -1,0 +1,495 @@
+{
+ "splits": {
+  "train": {
+   "sha256": "479015e23e484b94efd3782afb8c889becf632fd24c002e5c21f04dbd3319395",
+   "rows": 10000,
+   "clean": 3800,
+   "langs": {
+    "de": 2927,
+    "en": 7073
+   },
+   "apps": 18,
+   "screens": 185,
+   "medianLength": 119,
+   "p95Length": 220,
+   "labels": {
+    "person": 3769,
+    "password": 1480,
+    "email": 1072,
+    "otp": 960,
+    "phone": 953,
+    "address": 837,
+    "api_key": 774,
+    "username": 709,
+    "finance": 531,
+    "cookie": 478,
+    "link": 369,
+    "bearer": 261,
+    "connection": 233,
+    "birthdate": 151,
+    "gov_id": 55
+   },
+   "credentialSpans": 4555,
+   "v2CandidateMisses": {
+    "phone": 84,
+    "bearer": 27,
+    "api_key": 70,
+    "person": 33,
+    "password": 42,
+    "cookie": 78,
+    "address": 76
+   }
+  },
+  "dev": {
+   "sha256": "40b5fc66bd8798103b9fadc9d5b821569c2ffa110169574ed19be273478c5c1d",
+   "rows": 500,
+   "clean": 190,
+   "langs": {
+    "en": 323,
+    "de": 177
+   },
+   "apps": 4,
+   "screens": 25,
+   "medianLength": 107,
+   "p95Length": 187,
+   "labels": {
+    "person": 179,
+    "address": 53,
+    "otp": 52,
+    "api_key": 44,
+    "username": 39,
+    "email": 38,
+    "phone": 34,
+    "cookie": 25,
+    "connection": 21,
+    "bearer": 19,
+    "password": 17
+   },
+   "credentialSpans": 178,
+   "v2CandidateMisses": {
+    "cookie": 11,
+    "person": 15,
+    "address": 5,
+    "phone": 5
+   }
+  },
+  "test": {
+   "sha256": "aeae8592aa2d2e69f510c45ab54fc34f5cca6271490d6cde09e02be2f46d41f4",
+   "rows": 1000,
+   "clean": 380,
+   "langs": {
+    "en": 725,
+    "de": 275
+   },
+   "apps": 6,
+   "screens": 46,
+   "medianLength": 116,
+   "p95Length": 222,
+   "labels": {
+    "password": 270,
+    "person": 241,
+    "username": 102,
+    "cookie": 76,
+    "email": 71,
+    "otp": 71,
+    "phone": 61,
+    "api_key": 54,
+    "finance": 51,
+    "address": 50,
+    "gov_id": 39,
+    "birthdate": 32,
+    "bearer": 30,
+    "connection": 30,
+    "link": 14
+   },
+   "credentialSpans": 545,
+   "v2CandidateMisses": {
+    "phone": 6,
+    "password": 5,
+    "cookie": 22,
+    "person": 7,
+    "api_key": 1,
+    "address": 1
+   }
+  }
+ },
+ "round2": {
+  "train": {
+   "sha256": "17a2d882d3950020cfa6c3bb8921c9a4c38434450f646c69e73f335556b33cdc",
+   "kinds": {
+    "new-screens": 2055,
+    "cut-off": 935,
+    "popup": 1043,
+    "typing": 542,
+    "glued": 225,
+    "lookalike": 1200
+   },
+   "rows": 6000,
+   "clean": 2112,
+   "langs": {
+    "de": 1384,
+    "en": 4616
+   },
+   "apps": 24,
+   "screens": 287,
+   "medianLength": 100,
+   "p95Length": 231,
+   "labels": {
+    "person": 1848,
+    "ip": 542,
+    "email": 512,
+    "password": 480,
+    "otp": 444,
+    "birthdate": 426,
+    "api_key": 364,
+    "gov_id": 343,
+    "phone": 341,
+    "connection": 301,
+    "link": 296,
+    "customer_id": 267,
+    "username": 252,
+    "address": 224,
+    "license_plate": 217,
+    "finance": 191,
+    "bearer": 181,
+    "cookie": 105,
+    "private_key": 93
+   },
+   "credentialSpans": 2171,
+   "v2CandidateMisses": {
+    "private_key": 69,
+    "ip": 107,
+    "person": 18,
+    "birthdate": 3,
+    "password": 11,
+    "api_key": 29,
+    "phone": 51,
+    "email": 7,
+    "address": 21,
+    "bearer": 7,
+    "cookie": 7
+   },
+   "pairs": 600
+  },
+  "dev": {
+   "sha256": "ceebc610b2a67135f267e1c61860b8a364da2b60cb61b1aa17ec68539128c0ee",
+   "kinds": {
+    "new-screens": 148,
+    "cut-off": 60,
+    "popup": 49,
+    "typing": 41,
+    "glued": 22,
+    "lookalike": 80
+   },
+   "rows": 400,
+   "clean": 140,
+   "langs": {
+    "en": 314,
+    "de": 86
+   },
+   "apps": 4,
+   "screens": 37,
+   "medianLength": 74,
+   "p95Length": 230,
+   "labels": {
+    "person": 102,
+    "otp": 38,
+    "username": 32,
+    "ip": 29,
+    "bearer": 25,
+    "api_key": 24,
+    "customer_id": 20,
+    "link": 19,
+    "gov_id": 19,
+    "phone": 18,
+    "birthdate": 17,
+    "address": 17,
+    "email": 16,
+    "license_plate": 14,
+    "password": 14,
+    "private_key": 12,
+    "cookie": 4,
+    "connection": 1
+   },
+   "credentialSpans": 125,
+   "v2CandidateMisses": {
+    "private_key": 6,
+    "ip": 7,
+    "person": 6,
+    "phone": 4,
+    "cookie": 2,
+    "email": 1,
+    "address": 1
+   },
+   "pairs": 40
+  },
+  "test": {
+   "sha256": "b2b2536265e84ecffab562a7c9754b840b991fbfb9dd45f4ce9f2ae561eb46b7",
+   "kinds": {
+    "new-screens": 254,
+    "popup": 109,
+    "glued": 50,
+    "typing": 77,
+    "cut-off": 110,
+    "lookalike": 200
+   },
+   "rows": 800,
+   "clean": 289,
+   "langs": {
+    "en": 638,
+    "de": 162
+   },
+   "apps": 6,
+   "screens": 72,
+   "medianLength": 85,
+   "p95Length": 239,
+   "labels": {
+    "person": 218,
+    "password": 100,
+    "birthdate": 93,
+    "ip": 72,
+    "gov_id": 72,
+    "otp": 56,
+    "api_key": 38,
+    "phone": 34,
+    "customer_id": 32,
+    "email": 32,
+    "private_key": 31,
+    "license_plate": 26,
+    "username": 25,
+    "address": 22,
+    "link": 20,
+    "bearer": 16,
+    "connection": 16,
+    "finance": 15,
+    "cookie": 6
+   },
+   "credentialSpans": 252,
+   "v2CandidateMisses": {
+    "private_key": 27,
+    "ip": 16,
+    "person": 11,
+    "phone": 3,
+    "birthdate": 1,
+    "api_key": 1,
+    "email": 1,
+    "password": 1,
+    "address": 1,
+    "cookie": 1
+   },
+   "pairs": 100
+  }
+ },
+ "round3": {
+  "train": {
+   "sha256": "abf2c0753ee566283247d4d188069fd8e03b223a3dd673e7829806ff9140f456",
+   "kinds": {
+    "interface": 4200,
+    "documents": 1200,
+    "code": 600
+   },
+   "rows": 6000,
+   "clean": 2886,
+   "langs": {
+    "en": 3881,
+    "de": 2119
+   },
+   "apps": 429,
+   "screens": 1803,
+   "medianLength": 101,
+   "p95Length": 286,
+   "labels": {
+    "person": 1265,
+    "api_key": 1053,
+    "email": 763,
+    "username": 513,
+    "address": 468,
+    "gov_id": 437,
+    "birthdate": 406,
+    "customer_id": 319,
+    "phone": 302,
+    "password": 299,
+    "ip": 266,
+    "finance": 263,
+    "license_plate": 111,
+    "otp": 56,
+    "link": 41,
+    "private_key": 23,
+    "bearer": 1
+   },
+   "credentialSpans": 1450,
+   "v2CandidateMisses": {
+    "password": 10,
+    "api_key": 36,
+    "ip": 46,
+    "phone": 23,
+    "person": 9,
+    "private_key": 19
+   }
+  },
+  "dev": {
+   "sha256": "6f46b0d961cfe532be80287ee3e1455cdeed25755292fc1b2bfb35dbb8ba8209",
+   "kinds": {
+    "interface": 260,
+    "documents": 90,
+    "code": 50
+   },
+   "rows": 400,
+   "clean": 197,
+   "langs": {
+    "de": 134,
+    "en": 266
+   },
+   "apps": 23,
+   "screens": 122,
+   "medianLength": 99,
+   "p95Length": 264,
+   "labels": {
+    "person": 98,
+    "api_key": 73,
+    "email": 49,
+    "birthdate": 34,
+    "gov_id": 34,
+    "address": 33,
+    "phone": 30,
+    "customer_id": 17,
+    "password": 14,
+    "license_plate": 10,
+    "username": 7,
+    "otp": 5,
+    "bearer": 3,
+    "ip": 2,
+    "finance": 2
+   },
+   "credentialSpans": 95,
+   "v2CandidateMisses": {
+    "phone": 1,
+    "person": 6,
+    "ip": 1,
+    "bearer": 1
+   }
+  },
+  "test": {
+   "sha256": "81a035e9f184010e9fb0a07a4504c74f862a9ddb062ee2548cc37f8374dc035a",
+   "kinds": {
+    "interface": 520,
+    "documents": 180,
+    "code": 100
+   },
+   "rows": 800,
+   "clean": 376,
+   "langs": {
+    "en": 553,
+    "de": 247
+   },
+   "apps": 36,
+   "screens": 242,
+   "medianLength": 96,
+   "p95Length": 268,
+   "labels": {
+    "person": 165,
+    "email": 137,
+    "api_key": 94,
+    "customer_id": 76,
+    "address": 70,
+    "phone": 69,
+    "gov_id": 58,
+    "birthdate": 36,
+    "finance": 29,
+    "otp": 27,
+    "password": 26,
+    "username": 25,
+    "ip": 17,
+    "private_key": 7,
+    "license_plate": 6
+   },
+   "credentialSpans": 147,
+   "v2CandidateMisses": {
+    "api_key": 6,
+    "phone": 10,
+    "person": 6,
+    "ip": 6,
+    "private_key": 7
+   }
+  }
+ },
+ "overlapWithEvaluation": {
+  "identicalRows": 0,
+  "sharedPrivateValues": [
+   "212-555-0109",
+   "(415) 555-0107",
+   "(212) 555-0138",
+   "greenwood",
+   "(415) 555-0186",
+   "(415) 555-0149",
+   "+1 415 555 0119",
+   "+1-415-555-0107",
+   "212-555-0144",
+   "212-555-0164",
+   "415-555-0184",
+   "1965-06-28",
+   "(415) 555-0143",
+   "212-555-0104",
+   "212-555-0",
+   "+1-415-555",
+   "(212) 555-0122",
+   "+1-415-555-0177",
+   "(212) 555-0167",
+   "(415) 555-0137"
+  ]
+ },
+ "screens": {
+  "total": 355,
+  "closestAcrossSplits": {
+   "score": 0.4,
+   "cross": true,
+   "pair": [
+    "test: ci-pipeline | en | hard [run ssh agent bash]",
+    "train: terminal | en | hard [cat ssh begin openssh]"
+   ]
+  },
+  "closestWithinSplit": {
+   "score": 0.46153846153846156,
+   "cross": false,
+   "pair": [
+    "test: ci-pipeline | en | hard [run deploy env key]",
+    "test: ci-pipeline | en | clean [run deploy env key]"
+   ]
+  }
+ },
+ "variety": {
+  "v2First10000": {
+   "rows": 10000,
+   "distinctLayoutsPer1000": 729,
+   "contextWordsSeen10Times": 145,
+   "distinctNames": 793,
+   "multiwordPasswords": 0,
+   "multilineRows": 2128
+  },
+  "v3": {
+   "rows": 10000,
+   "distinctLayoutsPer1000": 732,
+   "contextWordsSeen10Times": 1486,
+   "distinctNames": 2594,
+   "multiwordPasswords": 429,
+   "multilineRows": 7386
+  },
+  "v3WithRound2": {
+   "rows": 16000,
+   "distinctLayoutsPer1000": 741,
+   "contextWordsSeen10Times": 1841,
+   "distinctNames": 3551,
+   "multiwordPasswords": 562,
+   "multilineRows": 11161
+  },
+  "v3WithRound3": {
+   "rows": 22000,
+   "distinctLayoutsPer1000": 806,
+   "contextWordsSeen10Times": 2372,
+   "distinctNames": 4317,
+   "multiwordPasswords": 593,
+   "multilineRows": 14705
+  }
+ }
+}
+All checks passed

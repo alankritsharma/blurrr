@@ -1,0 +1,17 @@
+pr 0 false { covered: 19, total: 19 } { covered: 95, total: 95 } 277 28 197 0.07287124475000668
+pr 1 false { covered: 19, total: 19 } { covered: 95, total: 95 } 264 21 197 0.06003049677643723
+pr 1 true { covered: 19, total: 19 } { covered: 95, total: 95 } 278 28 197 0.08309034001230571
+parity 0 2.220446049250313e-16
+orig 0 false { covered: 119, total: 119 } { covered: 315, total: 315 } 588 37 330 0.04812436305990068
+parity 1 2.220446049250313e-16
+orig 1 false { covered: 119, total: 119 } { covered: 315, total: 315 } 555 25 330 0.04344942493408176
+orig 1 true { covered: 119, total: 119 } { covered: 315, total: 315 } 607 38 330 0.0638800368818648
+R5 0 false { covered: 1200, total: 1200 } { covered: 1272, total: 1272 } 1452 221 1320 0.06458851278128387
+R5 1 false { covered: 1200, total: 1200 } { covered: 1272, total: 1272 } 1449 151 1320 0.059820233314209215
+R5 1 true { covered: 1200, total: 1200 } { covered: 1272, total: 1272 } 1455 246 1320 0.08180659144514567
+R4 0 false { covered: 1200, total: 1200 } { covered: 1272, total: 1272 } 1460 81 1320 0.03861257933728162
+R4 1 false { covered: 1200, total: 1200 } { covered: 1272, total: 1272 } 1459 74 1320 0.03873286774643203
+R4 1 true { covered: 1200, total: 1200 } { covered: 1272, total: 1272 } 1460 87 1320 0.08908418065903896
+R3 0 false { covered: 3000, total: 3000 } { covered: 3240, total: 3240 } 3873 93 3400 0.0279965203998688
+R3 1 false { covered: 3000, total: 3000 } { covered: 3240, total: 3240 } 3873 13 3400 0.022697260527929496
+R3 1 true { covered: 3000, total: 3000 } { covered: 3240, total: 3240 } 3873 97 3400 0.0690187242416896

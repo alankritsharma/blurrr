@@ -1,0 +1,17 @@
+import * as prev from '../round5/common.mjs';
+import {added} from './models.mjs';
+import {read} from '../chrome/host.mjs';
+import {readFileSync,statSync} from 'node:fs';
+import {gunzipSync} from 'node:zlib';
+import {rows} from '../vinayak/common.mjs';
+export const root='next/round6/',dir=root+'results/';
+export const all=[...added,'wide',...prev.all.filter(k=>k!=='wide')];
+export const names={...prev.names,control6:'R6 control · R1+2',plus6:'R6 selective · PR5',recall6:'R6 recall · PR5'};
+export const size=id=>added.includes(id)?prev.size('varied+both-int8')+statSync(root+(id==='control6'?'control':'plus')+'.json').size:prev.size(id);
+const jsonl=p=>readFileSync(root+p+'.jsonl','utf8').trim().split('\n').map(JSON.parse);
+export const pr=s=>jsonl('pr/v3/data/'+s+'-round3');
+export const load=split=>split==='dev'?[...prev.load('test'),...rows('dev'),...pr('dev')]:jsonl('data/test');
+export const file=id=>dir+id+'.json.gz';
+export const saved=id=>JSON.parse(gunzipSync(readFileSync(file(id))));
+export const seq=split=>split==='dev'?[]:read(root+'data/test-replay.json').flatMap(p=>[p.clean,p.clean,...Array(p.frames).fill(p.sensitive),p.clean]);
+export const score=prev.score;
