@@ -2,7 +2,7 @@
 
 For people and coding agents. Start here to understand, rebuild or extend the data. For row counts, labeling rules and known limits, read the [data card](data/README.md).
 
-**In one sentence:** an AI model writes realistic screens with empty slots, and code fills the slots with fake values, so every label position is known exactly.
+**In one sentence:** realistic text with empty slots comes from an AI model (rounds one and two) or public sources (round three), and code fills the slots with fake values, so every label position is known exactly.
 
 This folder holds data and a [capture tool](capture/README.md) for testing on real apps. No v3 model has been trained.
 
@@ -46,6 +46,25 @@ show: Order 142542 has shipped.
 ```
 
 In [pairs/](data/screens/round2/pairs/), each group starts with `=== app | language | slot`. `hide:` lines use the value as a secret, and `show:` lines use it as something harmless. Pop-up texts are in [overlays/](data/screens/round2/overlays/), one per line.
+
+## Round three
+
+Rounds one and two came from one AI author. Round three takes its wording from three public sources and adds separate `*-round3.jsonl` files. The code is in [training/generate_round3.py](training/generate_round3.py).
+
+| `part` | Source | What it adds |
+|---|---|---|
+| `interface` | GitLab's English and German interface text | Buttons, labels, errors and help text from a real product. 60% of these rows are clean |
+| `documents` | Gretel's synthetic documents | Forms, letters, records and JSON, in English |
+| `code` | The code-pii sample, built on open-source files | Secrets in code, beside commit hashes, checksums and public keys |
+
+**Only the wording is used.** Every marked private value is replaced by a slot and filled with our own fake value. The sources contain wrong labels, real key formats and real-looking addresses, so keeping their values would break our rules.
+
+1. **Check the files.** The code stops if a download does not match its recorded SHA-256.
+2. **Drop unsafe text.** This covers unknown placeholders, sample keys, GitLab's pages about other companies' AI products, leftover names, unlabeled IDs, and values whose nearby words disagree with their type.
+3. **Split by topic.** Interface text is split by product area, documents by industry and code by language. GitLab messages longer than two words appear in one split only.
+4. **Build rows.** An interface row puts one to seven messages together, mostly from one product area and always from one split. Its field names get values from [gitlab-fields.txt](data/screens/round3/gitlab-fields.txt), where each line reads `value = field names`.
+
+The `origin` field names the source of each row. For code, it gives the repository, file and license.
 
 ## One example
 
@@ -96,22 +115,33 @@ Each screen starts with `=== app | language | difficulty`, followed by its text.
 
 ## Rebuild and check
 
-Run from the repository root. Python 3 and Node are enough, with no packages to install.
+Run from the repository root. Rounds one and two need only Python 3. The check needs only Node.
 
 ```sh
 python3 v3/training/generate_v3.py
 python3 v3/training/generate_round2.py
+python3 v3/training/generate_round3.py
 node v3/check_data.mjs
 ```
 
-Run them in this order, because round two reads round one to avoid repeating it. The last command must end with `All checks passed` and updates `data/stats.json`. The same screens and seed always give the same files.
+Run them in this order, because each round reads the earlier ones to avoid repeating them. The last command must end with `All checks passed` and updates `data/stats.json`. The same inputs and seed always give the same files.
+
+Round three also needs `pyarrow` (listed in `requirements.txt`) and these three files, 29 MB in total. Git ignores `.cache/`.
+
+```sh
+mkdir -p .cache/round3/gitlab .cache/round3/gretel .cache/round3/code-pii
+curl -fL -o .cache/round3/gitlab/gitlab.po https://gitlab.com/gitlab-org/gitlab/-/raw/98b2e6a6e225f0f8a6c0a461618eaf797e1a5032/locale/de/gitlab.po
+curl -fL -o .cache/round3/gretel/train.parquet https://huggingface.co/datasets/gretelai/gretel-pii-masking-en-v1/resolve/e06eb1499ca8d54470f085021cd8e54f9efac7fd/data/train-00000-of-00001.parquet
+curl -fL -o .cache/round3/code-pii/sample.jsonl https://huggingface.co/datasets/josh-hud/code-pii/resolve/80a02b906e5dcc065f2130671a663733338a39d1/sample.jsonl
+```
 
 ## Common changes
 
 - **Add a screen:** add it to a `train-*.txt` file in `data/screens/round2/`, then rebuild and check. This keeps round one stable. The most useful additions cover app types or secret formats that are missing.
 - **Add a value type:** add a `v_name` method to `values_v3.py` and a matching pattern to `shapes` in `check_data.mjs`.
 - **Add a lookalike pair:** add a group with `hide:` and `show:` lines to `pairs/train.txt`.
-- **Change the size or balance:** edit the settings at the top of either generator.
+- **Add a GitLab field:** add its English name to `gitlab-fields.txt`. The build stops if GitLab has no such message.
+- **Change the size or balance:** edit the settings at the top of that round's generator.
 
 ## Rules for agents
 
@@ -119,6 +149,7 @@ Run them in this order, because round two reads round one to avoid repeating it.
 2. Never type a private-looking value into a screen. Use a slot, or it stays unlabeled.
 3. Never use real personal data, real credentials or real vendor key prefixes.
 4. Keep every app type in one split only. Do not copy or paraphrase dev or test screens into training.
-5. Treat round one as frozen. Changing any training screens can slightly change dev and test, because values longer than eight characters are never shared between splits. Compare the `sha256` entries in `stats.json` and report any change.
+5. Treat finished rounds as frozen. Add a new round instead of changing an old one. Changing any training screens can slightly change dev and test, because values longer than eight characters are never shared between splits. Compare the `sha256` entries in `stats.json` and report any change.
 6. If a check fails, look at the row before relaxing the check.
-7. Do not run `v2/training/select_v2.mjs` on this data without changing its output path. It overwrites the published v2 weights.
+7. When adding a public source, check its license, record it in [shared/DATA.md](../shared/DATA.md), and replace its private values with slots.
+8. Do not run `v2/training/select_v2.mjs` on this data without changing its output path. It overwrites the published v2 weights.

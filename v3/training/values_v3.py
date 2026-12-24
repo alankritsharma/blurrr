@@ -430,6 +430,10 @@ class Values:
     def v_fingerprint(self): return self.chars(ALNUM + "+/", 43)
     def v_version4(self): return ".".join(str(self.rng.randint(0, 40)) for _ in range(3)) + f".{self.rng.randint(300, 9999)}"
     def v_uuid(self): return self.v_api_key("uuid")
+    def v_sha256(self): return self.chars("0123456789abcdef", 64)
+    def v_md5(self): return self.chars("0123456789abcdef", 32)
+    def v_ssh_key(self): return "AAAAB3NzaC1yc2EAAAADAQAB" + self.chars(ALNUM + "+/", 90, 150)
+    def v_public_key(self, style=None): return self.v_private_key(style)
     def v_masked(self): return self.pick(["••••••••", "••••••••••••", "********", "●●●●●●", "**********", "∙∙∙∙∙∙∙∙"])
     def v_placeholder(self): return self.pick(["<token>", "YOUR_TOKEN", "${TOKEN}", "$TOKEN", "xxxxxxxx", "<your-token-here>"])
     def v_project(self): return self.pick(PROJECTS) + self.pick(["", "", "-web", "-core", "-2"])
