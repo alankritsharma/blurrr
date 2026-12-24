@@ -13,6 +13,9 @@ Screen text with fictional private values and exact masking intervals, built to 
 | [train, round three](train-round3.jsonl) | 6,000 | 2,886 | 1,803 | 429 | 6,586 |
 | [dev, round three](dev-round3.jsonl) | 400 | 197 | 122 | 23 | 411 |
 | [test, round three](test-round3.jsonl) | 800 | 376 | 242 | 36 | 842 |
+| [train, round four](train-round4.jsonl) | 4,500 | 2,150 | 442 | 66 | 2,350 |
+| [dev, round four](dev-round4.jsonl) | 300 | 150 | 40 | 10 | 150 |
+| [test, round four](test-round4.jsonl) | 800 | 400 | 139 | 21 | 400 |
 
 Round two adds messy browser text, thin and missing secret types, and lookalike pairs. Its `part` and `noise` fields name each addition. Its training split has 2,055 tidy rows from new screens, 1,043 with pop-ups, 935 cut off, 542 half typed, 225 with glued text and 600 lookalike pairs.
 
@@ -23,6 +26,16 @@ Round three takes its wording from public sources instead of an AI author's scre
 | `interface` | 4,200 | 260 | 520 | GitLab's interface, half of it in German |
 | `documents` | 1,200 | 90 | 180 | Gretel's synthetic documents |
 | `code` | 600 | 50 | 100 | Open-source files from the code-pii sample |
+
+Round four fills a gap found in testing: secrets that come before their label, as in "X is the password". A "screen" there is one line of wording or one everyday page.
+
+| Round four `part` | Train | Dev | Test | What it is |
+|---|---:|---:|---:|---|
+| `value-first` | 1,500 | 100 | 250 | A secret, mostly before its label |
+| `role-pair` | 1,700 | 100 | 300 | One value in two rows, once private and once harmless |
+| `everyday` | 1,300 | 100 | 250 | Nothing private, 75% German |
+
+Training passwords whose label comes only after them rise from 7 in 1 layout to 1,471 in 127 layouts.
 
 [Data attribution](../../shared/DATA.md) lists the sources and their licenses.
 
@@ -45,7 +58,7 @@ The [full guide](../HOW_DATA_IS_CREATED.md) explains the format and how to exten
 | Rows with several lines | 2,128 | 7,386 |
 | Distinct layouts per 1,000 rows | 729 | 732 |
 
-With round two, the 16,000 rows contain 1,841 such context words and 3,551 distinct names. With round three, the 22,000 rows contain 2,372 and 4,317, and distinct layouts per 1,000 rows rise from 741 to 806. V2 already recombines a few templates into many layouts, so the main gain is in wording and context.
+With round two, the 16,000 rows contain 1,841 such context words and 3,551 distinct names. With round three, the 22,000 rows contain 2,372 and 4,317, and distinct layouts per 1,000 rows rise from 741 to 806. With round four, the 26,500 rows contain 3,469 such context words and 1,153 passwords with spaces, up from 593. V2 already recombines a few templates into many layouts, so the main gain is in wording and context.
 
 ## Labeling rules
 
@@ -68,6 +81,8 @@ The published [Tiny v2](../../v2/BENCHMARK.md) weights, unchanged and at their o
 | test, round two | 0.7069 | 674/924 | 299/511 | 228/289 |
 | dev, round three | 0.6468 | 348/411 | 145/203 | 139/197 |
 | test, round three | 0.6758 | 712/842 | 311/424 | 276/376 |
+| dev, round four | 0.2193 | 86/150 | 86/150 | 140/150 |
+| test, round four | 0.2636 | 209/400 | 209/400 | 373/400 |
 
 Round three test, by source:
 
@@ -81,7 +96,8 @@ Round three test, by source:
 - On its own UI test, v2 scored 0.9886, hid 2,381 of 2,416 values and flagged 41 of 1,111 clean rows.
 - Resampling screens gives a 95% range of 0.52 to 0.76 for test F1, 0.59 to 0.79 for round two and 0.64 to 0.71 for round three.
 - Across the first two test files, v2 fully hid 245 of 370 passwords, 30 of 127 usernames and 4 of 31 private keys.
-- It got both rows right in 10 of 100 lookalike test pairs. It often flags commit hashes, versions, order numbers and branch names.
+- On the round four test, it hid 136 of 285 passwords that come before their label and 0 of 36 recovery phrases. It flagged 187 of 188 everyday German rows and got both rows right in 4 of 150 pairs.
+- It got both rows right in 10 of 100 lookalike test pairs in round two. It often flags commit hashes, versions, order numbers and branch names.
 - Part of the gap comes from the labeling rules. V2 learned from documents that treat dates and company names as private.
 
 ## Suggested training order
@@ -89,24 +105,26 @@ Round three test, by source:
 1. Train on round one alone and score both test files.
 2. Add round two and score both again.
 3. Add round three and score all three test files. Its many clean rows target v2's false alarms.
-4. If the result drops, leave out one `part` or `noise` type at a time to find the cause. More kinds of variation do not always help.
+4. Add round four and score all four. It targets secrets before their label and false alarms on German text.
+5. If the result drops, leave out one `part` or `noise` type at a time to find the cause. More kinds of variation do not always help.
 
 ## Using it
 
-Rows use the v2 schema: `id`, `lang`, `text` and `spans` with half-open UTF-16 offsets. They add `app` and `screen`. Rounds one and two also have `difficulty`, and round three has `part` and `origin`.
+Rows use the v2 schema: `id`, `lang`, `text` and `spans` with half-open UTF-16 offsets. They add `app` and `screen`. Rounds one and two also have `difficulty`. Round three has `part` and `origin`, and round four has `part` and `pair`.
 
 - Dev and test app types never appear in training. Names, secrets and longer values are not shared between splits. Tune on dev only.
 - Rows from one screen are related. Compute confidence intervals by resampling `screen`, not rows. Test has 46 independent screens.
 - `dataPath` in `shared/benchmarks/metrics.mjs` only recognizes the `v2/` prefix. It needs a `v3/` case before `load("v3/train")` works.
 - `v2/training/select_v2.mjs` overwrites the published v2 weights. Give a new model its own output path.
-- With perfect decisions, v2's tokenizer and span assembly could still fully hide only 96.8% of round-one, 95.6% of round-two and 97.8% of round-three training values. The largest gap is private keys, where 69 of 93 stay partly visible in the first two rounds. IPv6 addresses are another. Other common gaps are `(020)` area codes, trailing `=` in base64, apostrophes in names, `·` inside addresses, and cookies copied outside a `Cookie:` header. More data cannot fix these.
+- With perfect decisions, v2's tokenizer and span assembly could still fully hide only 96.8% of round-one, 95.6% of round-two, 97.8% of round-three and 98.3% of round-four training values. The largest gap is private keys, where 69 of 93 stay partly visible in the first two rounds. IPv6 addresses are another. Other common gaps are `(020)` area codes, trailing `=` in base64, apostrophes in names, `·` inside addresses, and cookies copied outside a `Cookie:` header. More data cannot fix these.
 
 ## Limits
 
-- All screens in rounds one and two came from one AI author, including the held-out ones. Good test results there would show transfer to new app types, not to real screens.
+- All screens in rounds one, two and four came from one AI author, including the held-out ones. Good test results there would show transfer to new app types, not to real screens.
 - Round three uses real interface wording from one product only, GitLab. The code puts messages together at random, so these rows are not real pages. Some German messages are awkward in the original.
 - Round three documents and code are English only. The documents were machine-written by Gretel. Only 15 of 180 test documents are clean, so their false alarm count is a rough guide.
 - Unlabeled names in the documents and code were removed with word lists and patterns, then sampled by eye. A few may remain.
+- Round four was written after seeing which layout failed in the Round 6 test, so that test is no longer an unseen check for models trained on it. Its wording was not copied. A new test written by people is still needed.
 - No round measures real screens. A test set captured from real apps with fake accounts is still needed. The [capture tool](../capture/README.md) is ready for that.
 - About 29% of training rows are German (29% in round one, 23% in round two, 35% in round three). V2 used 50%.
 - In rounds one and two, private keys appear on only 5 training screens, licence plates on 7 and customer numbers on 9.

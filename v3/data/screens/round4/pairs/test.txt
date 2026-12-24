@@ -1,0 +1,204 @@
+=== allotment | en | password:plain
+hide: {{value}} is the password on the shed laptop
+hide: {{value}}\nshed laptop, password as of {{~date}}
+hide: Someone asked again: {{value}} is the committee password
+hide: {{value}} opens the watering schedule, that's the password we agreed
+hide: Try {{value}}. If the password fails, ring the secretary.
+show: {{value}} is the variety on the seed packet
+show: {{value}}\nseed packet, sown {{~date}}
+show: Someone asked again: {{value}} is the fertiliser brand
+show: {{value}} opens in early summer, that's the variety we agreed
+show: Try {{value}}. If the slugs return, ring the secretary.
+with: Plot {{~num}}
+with: Committee meets {{~date}}
+with: Water off at {{~time}}
+
+=== ferry-line | en | password:phrase
+hide: {{value}} is the crew wifi password
+hide: {{value}}\ncrew wifi, password changes at the next port
+hide: Bridge to deck: {{value}} is the password for the log
+hide: The log opens with {{value}}, and the password is case sensitive
+hide: {{value}} remains the password until we dock at {{~time}}
+show: {{value}} is the name of the evening show
+show: {{value}}\nevening show, starts after the next port
+show: Bridge to deck: {{value}} is the theme for the party
+show: The show opens with {{value}}, and the band is very loud
+show: {{value}} remains the working name until we dock at {{~time}}
+with: Deck {{~digit}}
+with: Departure {{~time}}
+with: Sea state calm
+
+=== quiz-league | en | password:plain
+hide: {{value}} is the password for round {{~digit}}
+hide: Quizmaster only: {{value}} is the answer sheet password
+hide: {{value}}, says the host, and that is indeed the password
+hide: {{value}}\nanswer sheet password
+show: {{value}} is the answer to round {{~digit}}
+show: Quizmaster only: {{value}} is the tie-break team
+show: {{value}}, says the host, and that is indeed the answer
+show: {{value}}\nteam in second place
+with: Round {{~digit}}
+with: Scores after {{~num}} questions
+with: Next match {{~date}}
+
+=== repair-cafe | en | password:phrase
+hide: {{value}} is the password the customer left for the laptop
+hide: {{value}}\nlaptop password, on the collection slip
+hide: Needed {{value}} to log in, it's the customer's password
+hide: {{value}} did not work as the password, trying it with a capital letter
+show: {{value}} is the sticker the customer left on the laptop
+show: {{value}}\nlaptop sticker, on the collection slip
+show: Needed {{value}} to finish, it's the name of the glue
+show: {{value}} did not work as a slogan, trying it with a capital letter
+with: Job {{~num}}
+with: Collected {{~date}}
+with: Parts {{~price}}
+
+=== planetarium | en | password:plain
+hide: {{value}} is the projector password
+hide: {{value}}   projector password   dome {{~digit}}
+hide: Before the show, unlock the desk with {{value}} (password, all consoles)
+hide: {{value}}\nConsole password
+show: {{value}} is the star show for schools
+show: {{value}}   star show   dome {{~digit}}
+show: Before the show, dim the lights for {{value}} (trailer, all domes)
+show: {{value}}\nConsole nickname
+with: Dome {{~digit}}
+with: Show at {{~time}}
+with: Seats left: {{~num}}
+
+=== puppet-theatre | en | password:word
+hide: {{value}} is the password for the lighting desk
+hide: {{value}} is the word that unlocks the lighting desk, so it's a password
+hide: {{value}}\nlighting desk password
+show: {{value}} is the dragon in the second play
+show: {{value}} is the word the audience shouts, it's not a password
+show: {{value}}\nlighting colour, scene {{~digit}}
+with: Scene {{~digit}}
+with: Curtain {{~time}}
+
+=== allotment | de | password:plain
+hide: {{value}} ist das Passwort am Laptop im Schuppen
+hide: {{value}}\nLaptop im Schuppen, Passwort seit dem {{~date}}
+hide: Weil wieder jemand fragt: {{value}} ist das Passwort des Vorstands
+hide: {{value}} öffnet den Gießplan, dieses Passwort hatten wir vereinbart
+hide: Versuch es mit {{value}}. Wenn das Passwort nicht geht, ruf im Büro an.
+show: {{value}} ist die Sorte auf der Samentüte
+show: {{value}}\nSamentüte, ausgesät am {{~date}}
+show: Weil wieder jemand fragt: {{value}} ist die Marke vom Dünger
+show: {{value}} blüht im Frühsommer, diese Sorte hatten wir vereinbart
+show: Versuch es mit {{value}}. Wenn die Schnecken bleiben, ruf im Büro an.
+with: Parzelle {{~num}}
+with: Vorstandssitzung am {{~date}}
+with: Wasser aus um {{~time}} Uhr
+
+=== ferry-line | de | password:phrase
+hide: {{value}} ist das WLAN-Passwort der Besatzung
+hide: {{value}}\nWLAN der Besatzung, neues Passwort im nächsten Hafen
+hide: Brücke an Deck: {{value}} ist das Kennwort fürs Logbuch
+hide: Das Logbuch geht mit {{value}} auf, beim Passwort zählt Groß- und Kleinschreibung
+hide: {{value}} bleibt das Passwort, bis wir um {{~time}} Uhr anlegen
+show: {{value}} ist der Name der Abendshow
+show: {{value}}\nAbendshow, Beginn nach dem nächsten Hafen
+show: Brücke an Deck: {{value}} ist das Motto der Feier
+show: Der Abend geht mit {{value}} los, die Kapelle spielt sehr laut
+show: {{value}} bleibt der Arbeitstitel, bis wir um {{~time}} Uhr anlegen
+with: Deck {{~digit}}
+with: Abfahrt {{~time}} Uhr
+with: Ruhige See
+
+=== climbing-hall | de | password:plain
+hide: {{value}} ist das Kassenpasswort
+hide: {{value}}   Kennwort Kasse   Halle {{~digit}}
+hide: Vor Schichtbeginn die Kasse mit {{value}} entsperren (Kennwort, alle Geräte)
+hide: {{value}}\nKennwort der Kasse
+hide: {{value}} hat gestern noch als Passwort funktioniert
+show: {{value}} ist die neue rote Route
+show: {{value}}   Route rot   Halle {{~digit}}
+show: Vor Schichtbeginn die Matten bei {{value}} prüfen (Route, linke Wand)
+show: {{value}}\nName der Kletterroute
+show: {{value}} hat gestern noch als Aufwärmroute gereicht
+with: Halle {{~digit}}
+with: Öffnung um {{~time}} Uhr
+with: Belegung {{~percent}}
+
+=== quiz-league | de | password:phrase
+hide: {{value}} ist das Passwort für Runde {{~digit}}
+hide: Nur für die Spielleitung: {{value}} ist das Passwort zum Lösungsblatt
+hide: {{value}}, sagt die Moderatorin, und das ist tatsächlich das Passwort
+hide: {{value}}\nPasswort zum Lösungsblatt
+show: {{value}} ist die Antwort auf Frage {{~digit}}
+show: Nur für die Spielleitung: {{value}} ist die Mannschaft im Stechen
+show: {{value}}, sagt die Moderatorin, und das ist tatsächlich die Antwort
+show: {{value}}\nMannschaft auf Platz zwei
+with: Runde {{~digit}}
+with: Stand nach {{~num}} Fragen
+with: Nächstes Spiel am {{~date}}
+
+=== repair-cafe | de | password:word
+hide: {{value}} hat die Kundin als Passwort für den Rechner angegeben
+hide: {{value}}\nPasswort des Rechners, steht auf dem Abholschein
+hide: {{value}} klappt nicht als Passwort, vielleicht mit großem Anfangsbuchstaben
+show: {{value}} hat die Kundin auf den Rechner geklebt
+show: {{value}}\nFarbe des Rechners, steht auf dem Abholschein
+show: {{value}} klappt nicht als Werbespruch, vielleicht mit Ausrufezeichen
+with: Auftrag {{~num}}
+with: Abgeholt am {{~date}}
+with: Teile {{~price}}
+
+=== planetarium | en | otp:six
+hide: {{value}} is the code that unlocks the dome door
+hide: {{value}}\nVisitor sign-in code, valid {{~num}} minutes
+hide: Your phone shows {{value}}? Then that's the login code
+show: {{value}} is the catalogue number of that star
+show: {{value}}\nLight years, give or take {{~num}}
+show: Your ticket shows {{value}}? Then that's the group number
+with: Dome {{~digit}}
+with: Show at {{~time}}
+
+=== climbing-hall | de | otp:four
+hide: {{value}} ist die PIN für das Spindschloss
+hide: {{value}}\nPIN für den Personaleingang
+hide: Erst {{value}}, dann Stern, so schaltet man den Alarm mit der PIN aus
+show: {{value}} Griffe stecken in der neuen Wand
+show: {{value}}\nBesucher seit Saisonbeginn
+show: Erst {{value}} Punkte sammeln, dann gibt es ein Freigetränk
+with: Halle {{~digit}}
+with: Öffnung um {{~time}} Uhr
+
+=== seismology-lab | en | api_key:hex40
+hide: {{value}} is the upload token for the sensor feed
+hide: {{value}}\nAPI key for the sensor feed
+hide: Revoke {{value}}, that API key was in a screenshot
+show: {{value}} is the checksum for the sensor feed
+show: {{value}}\nCommit deployed to the sensor feed
+show: Revert {{value}}, that commit was in a hurry
+with: Station {{~num}}
+with: Feed {{~version}}
+with: Uptime {{~percent}}
+
+=== seismology-lab | en | api_key:uuid
+hide: {{value}} serves as the client secret for station {{~num}}
+hide: {{value}}\nClient secret
+show: {{value}} serves as the event ID for station {{~num}}
+show: {{value}}\nEvent ID
+with: Feed {{~version}}
+with: Uptime {{~percent}}
+
+=== coin-vault | en | password:words
+hide: {{value}}\nTogether these words are the only way back into your vault.
+hide: Vault seed\n{{value}}
+hide: Lost the phone, but {{value}} got my coins back
+show: {{value}}\nTogether these words make a silly story for the kids.
+show: Icons in this set\n{{value}}
+show: Lost the list, but {{value}} were on it for the craft table
+with: Vault {{~version}}
+with: Next
+
+=== coin-vault | de | password:words
+hide: {{value}}\nNur mit diesen Wörtern kommst du wieder an deinen Tresor.
+hide: Sicherungsphrase für den Tresor\n{{value}}
+show: {{value}}\nAus diesen Wörtern bauen die Kinder eine lustige Geschichte.
+show: Symbole in diesem Paket\n{{value}}
+with: Tresor {{~version}}
+with: Weiter

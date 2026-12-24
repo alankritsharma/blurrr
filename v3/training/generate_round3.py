@@ -15,7 +15,7 @@ import re
 
 import pyarrow.parquet as parquet
 
-from generate_v3 import ROOT, SLOT, fill, layout, write
+from generate_v3 import EVALUATION, ROOT, SLOT, fill, layout, write
 from values_v3 import SPLITS, Values
 
 SEED = 2614
@@ -25,9 +25,6 @@ SOURCES = {
     "gretel/train.parquet": "93169003eaa23d0499dbbe26794514216af22bc1bbee71b7b1e1f23edca5ce79",
     "code-pii/sample.jsonl": "3238e3532a3156c3b8a2c596fab3184aa6959efb6880e76df753fc724157500a",
 }
-# Rows here must not appear in our data, because models are scored on them.
-EVALUATION = ("v1/data/test", "v2/data/test", "v2/data/dev", "v2/data/nemotron-fresh", "v2/data/documents-dev", "shared/data/nemotron",
-              "shared/data/screenleak")
 # Rows from interface text, documents and code.
 SIZES = {"train": (4200, 1200, 600), "dev": (260, 90, 50), "test": (520, 180, 100)}
 # The largest share of rows that may contain each common type. "plain" rows contain no slot at all.

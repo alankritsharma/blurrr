@@ -1,0 +1,386 @@
+=== garden-blog | de | clean
+Tomaten im Hochbeet
+Die Erde sollte locker sein und viel Kompost enthalten.
+Gießen Sie morgens, damit die Blätter bis zum Abend trocknen.
+Nach etwa {{~num}} Tagen zeigen sich die ersten Blüten.
+Ein Regendach schützt die Pflanzen vor Braunfäule.
+Ernte ab {{~date}}, je nach Lage und Sorte.
+Tipp: Basilikum daneben hält Schädlinge fern.
+
+=== recipe-site | de | clean
+Kartoffelsuppe mit Lauch
+Für {{~digit}} Personen · Zubereitung {{~num}} Minuten
+Zwiebeln und Speck in Butter anschwitzen, dann die Brühe angießen.
+Die Suppe bei kleiner Hitze köcheln lassen und mit Muskat würzen.
+Dazu passt kräftiges Bauernbrot mit Schnittlauch.
+{{~num}} Bewertungen, im Schnitt {{~digit}} Sterne
+
+=== recipe-site | de | clean
+Backtipps für Anfänger
+Der Teig braucht Ruhe, Wärme und etwas Geduld.
+Heizen Sie den Ofen auf {{~num}} Grad vor.
+Eine Schüssel Wasser im Ofen macht die Kruste knusprig.
+Reste lassen sich zu Semmelknödeln verarbeiten.
+Im Gefrierfach hält sich das Brot bis zu {{~digit}} Monate.
+
+=== museum-guide | de | clean
+Sonderausstellung: Glas und Licht
+Geöffnet täglich ab {{~time}} Uhr, Montag geschlossen
+Eintritt {{~price}}, für Kinder frei
+Im Erdgeschoss sehen Sie Werkzeuge aus einer alten Glashütte.
+Die Führung dauert eine Stunde und beginnt an der Kasse.
+Taschen und Schirme bitte an der Garderobe abgeben.
+Fotografieren ist ohne Blitz erlaubt.
+
+=== rail-news | de | clean
+Bauarbeiten auf der Strecke
+Zwischen {{~city}} und {{~city}} fahren bis {{~date}} Busse statt Züge.
+Die Fahrzeit verlängert sich um {{~num}} Minuten.
+Fahrräder können im Ersatzverkehr leider nicht mitgenommen werden.
+Bitte beachten Sie die Aushänge am Bahnsteig.
+Zug {{~num}} fällt aus. Grund dafür ist eine Störung am Stellwerk.
+Wir bitten um Verständnis.
+
+=== forecast-page | de | clean
+Aussichten für das Wochenende
+Am Vormittag Nebel in den Tälern, später Sonnenschein.
+Höchstwerte um {{~num}} Grad, schwacher Wind aus Südwest.
+In der Nacht sind örtlich Gewitter möglich.
+Die Pollenbelastung durch Gräser bleibt mäßig.
+Stand {{~time}} Uhr
+
+=== sports-page | de | clean
+Spielbericht
+Nach der Pause drehte die Heimmannschaft das Spiel.
+Der Ausgleich fiel in der {{~num}}. Minute nach einer Ecke.
+Vor {{~big}} Zuschauern parierte der Torwart einen Elfmeter.
+Die Tabelle führt weiterhin die Mannschaft aus {{~city}} an.
+Das Rückspiel findet am {{~date}} statt.
+Der Trainer sprach von einer starken Leistung der Abwehr.
+
+=== school-page | de | clean
+Projektwoche der Mittelstufe
+Alle Klassen treffen sich um {{~time}} Uhr in der Aula.
+Mitzubringen sind Schere, Kleber und alte Zeitungen.
+Die Mensa bietet an diesem Tag nur ein kaltes Buffet an.
+Die Ergebnisse werden beim Sommerfest am {{~date}} gezeigt.
+Bei Regen entfällt der Ausflug in den Wald.
+
+=== school-page | de | clean
+Hinweise zum Schülerausweis
+Den Antrag gibt es im Sekretariat oder als Download.
+Die Bearbeitung dauert ungefähr {{~digit}} Wochen.
+Die Gebühr beträgt {{~price}} und wird bar bezahlt.
+Ein verlorener Ausweis muss sofort gemeldet werden.
+Das Passwort für das Schulnetz steht nicht auf dem Ausweis.
+
+=== furniture-manual | de | clean
+Aufbauanleitung Regal
+Legen Sie alle Bretter auf eine weiche Unterlage.
+Stecken Sie die Dübel in die Bohrungen der Seitenwand.
+Ziehen Sie die Schrauben erst am Ende fest an.
+Befestigen Sie das Regal mit dem Winkel an der Wand.
+Maximale Belastung je Boden: {{~num}} kg
+Artikel {{~ticket}}, Ausgabe {{~month_year}}
+
+=== appliance-manual | de | clean
+Waschmaschine: Störung beheben
+Die Anzeige blinkt, wenn der Zulauf verstopft ist.
+Schließen Sie den Wasserhahn und reinigen Sie das Sieb.
+Drücken Sie danach die Starttaste {{~digit}} Sekunden lang.
+Der Fehlercode E{{~num}} weist auf die Pumpe hin.
+Hilft das nicht, wenden Sie sich an den Kundendienst.
+Gerätestand {{~version}}
+
+=== dog-school | de | clean
+Welpenkurs im Frühling
+Die Gruppe trifft sich auf der Wiese hinter dem Sportplatz.
+Bitte bringen Sie Leine, Decke und kleine Leckerlis mit.
+Der Kurs umfasst {{~num}} Stunden und kostet {{~price}}.
+Läufige Hündinnen können leider nicht teilnehmen.
+Beginn ist am {{~date}} um {{~time}} Uhr.
+
+=== cycling-club | de | clean
+Radtour am Fluss
+Die Strecke ist {{~num}} Kilometer lang und fast eben.
+Start ist der Marktplatz in {{~city}}.
+Unterwegs gibt es zwei Rastplätze und eine kleine Fähre.
+Helm und Ersatzschlauch gehören in jedes Gepäck.
+Die Rückfahrt erfolgt mit der Regionalbahn.
+Anmeldeschluss: {{~date}}
+
+=== cinema-page | de | clean
+Programm der Woche
+Der Dokumentarfilm läuft im kleinen Saal um {{~time}} Uhr.
+Spieldauer {{~num}} Minuten, frei ab zwölf Jahren
+Karten kosten {{~price}}, am Kinotag die Hälfte.
+Popcorn und Getränke gibt es an der Theke im Foyer.
+Nach der Vorstellung folgt ein Gespräch mit dem Publikum.
+
+=== council-news | de | clean
+Aus dem Gemeinderat
+Der Haushalt sieht {{~price}} für neue Spielplätze vor.
+Die Mehrheit stimmte für den Umbau der Bücherei.
+Der Antrag zur Beleuchtung wurde auf {{~date}} vertagt.
+Bürger können die Pläne im Rathaus einsehen.
+Die nächste Sitzung beginnt um {{~time}} Uhr.
+Vorlage {{~ticket}}
+
+=== roadworks | de | clean
+Sperrung der Brücke
+Die Umleitung führt über die Bundesstraße nach {{~city}}.
+Fußgänger und Radfahrer benutzen bitte den Steg.
+Grund sind Risse in der Fahrbahn und ein defektes Geländer.
+Die Arbeiten dauern voraussichtlich bis {{~date}}.
+Die Kosten liegen bei {{~price}}.
+
+=== energy-blog | de | clean
+Strom sparen im Haushalt
+Ein alter Kühlschrank verbraucht oft doppelt so viel wie ein neuer.
+Steckerleisten mit Schalter senken den Verbrauch im Leerlauf.
+Beim Kochen spart ein Deckel bis zu {{~percent}} der Energie.
+Eine Solaranlage auf dem Balkon liefert an sonnigen Tagen genug für den Laptop.
+Der Zähler zeigt aktuell {{~big}} Einheiten.
+Quelle: Verbraucherumfrage {{~month_year}}
+
+=== street-party | de | clean
+Straßenfest am Samstag
+Aufbau der Stände ab {{~time}} Uhr
+Es gibt Waffeln, Limonade und eine Tombola für die Kinder.
+Die Kapelle spielt auf der Bühne neben dem Brunnen.
+Parkplätze sind knapp, bitte kommen Sie mit dem Fahrrad.
+Der Erlös geht an den Förderverein der Bücherei.
+Verloren gegangene Jacken liegen am Infostand.
+
+=== job-board | de | clean
+Mechatroniker gesucht
+Standort {{~city}}, Vollzeit, ab sofort
+Zu Ihren Aufgaben gehören Wartung und Reparatur der Anlagen.
+Wir bieten {{~num}} Tage Urlaub, Weiterbildung und ein Jobticket.
+Voraussetzung ist eine abgeschlossene Berufsausbildung.
+Stellennummer {{~ticket}}
+Bewerbungsschluss: {{~date}}
+
+=== driving-school | de | clean
+Theorieunterricht
+Thema heute: Vorfahrt, Überholen und Abstand
+Der Bremsweg wächst mit dem Quadrat der Geschwindigkeit.
+Bei Nässe gilt auf diesem Abschnitt Tempo {{~num}}.
+Die Prüfung besteht aus {{~num}} Fragen.
+Bitte den Sehtest bis {{~date}} einreichen.
+
+=== zoo-page | de | clean
+Neues aus dem Tierpark
+Die Pinguine werden täglich um {{~time}} Uhr gefüttert.
+Im Affenhaus gibt es Nachwuchs, bitte leise sein.
+Der Streichelzoo bleibt wegen Glätte geschlossen.
+Eine Tageskarte kostet {{~price}}.
+Hunde müssen draußen bleiben, am Eingang gibt es Wassernäpfe.
+Das Jungtier wiegt inzwischen {{~num}} Kilo.
+
+=== flea-market | de | clean
+Flohmarkt in der Turnhalle
+Angeboten werden Spielzeug, Bücher und Kinderkleidung.
+Die Standgebühr beträgt {{~price}} oder einen Kuchen.
+Einlass für Schwangere bereits um {{~time}} Uhr
+Tische sind vorhanden, Decken bitte selbst mitbringen.
+Nicht verkaufte Ware nimmt das Sozialkaufhaus gern an.
+
+=== product-reviews | de | clean
+Bewertung: Wasserkocher aus Edelstahl
+Der Deckel klemmt manchmal, sonst ein solides Gerät.
+Nach {{~digit}} Monaten kam etwas Kalk an den Boden.
+Der Versand war schnell und die Verpackung ohne Plastik.
+{{~num}} Kunden fanden diese Bewertung hilfreich.
+Preis bei Kauf: {{~price}}
+Klare Empfehlung für kleine Küchen.
+
+=== help-center | de | clean
+Passwort vergessen?
+Klicken Sie auf der Anmeldeseite auf „Passwort zurücksetzen“.
+Sie erhalten eine Nachricht mit einem Link, der {{~num}} Minuten gilt.
+Ein gutes Passwort ist lang und kommt in keinem Wörterbuch vor.
+Geben Sie Ihre PIN niemals am Telefon weiter.
+Unsere Mitarbeiter fragen nie nach einem Kennwort.
+Zuletzt aktualisiert am {{~date}}
+
+=== help-center | de | clean
+Drucker einrichten
+Schalten Sie das Gerät ein und warten Sie auf das grüne Licht.
+Wählen Sie im Menü den Eintrag „Netzwerk“.
+Der Schlüssel für das Funknetz steht auf der Unterseite des Routers.
+Treiber für Version {{~version}} finden Sie unter Downloads.
+Ein Neustart behebt die meisten Fehler.
+Vorgang {{~ticket}} wurde geschlossen.
+
+=== stargazing | de | clean
+Der Himmel im Herbst
+Der Mars steht am Abend tief im Osten.
+Mit einem Fernglas erkennt man die Monde des Jupiter.
+Die Sternschnuppen erreichen ihr Maximum am {{~date}}.
+Suchen Sie einen dunklen Ort fern der Stadt.
+Das Licht des Nebels war {{~big}} Jahre unterwegs.
+
+=== hiking-page | de | clean
+Rundweg zum Gipfel
+Gehzeit {{~duration}}, Höhenunterschied {{~big}} Meter
+Der Pfad beginnt am Parkplatz neben der Kapelle.
+Trittsicherheit und feste Schuhe sind nötig.
+Die Hütte hat bis {{~date}} geöffnet.
+Bei Schnee ist der obere Abschnitt gesperrt.
+Wegweiser {{~num}} zeigt zum Wasserfall.
+
+=== choir-page | de | clean
+Probenplan
+Die Männerstimmen proben im Saal, die Frauenstimmen im Keller.
+Bitte die Noten für das Weihnachtslied mitbringen.
+Das Konzert in der Kirche beginnt um {{~time}} Uhr.
+Der Flügel wurde gestimmt, die Rechnung liegt bei {{~price}}.
+Nächste Probe: {{~date}}
+
+=== survey-page | de | clean
+Umfrage zur Kantine
+Wie zufrieden sind Sie mit Auswahl, Preis und Geschmack?
+{{~percent}} der Befragten wünschen sich mehr Gemüse.
+Die Teilnahme ist freiwillig und dauert {{~digit}} Minuten.
+Die Antworten werden ohne Namen gespeichert.
+Frage {{~digit}} von {{~num}}
+
+=== forum | de | clean
+Welches Holz für den Gartentisch?
+Lärche hält draußen länger als Fichte, braucht aber Öl.
+Ich habe meinen Tisch vor {{~digit}} Jahren gebaut und er steht noch.
+Schrauben aus Edelstahl nehmen, sonst gibt es Flecken.
+Im Baumarkt lag der Preis zuletzt bei {{~price}} pro Meter.
+{{~num}} Antworten · letzter Beitrag {{~time}} Uhr
+
+=== swim-hall | de | clean
+Hallenbad: Änderungen im Winter
+Das Nichtschwimmerbecken bleibt am {{~date}} geschlossen.
+Die Wassertemperatur beträgt {{~num}} Grad.
+Schränke lassen sich mit einer Münze verschließen.
+Badekappen sind im Sportbecken Pflicht.
+Letzter Einlass um {{~time}} Uhr
+
+=== news-page | de | clean
+Wirtschaft in Kürze
+{{~company}} baut ein Werk in {{~city}}.
+Der Umsatz stieg im letzten Quartal um {{~percent}}.
+Die Gewerkschaft fordert höhere Löhne und kürzere Schichten.
+Analysten rechnen mit einer Erholung der Nachfrage.
+Die Aktie schloss bei {{~price}}.
+Der Vorstand äußert sich am {{~date}} zur Strategie.
+
+=== news-page | de | clean
+Wissenschaft
+Forscher entdecken eine neue Käferart im Moor.
+Die Studie umfasst Proben aus {{~num}} Jahren.
+Das Weibchen legt seine Eier unter die Rinde von Birken.
+Der Fund stammt aus der Nähe von {{~city}}.
+Die Messgeräte liefen {{~big}} Stunden ohne Pause.
+
+=== order-history | de | clean
+Ihre Bestellung {{~ticket}}
+Status: Paket wurde an den Zusteller übergeben
+{{~digit}} Artikel · Summe {{~price}}
+Lieferung voraussichtlich am {{~date}}
+Rücksendung innerhalb von {{~num}} Tagen möglich
+Rechnung herunterladen
+Zahlungsart ändern
+
+=== release-notes | de | clean
+Neuerungen in Version {{~version}}
+Die Suche zeigt jetzt Treffer aus allen Ordnern.
+Der Fehler beim Export großer Tabellen ist behoben.
+Das Anmeldefenster merkt sich die Sprache.
+Der Zugriffsschlüssel lässt sich in den Einstellungen erneuern.
+Größe des Pakets: {{~size}}
+Build {{~build}}
+
+=== library-page | de | clean
+Neu in der Bücherei
+Der Krimi der Saison steht im Regal für Neuheiten.
+Die Leihfrist beträgt {{~digit}} Wochen, eine Verlängerung ist möglich.
+Mahngebühren: {{~price}} pro Woche und Medium
+Der Lesekreis bespricht am {{~date}} einen Roman aus Island.
+Das Kopiergerät im Flur ist außer Betrieb.
+Signatur {{~id}}
+
+=== first-aid | de | clean
+Erste Hilfe bei Verbrennungen
+Kühlen Sie die Stelle {{~num}} Minuten mit lauwarmem Wasser.
+Entfernen Sie Ringe, bevor der Finger anschwillt.
+Verwenden Sie weder Mehl noch Butter.
+Decken Sie die Wunde locker mit einem Tuch ab.
+Bei großen Blasen gehört die Verletzung in ärztliche Behandlung.
+
+=== parents-chat | de | clean
+Wer kann am {{~date}} Kuchen mitbringen?
+Ich mache Muffins, die gehen immer weg
+Turnbeutel bitte beschriften, es liegen wieder {{~digit}} im Flur
+Der Bus fährt morgen schon um {{~time}} Uhr
+Läuse in der Gruppe, bitte alle Mützen waschen
+Danke für die Fotos vom Laternenumzug!
+
+=== travel-blog | en | clean
+Three days on the coast
+We left {{~city}} at {{~time}} and drove along the cliffs.
+The Lighthouse Cafe serves soup for {{~price}}.
+Low Tide is the best moment to visit the caves.
+Pack a raincoat even if the forecast looks fine.
+The ferry back takes about {{~duration}}.
+
+=== help-center | en | clean
+How to reset your password
+Choose Forgot Password on the sign-in page.
+The link in the message works for {{~num}} minutes.
+A strong password is long and not found in any dictionary.
+We will never ask for your PIN or one-time code by phone.
+Last updated {{~date}}
+
+=== cooking-forum | en | clean
+Why did my bread not rise?
+Old yeast is the usual reason, so check the date on the packet.
+I leave mine for {{~num}} minutes near the oven.
+Strong White Flour gives a better crust than plain flour.
+{{~num}} replies, last one at {{~time}}
+
+=== city-news | en | clean
+Bridge Street to close for repairs
+Work starts on {{~date}} and should take {{~num}} weeks.
+Buses will stop outside the Town Hall instead.
+Councillors set aside {{~price}} for the project.
+Shops stay open and deliveries can use the rear entrance.
+Reference {{~ticket}}
+
+=== product-page | en | clean
+Oak Desk with Two Drawers
+In stock, delivery by {{~date}}
+{{~price}} including tax
+Rated {{~digit}} out of 5 by {{~num}} customers
+Wipe with a damp cloth and avoid direct sunlight.
+Item {{~id}}
+Returns are free for {{~num}} days.
+
+=== science-page | en | clean
+What the probe found
+The lander sent {{~size}} of images before the battery failed.
+Dust storms covered the solar panels for {{~num}} days.
+Rock samples contain more iron than expected.
+Mission Control plans another attempt in {{~month_year}}.
+
+=== release-notes | en | clean
+What's new in {{~version}}
+Search now covers archived folders.
+Fixed a crash when a session expired during upload.
+API keys can be renamed from the Settings page.
+Package size {{~size}}, build {{~build}}
+Thanks to everyone who reported issues.
+
+=== events-page | en | clean
+Autumn Lecture Series
+Doors open at {{~time}}, seats are not numbered.
+Tonight: Bees, Honey and the History of Wax
+Tickets {{~price}} at the door
+The recording will be online from {{~date}}.
+Tea and cake are served in the Garden Room.

@@ -1,0 +1,60 @@
+=== escape-room | en | password:plain
+hide: {{value}} is the staff password for the hint screen
+hide: {{value}}\nHint screen password
+hide: Once the clock stops, {{value}} is the password that resets the room
+show: {{value}} is the name of the pirate room
+show: {{value}}\nHint card on the wall
+show: Once the clock stops, {{value}} is the riddle that ends the game
+with: Room {{~num}}
+with: Next group {{~time}}
+
+=== swim-school | en | password:phrase
+hide: {{value}} is what parents need as the gallery password
+hide: {{value}} (gallery password, spring course)
+hide: Photos are up. {{value}} is the password, spaces included.
+show: {{value}} is what parents shout as the team cheer
+show: {{value}} (gallery title, spring course)
+show: Photos are up. {{value}} is the caption, spaces included.
+with: Lane {{~num}}
+with: Course starts {{~date}}
+
+=== tool-library | de | password:plain
+hide: {{value}} ist das Kennwort für den Ausleihcomputer
+hide: {{value}}\nKennwort am Ausleihcomputer
+hide: Wer abschließt, braucht {{value}}, das ist das Kennwort der Theke
+show: {{value}} ist die Aufschrift auf dem Bohrkoffer
+show: {{value}}\nAufkleber am Bohrkoffer
+show: Wer abschließt, braucht {{value}}, so heißt der große Schraubendreher
+with: Regal {{~num}}
+with: Rückgabe bis {{~date}}
+
+=== swim-school | de | password:phrase
+hide: {{value}} brauchen die Eltern als Passwort für die Galerie
+hide: {{value}} (Passwort der Galerie, Frühjahrskurs)
+show: {{value}} rufen die Eltern als Schlachtruf
+show: {{value}} (Titel der Galerie, Frühjahrskurs)
+with: Bahn {{~num}}
+with: Kursbeginn {{~date}}
+
+=== escape-room | en | otp:six
+hide: {{value}} is the booking code you type at the door
+hide: {{value}}\nDoor code for today's shift
+show: {{value}} players have escaped so far
+show: {{value}}\nVisitors since we opened
+with: Room {{~num}}
+with: Next group {{~time}}
+
+=== tool-library | de | otp:four
+hide: {{value}} ist die PIN am Schlüsseltresor
+hide: {{value}}\nPIN für den Schlüsseltresor
+show: {{value}} Ausleihen waren es im letzten Jahr
+show: {{value}}\nInventarnummer der Leiter
+with: Regal {{~num}}
+with: Rückgabe bis {{~date}}
+
+=== hardware-wallet | en | password:words
+hide: {{value}}\nThese words restore your device. Never type them into a website.
+hide: Backup phrase for this device\n{{value}}
+show: {{value}}\nThese words describe the exhibition. Pick your favourite.
+show: Categories on this page\n{{value}}
+with: Device {{~version}}

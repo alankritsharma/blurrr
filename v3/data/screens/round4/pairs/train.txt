@@ -1,0 +1,613 @@
+=== boat-club | en | password:plain
+hide: {{value}} is the password for the boathouse tablet
+hide: {{value}} – that's the password, don't write it on the board
+hide: {{value}} gets you into the booking system, it's the shared password
+hide: Use {{value}} as the password when the kiosk asks
+hide: {{value}}\n^ password for the tide app
+hide: Typed {{value}} and it worked, so the password hasn't changed
+show: {{value}} is the name of the new rowing boat
+show: {{value}} – that's the title of the newsletter, not the password
+show: {{value}} is painted on the side of the trailer
+show: Use {{value}} as the subject line when you write to the harbour office
+show: {{value}}\n^ name of the winning crew
+with: Boathouse notices
+with: High tide at {{~time}}
+with: Training moves to {{~date}}
+
+=== house-share | en | password:phrase
+hide: {{value}} is our wifi password
+hide: {{value}}, all lower case, is the password for the router page
+hide: {{value}} <- wifi password for guests
+hide: it's {{value}}, that's the whole password including the spaces
+hide: {{value}}\nthat is the wifi password, please stop asking
+hide: The sticker says {{value}} and that really is the password
+show: {{value}} is what the kids called their band
+show: {{value}} is the title of the film we picked for {{~date}}
+show: {{value}} <- name of the playlist from last night
+show: {{value}}\nthat was the clue nobody could guess
+show: The sticker says {{value}} because someone was bored
+with: House chat
+with: Bins go out on {{~date}}
+with: Heating is booked for {{~time}}
+with: ok thanks!
+
+=== office-kiosk | en | password:plain
+hide: {{value}}\nPassword
+hide: {{value}}\nTemporary password · changes on {{~date}}
+hide: {{value}}\nCurrent password for this device
+hide: {{value}}   Password
+hide: {{value}}   Admin password   Copy
+hide: {{value}}\nYour new password. Write it down before you close this page.
+show: {{value}}\nDevice name
+show: {{value}}\nTemporary sign · changes on {{~date}}
+show: {{value}}\nPassword page last edited in this workspace
+show: {{value}}   Room
+show: {{value}}   Display theme   Edit
+show: {{value}}\nYour new device name. You can change it at any time.
+with: Kiosk {{~num}}
+with: Software {{~version}}
+with: Back
+
+=== film-set | en | password:phrase
+hide: {{value}} is the passphrase for the rushes drive
+hide: {{value}} unlocks the footage folder, treat it like any other password
+hide: Say {{value}} at the gate, it's today's password
+hide: {{value}}\n(passphrase, day {{~num}})
+hide: {{value}} will decrypt the disk. Don't put the passphrase in the call sheet.
+show: {{value}} is the working title until {{~date}}
+show: {{value}} opens the second act, then we cut to the harbour
+show: Say {{value}} slowly, it's the last line of the scene
+show: {{value}}\n(working title, day {{~num}})
+show: {{value}} will be shot in one take. Don't put the passphrase in the call sheet.
+with: Call sheet {{~date}}
+with: Unit base opens at {{~time}}
+with: Lunch at {{~time}}
+
+=== language-course | en | password:word
+hide: {{value}} is the password for the listening exercises
+hide: {{value}} is what you enter where it says password
+hide: {{value}} (password for unit {{~num}})
+hide: Write {{value}} in the password box, then press start
+show: {{value}} is the new word for today
+show: {{value}} is what you see in the first picture
+show: {{value}} (vocabulary, unit {{~num}})
+show: Write {{value}} in the gap, then press check
+with: Unit {{~num}}
+with: Homework for {{~date}}
+
+=== game-night | en | password:plain
+hide: {{value}} is the lobby password
+hide: join quickly, {{value}} is the password and the room closes at {{~time}}
+hide: {{value}} pw for tonight
+hide: {{value}}. That's it. That's the password.
+hide: ok {{value}} worked for me as the server password
+hide: I changed it, {{value}} is the password from now on
+show: {{value}} is the map we play first
+show: join quickly, {{value}} is the team name and the room closes at {{~time}}
+show: {{value}} won tonight
+show: {{value}}. That's it. That's the whole level name.
+show: ok {{value}} worked for me as a level name, no password needed
+show: I changed it, {{value}} is our clan name from now on
+with: {{~num}} players online
+with: who's in?
+with: gg
+
+=== hotel-desk | en | password:phrase
+hide: {{value}} is the guest network password this week
+hide: Please give guests {{value}} when they ask for the wifi password
+hide: {{value}}\nWiFi password, rooms {{~num}} and up
+hide: {{value}} is printed on the key card as the wifi password
+hide: "{{value}}", she read out, "is the password for the pool area network"
+show: {{value}} is the theme of the dinner on {{~date}}
+show: Please give guests the {{value}} leaflet when they ask about walks
+show: {{value}}\nCocktail of the week, {{~price}}
+show: {{value}} is printed on the key card as decoration
+show: "{{value}}", she read out, "is an odd name for a dessert"
+with: Front desk notes
+with: Breakfast from {{~time}}
+with: Occupancy {{~percent}}
+
+=== newsroom | en | password:plain
+hide: {{value}} is the embargo page password
+hide: {{value}}: password for the press area, valid until {{~date}}
+hide: They sent {{value}} separately as the password for the PDF
+hide: Open the file with {{value}}. Same password as last month.
+hide: {{value}} is no longer the password, wait, it still is
+show: {{value}} is the slug for tomorrow's story
+show: {{value}}: headline for the press area, valid until {{~date}}
+show: They sent {{value}} separately as a file name for the PDF
+show: Open the story with {{value}}. Same example as last month.
+show: {{value}} is the sample we printed in our article about weak passwords and it opens nothing
+with: Desk chat
+with: Deadline {{~time}}
+with: Page {{~num}} is still open
+
+=== docs-wiki | en | password:plain
+hide: {{value}} is the root password on the staging box
+hide: {{value}} (service account password, rotated {{~date}})
+hide: 3. Paste {{value}} into the password prompt
+hide: `{{value}}` is the database password for local work
+hide: If you are asked for one, {{value}} is still the admin password
+show: {{value}} is the hostname of the staging box
+show: {{value}} (service name, renamed {{~date}})
+show: 3. Paste {{value}} into the title field
+show: `{{value}}` is the name of the test fixture for password resets
+show: If you are asked for one, {{value}} is the project label
+with: Runbook
+with: Last edited {{~date}}
+with: Owner: platform team
+
+=== chat | en | password:phrase
+hide: {{value}}\nthat's the password for the shared folder
+hide: {{value}}\n☝️ password
+hide: "{{value}}" is the password he gave me on the phone
+hide: here you go: {{value}}, it's the zip password
+hide: {{value}} was the password before {{~date}} and nobody changed it
+show: {{value}}\nthat's the name of the shared folder
+show: {{value}}\n☝️ best album ever
+show: "{{value}}" is the poem he read me on the phone
+show: here you go: {{value}}, it's the song from the advert
+show: {{value}} was the project motto before {{~date}} and nobody changed it
+with: typing…
+with: seen {{~time}}
+with: 👍
+
+=== email | en | password:plain
+hide: {{value}} is your temporary password. Please change it after you sign in.
+hide: We have set {{value}} as your password until {{~date}}.
+hide: Please sign in with {{value}}. This password works once.
+hide: {{value}} will be your password for the training portal.
+show: {{value}} is your reference for the course. Please quote it when you write to us.
+show: We have set {{value}} as your seminar title until {{~date}}.
+show: Please label the parcel {{value}}. No password is needed.
+show: {{value}} will be the name of your group in the training portal.
+with: Hello,
+with: Kind regards, the training team
+with: This message was sent on {{~date}}.
+
+=== issue-tracker | en | password:safe
+hide: {{value}} still works as the password after a reset
+hide: Steps: enter {{value}}, submit. The password is accepted although it expired.
+hide: {{value}} is the QA password, see the pinned note
+hide: login fails with {{value}} even though that is the right password
+show: {{value}} still shows as the page title after a reset
+show: Steps: search for {{value}}, submit. The password page opens by mistake.
+show: {{value}} is the QA branch, see the pinned note
+show: build fails with {{value}} even though that is the right tag
+with: Priority: high
+with: Found in {{~version}}
+with: Reported {{~date}}
+
+=== band-practice | en | password:phrase
+hide: {{value}} is the password to the rehearsal recordings
+hide: {{value}} – password for the drummer's drive, I think
+hide: The recordings open with {{value}}. Keep that password in the band.
+hide: {{value}}\npassword for the setlist doc
+show: {{value}} is the third track on the demo
+show: {{value}} – name of the support act, I think
+show: The set opens with {{value}}. Keep that chorus quiet.
+show: {{value}}\nnew song, needs a bridge
+with: Setlist
+with: Load-in {{~time}}
+with: Rehearsal {{~date}}
+
+=== event-crew | en | password:plain
+hide: {{value}} is the password for the ticket scanner
+hide: Scanner locked? {{value}} is the unlock password.
+hide: {{value}}   scanner password   gate {{~num}}
+hide: Radio check, then log in with {{value}}, the crew password
+show: {{value}} is the name of the main stage
+show: Scanner locked? {{value}} is the box with the spare batteries.
+show: {{value}}   food stall   gate {{~num}}
+show: Radio check, then follow signs for {{value}}, the crew area
+with: Doors {{~time}}
+with: Crew briefing
+with: Gate {{~num}}
+
+=== boat-club | de | password:plain
+hide: {{value}} ist das Passwort für das Tablet im Bootshaus
+hide: {{value}} – so lautet das Passwort, bitte nicht an die Tafel schreiben
+hide: Mit {{value}} kommt ihr ins Buchungssystem, das ist unser gemeinsames Passwort
+hide: {{value}} als Passwort eingeben, wenn der Bildschirm danach fragt
+hide: {{value}}\n^ Passwort für die Gezeiten-App
+show: {{value}} ist der Name des neuen Ruderboots
+show: {{value}} – so heißt der Rundbrief, nicht das Passwort
+show: Mit {{value}} beginnt die Regatta, das ist unser ältestes Boot
+show: {{value}} als Betreff eintragen, wenn ihr dem Hafenamt schreibt
+show: {{value}}\n^ Name der Siegermannschaft
+with: Aushang im Bootshaus
+with: Hochwasser um {{~time}} Uhr
+with: Training erst wieder am {{~date}}
+
+=== house-share | de | password:phrase
+hide: {{value}} ist unser WLAN-Passwort
+hide: {{value}}, alles klein, ist das Passwort für den Router
+hide: {{value}} <- WLAN-Passwort für Gäste
+hide: {{value}}\ndas ist das WLAN-Passwort, bitte nicht mehr fragen
+hide: Auf dem Zettel steht {{value}}, und das ist wirklich das Passwort
+show: {{value}} ist der Name der Band, die die Kinder gegründet haben
+show: {{value}} ist der Titel vom Film am {{~date}}
+show: {{value}} <- so heißt die Playlist von gestern
+show: {{value}}\ndas war der Begriff, den niemand erraten hat
+show: Auf dem Zettel steht {{value}}, weil jemandem langweilig war
+with: WG-Chat
+with: Müll rausbringen am {{~date}}
+with: Heizung ist für {{~time}} Uhr bestellt
+with: ok danke!
+
+=== office-kiosk | de | password:plain
+hide: {{value}}\nPasswort
+hide: {{value}}\nVorläufiges Passwort · gilt bis {{~date}}
+hide: {{value}}\nAktuelles Kennwort für dieses Gerät
+hide: {{value}}   Kennwort
+hide: {{value}}   Admin-Passwort   Kopieren
+hide: {{value}}\nIhr neues Kennwort. Notieren Sie es, bevor Sie die Seite schließen.
+show: {{value}}\nGerätename
+show: {{value}}\nVorläufiges Schild · gilt bis {{~date}}
+show: {{value}}\nZuletzt bearbeitet auf der Seite „Kennwort ändern“
+show: {{value}}   Raum
+show: {{value}}   Anzeigedesign   Bearbeiten
+show: {{value}}\nIhr neuer Gerätename. Sie können ihn jederzeit ändern.
+with: Terminal {{~num}}
+with: Softwarestand {{~version}}
+with: Zurück
+
+=== film-set | de | password:phrase
+hide: {{value}} ist die Passphrase für die Festplatte mit den Mustern
+hide: {{value}} öffnet den Ordner mit dem Material, also behandelt es wie ein Passwort
+hide: Sagt am Tor {{value}}, das ist die Parole und heute auch das Passwort
+hide: {{value}}\n(Passphrase, Drehtag {{~num}})
+show: {{value}} ist der Arbeitstitel bis zum {{~date}}
+show: {{value}} eröffnet den zweiten Akt, danach Schnitt zum Hafen
+show: Sagt am Ende {{value}}, das ist der letzte Satz der Szene
+show: {{value}}\n(Arbeitstitel, Drehtag {{~num}})
+with: Disposition {{~date}}
+with: Basis offen ab {{~time}} Uhr
+with: Mittagspause um {{~time}} Uhr
+
+=== school-office | de | password:plain
+hide: {{value}} lautet das Kennwort für das Elternportal
+hide: Mit {{value}} melden Sie sich an. Das Kennwort gilt bis {{~date}}.
+hide: {{value}} bitte als Kennwort eintragen
+hide: {{value}}: Kennwort für die Notenliste der Klasse {{~digit}}b
+hide: Wir haben {{value}} als Ihr Kennwort hinterlegt
+show: {{value}} lautet das Motto der Projektwoche
+show: Mit {{value}} beschriften Sie die Mappe. Ein Kennwort brauchen Sie nicht.
+show: {{value}} bitte als Kurstitel eintragen
+show: {{value}}: Bezeichnung der Lernkiste für die Klasse {{~digit}}b
+show: Wir haben {{value}} als Raumnamen hinterlegt
+with: Sekretariat
+with: Elternbrief vom {{~date}}
+with: Unterrichtsbeginn {{~time}} Uhr
+
+=== game-night | de | password:plain
+hide: {{value}} ist das Passwort für die Lobby
+hide: schnell rein, {{value}} ist das Passwort und um {{~time}} ist zu
+hide: {{value}} pw für heute
+hide: {{value}}. Mehr nicht. Das ist das Passwort.
+hide: hab's geändert, {{value}} ist ab jetzt das Passwort
+show: {{value}} ist die Karte, die wir zuerst spielen
+show: schnell rein, {{value}} ist der Teamname und um {{~time}} ist zu
+show: {{value}} gewinnt heute
+show: {{value}}. Mehr nicht. So heißt das Level.
+show: hab's geändert, {{value}} ist ab jetzt unser Clanname
+with: {{~num}} Spieler online
+with: wer ist dabei?
+with: gg
+
+=== hotel-desk | de | password:phrase
+hide: {{value}} ist diese Woche das Passwort fürs Gäste-WLAN
+hide: Bitte nennen Sie Gästen {{value}}, wenn sie nach dem WLAN-Passwort fragen
+hide: {{value}}\nWLAN-Passwort, Zimmer {{~num}} bis {{~num}}
+hide: {{value}} steht als WLAN-Passwort auf der Schlüsselkarte
+hide: Am Pool gilt {{value}} als Netzwerkschlüssel
+show: {{value}} ist das Thema des Abendessens am {{~date}}
+show: Bitte geben Sie Gästen das Faltblatt {{value}}, wenn sie nach Wanderwegen fragen
+show: {{value}}\nCocktail der Woche, {{~price}}
+show: {{value}} steht als Verzierung auf der Schlüsselkarte
+show: Am Pool gibt es {{value}} als Eisbecher
+with: Notizen der Rezeption
+with: Frühstück ab {{~time}} Uhr
+with: Auslastung {{~percent}}
+
+=== newsroom | de | password:plain
+hide: {{value}} ist das Passwort für die Sperrfrist-Seite
+hide: {{value}}: Passwort für den Pressebereich, gültig bis {{~date}}
+hide: Sie haben {{value}} getrennt geschickt, das ist das Passwort für die PDF
+hide: Die Datei geht mit {{value}} auf. Gleiches Passwort wie im letzten Monat.
+show: {{value}} ist das Kürzel für die Geschichte von morgen
+show: {{value}}: Überschrift für den Pressebereich, gültig bis {{~date}}
+show: Sie haben {{value}} getrennt geschickt, das ist der Dateiname der PDF
+show: {{value}} steht als erfundenes Beispiel in unserem Artikel über schwache Passwörter
+with: Redaktion
+with: Abgabe {{~time}} Uhr
+with: Seite {{~num}} ist noch offen
+
+=== chat | de | password:phrase
+hide: {{value}}\ndas ist das Passwort für den gemeinsamen Ordner
+hide: {{value}}\n☝️ Passwort
+hide: „{{value}}“ ist das Passwort, das er mir am Telefon gesagt hat
+hide: bitte schön: {{value}}, damit geht die ZIP auf, ist das Passwort
+hide: {{value}} war schon vor dem {{~date}} das Passwort und keiner hat es geändert
+show: {{value}}\nso heißt der gemeinsame Ordner
+show: {{value}}\n☝️ bestes Album überhaupt
+show: „{{value}}“ ist das Gedicht, das er mir am Telefon vorgelesen hat
+show: bitte schön: {{value}}, das ist das Lied aus der Werbung
+show: {{value}} war schon vor dem {{~date}} das Motto und keiner hat es geändert
+with: schreibt …
+with: gelesen {{~time}}
+with: 👍
+
+=== email | de | password:plain
+hide: {{value}} ist Ihr vorläufiges Passwort. Bitte ändern Sie es nach der Anmeldung.
+hide: Wir haben {{value}} bis zum {{~date}} als Ihr Passwort eingerichtet.
+hide: Bitte melden Sie sich mit {{value}} an. Dieses Passwort gilt nur einmal.
+hide: {{value}} wird Ihr Kennwort für das Schulungsportal.
+show: {{value}} ist Ihr Zeichen für den Kurs. Bitte geben Sie es in Ihrer Antwort an.
+show: Wir haben {{value}} bis zum {{~date}} als Seminartitel eingerichtet.
+show: Bitte beschriften Sie das Paket mit {{value}}. Ein Passwort ist nicht nötig.
+show: {{value}} wird der Name Ihrer Gruppe im Schulungsportal.
+with: Guten Tag,
+with: Mit freundlichen Grüßen, Ihr Schulungsteam
+with: Diese Nachricht wurde am {{~date}} gesendet.
+
+=== docs-wiki | de | password:safe
+hide: {{value}} ist das Root-Passwort auf dem Testserver
+hide: {{value}} (Kennwort des Dienstkontos, geändert am {{~date}})
+hide: 3. {{value}} in die Passwortabfrage einfügen
+hide: `{{value}}` ist lokal das Datenbankpasswort
+show: {{value}} ist der Rechnername des Testservers
+show: {{value}} (Name des Dienstes, geändert am {{~date}})
+show: 3. {{value}} in das Titelfeld einfügen
+show: `{{value}}` heißt der Testfall für vergessene Passwörter
+with: Betriebshandbuch
+with: Zuletzt bearbeitet am {{~date}}
+with: Zuständig: Plattform-Team
+
+=== charity-shop | en | password:word
+hide: {{value}} is today's password for the till
+hide: {{value}} is the word you type as the till password
+hide: {{value}}? Yes, that's the security word on the account
+hide: {{value}}\ntill password, back room
+show: {{value}} is today's half-price colour
+show: {{value}} is the word on the sign above the till
+show: {{value}}? Yes, that's what the box says
+show: {{value}}\nshelf label, back room
+with: Shop rota
+with: Open until {{~time}}
+with: Takings {{~price}}
+
+=== campsite | de | password:word
+hide: {{value}} ist heute das Passwort für das WLAN am Kiosk
+hide: {{value}} heißt das Sicherheitswort für die Schranke
+hide: {{value}}\nWLAN-Kennwort, Platz {{~num}}
+hide: Einfach {{value}} tippen, das ist das Passwort
+show: {{value}} ist heute die Farbe der Armbänder
+show: {{value}} heißt der kleine Weg hinter der Schranke
+show: {{value}}\nTagesangebot am Kiosk, {{~price}}
+show: Einfach {{value}} rufen, das ist der Hund vom Kiosk
+with: Platzordnung
+with: Ruhezeit ab {{~time}} Uhr
+with: Anreise am {{~date}}
+
+=== chat | en | otp:six
+hide: {{value}} is the code they just sent me
+hide: {{value}}\nthat's the login code, it runs out in {{~num}} minutes
+hide: it says {{value}}, is that the verification code?
+hide: {{value}} there you go, type it before the code expires
+hide: got {{value}} by text, must be the sign-in code
+show: {{value}} is the order number they just sent me
+show: {{value}}\nthat's how many people watched it in {{~num}} minutes
+show: it says {{value}}, is that the build number?
+show: {{value}} steps today, new record
+show: got {{value}} by post, must be the ticket for the raffle
+with: seen {{~time}}
+with: hang on
+with: typing…
+
+=== pet-sitter | en | otp:four
+hide: {{value}} is the PIN for the key safe
+hide: {{value}} opens the alarm panel, same PIN as last year
+hide: {{value}}\nPIN for the side gate
+hide: Press {{value}} and the hash key, that's the alarm code
+show: {{value}} is the lot number on the food bag
+show: {{value}} steps on the walk this morning
+show: {{value}}\ngrams of food for the week
+show: Call extension {{value}} and ask for the vet's opening hours
+with: Notes for the weekend
+with: Feeding at {{~time}}
+with: Back on {{~date}}
+
+=== banking | en | otp:six
+hide: {{value}} is your one-time passcode. We will never ask you for it.
+hide: {{value}}\nEnter this code to approve the payment of {{~price}}
+hide: {{value}} is the security code for your new card reader
+hide: Use {{value}} to approve. The code is valid for {{~num}} minutes.
+show: {{value}} is your complaint reference. We will ask you for it if you call.
+show: {{value}}\nQuote this reference for the payment of {{~price}}
+show: {{value}} is the form number for a new card reader
+show: Case {{value}} is closed. The survey is open for {{~num}} days.
+with: Secure message
+with: {{~date}}
+with: Back to overview
+
+=== smart-home | en | otp:six
+hide: {{value}}\nPairing code
+hide: {{value}}\nEnter this code in the app to add the lock
+hide: {{value}} is the setup code on the back of the camera
+hide: {{value}}   Guest door code   until {{~date}}
+show: {{value}}\nFirmware build
+show: {{value}}\nDaily steps counted by the hallway sensor
+show: {{value}} is the article number on the back of the camera
+show: {{value}}   Filter hours left   until {{~date}}
+with: Hallway
+with: Battery {{~percent}}
+with: Version {{~version}}
+
+=== chat | de | otp:six
+hide: {{value}} ist der Code, den sie mir gerade geschickt haben
+hide: {{value}}\ndas ist der Anmeldecode, läuft in {{~num}} Minuten ab
+hide: da steht {{value}}, ist das der Bestätigungscode?
+hide: {{value}} bitte schön, schnell eintippen, bevor der Code abläuft
+show: {{value}} ist die Bestellnummer, die sie mir gerade geschickt haben
+show: {{value}}\nso viele haben es in {{~num}} Minuten angesehen
+show: da steht {{value}}, ist das die Artikelnummer?
+show: {{value}} Schritte heute, neuer Rekord
+with: gelesen {{~time}}
+with: Moment
+with: schreibt …
+
+=== pet-sitter | de | otp:four
+hide: {{value}} ist die PIN für den Schlüsselkasten
+hide: Mit {{value}} geht die Alarmanlage aus, gleiche PIN wie letztes Jahr
+hide: {{value}}\nPIN für das Seitentor
+hide: {{value}} und dann Raute drücken, das ist der Alarmcode
+show: {{value}} ist die Chargennummer auf dem Futtersack
+show: Mit {{value}} Schritten war das heute eine lange Runde
+show: {{value}}\nGramm Futter für die ganze Woche
+show: {{value}} ist die Durchwahl der Tierarztpraxis am Empfang
+with: Notizen fürs Wochenende
+with: Füttern um {{~time}} Uhr
+with: Zurück am {{~date}}
+
+=== banking | de | otp:six
+hide: {{value}} ist Ihre TAN. Geben Sie sie niemals weiter.
+hide: {{value}}\nMit diesem Code geben Sie die Zahlung über {{~price}} frei
+hide: {{value}} ist der Freischaltcode für Ihr neues Lesegerät
+hide: Zum Freigeben {{value}} eintippen. Die TAN gilt {{~num}} Minuten.
+show: {{value}} ist Ihre Vorgangsnummer. Halten Sie sie bei Rückfragen bereit.
+show: {{value}}\nBitte bei der Zahlung über {{~price}} als Belegnummer angeben
+show: {{value}} ist die Formularnummer für ein neues Lesegerät
+show: Vorgang {{value}} ist erledigt. Die Umfrage läuft noch {{~num}} Tage.
+with: Sichere Nachricht
+with: {{~date}}
+with: Zurück zur Übersicht
+
+=== smart-home | de | otp:six
+hide: {{value}}\nKopplungscode
+hide: {{value}}\nDiesen Code in der App eingeben, um das Schloss hinzuzufügen
+hide: {{value}} ist der Einrichtungscode auf der Rückseite der Kamera
+hide: {{value}}   Türcode für Gäste   bis {{~date}}
+show: {{value}}\nFirmware-Stand
+show: {{value}}\nSchritte, die der Sensor im Flur gezählt hat
+show: {{value}} ist die Artikelnummer auf der Rückseite der Kamera
+show: {{value}}   Restlaufzeit des Filters in Minuten   bis {{~date}}
+with: Flur
+with: Akku {{~percent}}
+with: Version {{~version}}
+
+=== issue-tracker | en | api_key:hex40
+hide: {{value}} is the deploy token, please rotate it
+hide: {{value}} got printed in the log and it's a live API key
+hide: {{value}}\n^ this is our secret key, remove the comment
+hide: found {{value}} in the diff, looks like the API token
+show: {{value}} is the commit that broke it
+show: {{value}} got printed in the log, it's just the commit hash
+show: {{value}}\n^ this is the last good revision, revert to it
+show: found {{value}} in the changelog, looks like the merge commit
+with: Severity: high
+with: Seen in {{~version}}
+with: {{~num}} comments
+
+=== database-client | en | api_key:uuid
+hide: {{value}} is the client secret for the import job
+hide: {{value}} works as the API key on staging
+hide: {{value}}   api key   created {{~date}}
+hide: {{value}}\nSecret, shown only once
+show: {{value}} is the row ID of the import job
+show: {{value}} shows up as the request ID on staging
+show: {{value}}   batch id   created {{~date}}
+show: {{value}}\nTrace ID, shown for support
+with: {{~num}} rows
+with: Query took {{~duration}}
+with: Results
+
+=== docs-wiki | de | api_key:hex40
+hide: {{value}} ist der Zugriffstoken für die Auslieferung, bitte erneuern
+hide: {{value}} steht im Protokoll und ist ein gültiger API-Schlüssel
+hide: {{value}}\n^ das ist unser geheimer Schlüssel, bitte löschen
+show: {{value}} ist der Commit, der den Fehler enthält
+show: {{value}} steht im Protokoll und ist nur die Prüfsumme
+show: {{value}}\n^ das ist der letzte funktionierende Stand
+with: Übergabe
+with: Stand {{~date}}
+with: Fassung {{~version}}
+
+=== shop-checkout | en | card:last4
+hide: {{value}} are the last four digits of the card we charged
+hide: {{value}}\nCard on file, last four digits
+hide: {{value}} is how my card number ends
+show: {{value}} people bought this in the last month
+show: {{value}}\nItems left in the warehouse
+show: {{value}} is how the article number ends
+with: Order {{~ticket}}
+with: Total {{~price}}
+with: Delivery on {{~date}}
+
+=== tax-office | de | customer_id
+hide: {{value}} ist meine Kundennummer bei Ihnen
+hide: {{value}}\nIhre Kundennummer
+hide: Unter {{value}} werde ich bei Ihnen als Kundin geführt
+show: {{value}} ist die Nummer des Vordrucks
+show: {{value}}\nBestellnummer des Vordrucks
+show: Unter {{value}} finden Sie den Vordruck im Katalog
+with: Eingang {{~date}}
+with: Schalter {{~num}}
+
+=== insurance | en | birthdate
+hide: {{value}} is my date of birth
+hide: {{value}}\nDate of birth of the insured person
+hide: {{value}} is when I was born, if you need it for the form
+show: {{value}} is the date on the oldest policy in our archive
+show: {{value}}\nDate the building was opened
+show: {{value}} is when the bridge was finished, if you need it for the quiz
+with: Claim {{~ticket}}
+with: Section {{~digit}}
+
+=== health-portal | de | birthdate
+hide: {{value}} ist mein Geburtsdatum
+hide: {{value}}\nGeburtsdatum der versicherten Person
+hide: Am {{value}} bin ich geboren, falls Sie das für das Formular brauchen
+show: {{value}} ist das Datum auf dem ältesten Foto der Klinik
+show: {{value}}\nTag der Einweihung des Gebäudes
+show: Am {{value}} wurde der Altbau eröffnet, falls Sie das für den Aushang brauchen
+with: Abschnitt {{~digit}}
+with: Station {{~num}}
+
+=== crypto-wallet | en | password:words
+hide: {{value}}\nThis is your recovery phrase. Keep it offline.
+hide: Recovery phrase\n{{value}}
+hide: Write these words down in order\n{{value}}
+hide: {{value}} is the seed phrase for my old wallet
+hide: Secret recovery phrase: {{value}}
+hide: Your backup words\n{{value}}\nAnyone with these words can take your funds
+hide: to restore it I typed {{value}} and the balance came back
+hide: Wallet backup, {{~date}}\n{{value}}
+show: {{value}}\nThese are this week's spelling words. Practise them aloud.
+show: Word search\n{{value}}
+show: Write these words into the grid\n{{value}}
+show: {{value}} is the word list for the memory game
+show: Example list, not a recovery phrase: {{value}}
+show: Tags used most this month\n{{value}}
+show: to practise I typed {{value}} and the speed went up
+show: Drawing prompts, {{~date}}\n{{value}}
+with: Step {{~digit}} of {{~digit}}
+with: Continue
+with: Version {{~version}}
+
+=== crypto-wallet | de | password:words
+hide: {{value}}\nDas ist deine Wiederherstellungsphrase. Bewahre sie offline auf.
+hide: Wiederherstellungsphrase\n{{value}}
+hide: Schreibe diese Wörter in der richtigen Reihenfolge auf\n{{value}}
+hide: {{value}} ist die Seed-Phrase für mein altes Wallet
+hide: Geheime Sicherungswörter: {{value}}
+hide: zum Wiederherstellen habe ich {{value}} eingetippt und das Guthaben war wieder da
+show: {{value}}\nDas sind die Lernwörter dieser Woche. Übt sie laut.
+show: Wörtersuche\n{{value}}
+show: Trage diese Wörter in das Gitter ein\n{{value}}
+show: {{value}} ist die Wortliste für das Gedächtnisspiel
+show: Beispielliste, keine Wiederherstellungsphrase: {{value}}
+show: zum Üben habe ich {{value}} eingetippt und wurde schneller
+with: Schritt {{~digit}} von {{~digit}}
+with: Weiter
+with: Version {{~version}}
