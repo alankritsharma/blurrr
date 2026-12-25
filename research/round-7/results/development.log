@@ -1,0 +1,14 @@
+recall6 102 12 65 512 78 undefined
+gate7 103 4 66 513 67 undefined
+tree7 115 47 84 502 163 undefined
+byte7 41 7 36 336 17 undefined
+refit7 119 1 81 528 46 undefined
+mini-plain 96 18 58 452 157 undefined
+mini-span 99 14 61 450 105 undefined
+mini-paired 93 11 55 435 60 undefined
+mini-distill 96 19 58 449 71 undefined
+anchors7 124 0 96 124 4 undefined
+refit-anchors7 149 1 111 558 47 undefined
+fusion7 149 1 111 558 53 undefined
+fusion-wide7 149 18 111 559 146 undefined
+Development selection fusion-wide7

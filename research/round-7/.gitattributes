@@ -1,0 +1,6 @@
+*.json.gz binary
+*.jsonl.gz binary
+*.bin binary
+*.wasm binary
+*.npz binary
+*.zip binary

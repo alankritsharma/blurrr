@@ -1,0 +1,479 @@
+Verified 46 runs, 1280 Node/Chrome predictions for refit-anchors7 and 34 packaged extension files.
+Round 7 dashboard passed desktop, mobile, sorting, filters and failure browser checks.
+initial masks {
+  all: 10822,
+  project: 537,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 269
+}
+branch 0 MASK {
+  all: 12038,
+  project: 553,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+branch 2 HOLD {
+  all: 11043,
+  project: 553,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+branch 1 SHOW {
+  all: 12906,
+  project: 553,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 702,
+  release: 281
+}
+scoped message reveal {
+  all: 12739,
+  project: 553,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 702,
+  release: 281
+}
+message update revokes reveal {
+  all: 11043,
+  project: 553,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+selected domain {
+  all: 11909,
+  project: 553,
+  key: 0,
+  user: 0,
+  domain: 866,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+redact again {
+  all: 11043,
+  project: 553,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+first occurrence {
+  all: 12277,
+  project: 553,
+  key: 0,
+  user: 372,
+  domain: 862,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+recycled field cancels reveal {
+  all: 11155,
+  project: 576,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+manual whole field {
+  all: 9968,
+  project: 0,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+return to automatic {
+  all: 11043,
+  project: 553,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+credential rejected {
+  all: 11043,
+  project: 553,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+credential approved {
+  all: 11926,
+  project: 553,
+  key: 883,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+emergency blackout {
+  all: 0,
+  project: 0,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 0
+}
+resume with masks {
+  all: 11043,
+  project: 553,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+20 reveal cycles {
+  all: 11043,
+  project: 553,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+missing heartbeat {
+  all: 0,
+  project: 0,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 0
+}
+Freeze state 11043
+Lifecycle freeze event false
+navigation {
+  all: 0,
+  project: 0,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 0
+}
+Passed 19 checks
+until-complete {
+  leakingEpisodes: 2,
+  firstFrameLeaks: 0,
+  leakedFrames: 4,
+  privateFrames: 96,
+  unknownPrivateEpisodes: 0,
+  unavailable: 0,
+  privateEpisodes: 12,
+  completePublicEnd: 12,
+  afterEvidence: 64,
+  afterEvidenceHeldFrames: 40,
+  extraHoldMsPerPublic: 111.11,
+  publicInkLossPct: 41.18,
+  heldFinal: 0
+}
+learned {
+  leakingEpisodes: 0,
+  firstFrameLeaks: 0,
+  leakedFrames: 0,
+  privateFrames: 96,
+  unknownPrivateEpisodes: 0,
+  unavailable: 0,
+  privateEpisodes: 12,
+  completePublicEnd: 10,
+  afterEvidence: 64,
+  afterEvidenceHeldFrames: 8,
+  extraHoldMsPerPublic: 22.22,
+  publicInkLossPct: 23.8,
+  heldFinal: 4
+}
+no-meta {
+  leakingEpisodes: 0,
+  firstFrameLeaks: 0,
+  leakedFrames: 0,
+  privateFrames: 96,
+  unknownPrivateEpisodes: 0,
+  unavailable: 0,
+  privateEpisodes: 12,
+  completePublicEnd: 6,
+  afterEvidence: 64,
+  afterEvidenceHeldFrames: 40,
+  extraHoldMsPerPublic: 111.11,
+  publicInkLossPct: 40.39,
+  heldFinal: 12
+}
+raw {
+  leakingEpisodes: 12,
+  firstFrameLeaks: 12,
+  leakedFrames: 96,
+  privateFrames: 96,
+  unknownPrivateEpisodes: 0,
+  unavailable: 0,
+  privateEpisodes: 12,
+  completePublicEnd: 12,
+  afterEvidence: 64,
+  afterEvidenceHeldFrames: 0,
+  extraHoldMsPerPublic: 0,
+  publicInkLossPct: 0,
+  heldFinal: 0
+}
+cue {
+  leakingEpisodes: 0,
+  firstFrameLeaks: 0,
+  leakedFrames: 0,
+  privateFrames: 96,
+  unknownPrivateEpisodes: 0,
+  unavailable: 0,
+  privateEpisodes: 12,
+  completePublicEnd: 10,
+  afterEvidence: 64,
+  afterEvidenceHeldFrames: 8,
+  extraHoldMsPerPublic: 22.22,
+  publicInkLossPct: 23.8,
+  heldFinal: 4
+}
+oracle {
+  leakingEpisodes: 0,
+  firstFrameLeaks: 0,
+  leakedFrames: 0,
+  privateFrames: 96,
+  unknownPrivateEpisodes: 0,
+  unavailable: 0,
+  privateEpisodes: 12,
+  completePublicEnd: 12,
+  afterEvidence: 64,
+  afterEvidenceHeldFrames: 0,
+  extraHoldMsPerPublic: 0,
+  publicInkLossPct: 0,
+  heldFinal: 0
+}
+immediate {
+  leakingEpisodes: 12,
+  firstFrameLeaks: 12,
+  leakedFrames: 76,
+  privateFrames: 96,
+  unknownPrivateEpisodes: 0,
+  unavailable: 0,
+  privateEpisodes: 12,
+  completePublicEnd: 12,
+  afterEvidence: 64,
+  afterEvidenceHeldFrames: 0,
+  extraHoldMsPerPublic: 0,
+  publicInkLossPct: 0,
+  heldFinal: 0
+}
+all {
+  leakingEpisodes: 0,
+  firstFrameLeaks: 0,
+  leakedFrames: 0,
+  privateFrames: 96,
+  unknownPrivateEpisodes: 0,
+  unavailable: 0,
+  privateEpisodes: 12,
+  completePublicEnd: 0,
+  afterEvidence: 64,
+  afterEvidenceHeldFrames: 64,
+  extraHoldMsPerPublic: 177.78,
+  publicInkLossPct: 100,
+  heldFinal: 0
+}
+until-complete {
+  leakingEpisodes: 2,
+  firstFrameLeaks: 0,
+  leakedFrames: 4,
+  privateFrames: 96,
+  unknownPrivateEpisodes: 0,
+  unavailable: 0,
+  privateEpisodes: 12,
+  completePublicEnd: 12,
+  afterEvidence: 64,
+  afterEvidenceHeldFrames: 40,
+  extraHoldMsPerPublic: 111.11,
+  publicInkLossPct: 41.18,
+  fps: 30.11,
+  outputP95: 3.136666695276972,
+  outputP99: 9.641666690508515,
+  rxP95: 24.998333354790702
+}
+learned {
+  leakingEpisodes: 0,
+  firstFrameLeaks: 0,
+  leakedFrames: 0,
+  privateFrames: 96,
+  unknownPrivateEpisodes: 0,
+  unavailable: 0,
+  privateEpisodes: 12,
+  completePublicEnd: 10,
+  afterEvidence: 64,
+  afterEvidenceHeldFrames: 8,
+  extraHoldMsPerPublic: 22.22,
+  publicInkLossPct: 23.8,
+  fps: 30.1,
+  outputP95: 3.126666645208843,
+  outputP99: 8.414999961853027,
+  rxP95: 64.64833333094884
+}
+no-meta {
+  leakingEpisodes: 0,
+  firstFrameLeaks: 0,
+  leakedFrames: 0,
+  privateFrames: 96,
+  unknownPrivateEpisodes: 0,
+  unavailable: 0,
+  privateEpisodes: 12,
+  completePublicEnd: 6,
+  afterEvidence: 64,
+  afterEvidenceHeldFrames: 40,
+  extraHoldMsPerPublic: 111.11,
+  publicInkLossPct: 40.39,
+  fps: 29.36,
+  outputP95: 2.9600000381469727,
+  outputP99: 5.980000019073486,
+  rxP95: 27.54833336671186
+}
+raw {
+  leakingEpisodes: 12,
+  firstFrameLeaks: 12,
+  leakedFrames: 96,
+  privateFrames: 96,
+  unknownPrivateEpisodes: 0,
+  unavailable: 0,
+  privateEpisodes: 12,
+  completePublicEnd: 12,
+  afterEvidence: 64,
+  afterEvidenceHeldFrames: 0,
+  extraHoldMsPerPublic: 0,
+  publicInkLossPct: 0,
+  fps: 30.08,
+  outputP95: 2.0733332832651286,
+  outputP99: 2.7916666666666288,
+  rxP95: 90.57499998807907
+}
+cue {
+  leakingEpisodes: 0,
+  firstFrameLeaks: 0,
+  leakedFrames: 0,
+  privateFrames: 96,
+  unknownPrivateEpisodes: 0,
+  unavailable: 0,
+  privateEpisodes: 12,
+  completePublicEnd: 10,
+  afterEvidence: 64,
+  afterEvidenceHeldFrames: 8,
+  extraHoldMsPerPublic: 22.22,
+  publicInkLossPct: 23.8,
+  fps: 30.11,
+  outputP95: 3.240000009536743,
+  outputP99: 7.105000019073486,
+  rxP95: 46.74666664997744
+}
+oracle {
+  leakingEpisodes: 0,
+  firstFrameLeaks: 0,
+  leakedFrames: 0,
+  privateFrames: 96,
+  unknownPrivateEpisodes: 0,
+  unavailable: 0,
+  privateEpisodes: 12,
+  completePublicEnd: 12,
+  afterEvidence: 64,
+  afterEvidenceHeldFrames: 0,
+  extraHoldMsPerPublic: 0,
+  publicInkLossPct: 0,
+  fps: 30.12,
+  outputP95: 1.8266666928927293,
+  outputP99: 37.64999997615814,
+  rxP95: 62.0450000166893
+}
+immediate {
+  leakingEpisodes: 12,
+  firstFrameLeaks: 12,
+  leakedFrames: 76,
+  privateFrames: 96,
+  unknownPrivateEpisodes: 0,
+  unavailable: 0,
+  privateEpisodes: 12,
+  completePublicEnd: 12,
+  afterEvidence: 64,
+  afterEvidenceHeldFrames: 0,
+  extraHoldMsPerPublic: 0,
+  publicInkLossPct: 0,
+  fps: 30.1,
+  outputP95: 3.4149999618530273,
+  outputP99: 8.409999966621399,
+  rxP95: 76.69666663805674
+}
+all {
+  leakingEpisodes: 0,
+  firstFrameLeaks: 0,
+  leakedFrames: 0,
+  privateFrames: 96,
+  unknownPrivateEpisodes: 0,
+  unavailable: 0,
+  privateEpisodes: 12,
+  completePublicEnd: 0,
+  afterEvidence: 64,
+  afterEvidenceHeldFrames: 64,
+  extraHoldMsPerPublic: 177.78,
+  publicInkLossPct: 100,
+  fps: 30.12,
+  outputP95: 1.9066666762034856,
+  outputP99: 2.399999976158142,
+  rxP95: 16.933333357174888
+}
+Round 7 dashboard passed desktop, mobile, sorting, filters and failure browser checks.

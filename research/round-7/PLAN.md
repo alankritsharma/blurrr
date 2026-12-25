@@ -1,0 +1,14 @@
+# Round 7 execution contract
+
+## Data and decision
+Use v3 rounds 1–4 train only for fitting. Development comprises the four dev files. Use historical opened results for error analysis. Keep Vinayak’s targeted 800-row evaluation separate from a freshly authored EN/DE family suite. An independent author builds the latter without detector feedback. Never train or tune on the two external noncommercial tests. Record data hashes and candidate roster before measuring new test predictions. Freeze on development, with complete credentials first, fewer clean alarms next, public text loss, then speed. Retain the development choice even if a different detector wins empirically. Record setup, p50, p95, model bytes, leaks, failed gates and the chosen policy. Never pool datasets that use different labeling rules.
+
+## Experiments
+1. Compare frozen Wide, R6 Selective, R6 Recall, matched fixed-base gate with round four, individual refits and recombined hybrid. Keep threshold and feature definitions matched where possible. Measure missing and partial candidates separately.
+2. Build an independent contextual tagger with lexical and character-shape inputs, convolutional context, shared attention, per-position privacy and boundary heads. Compare ordinary fitting with whole-span supervision and paired-role training. Preserve punctuation and handle long values with structured recovery. Compare simple rules, student and fusion. Calibrate on development only. Prefer hard labels to conflicting pseudo-labels.
+3. Evaluate an offline teacher on development, audit credential and clean-screen errors, and run a matched distillation arm. Only expand to a second teacher if justified by resources and the first comparison. Do not send examples to a hosted API. Use local M2 fallback if Slurm cannot grant an A100.
+4. Compare browser metadata, deterministic holds and learned causal actions in a separate synthetic MV3 experiment. A presenter can reveal and re-mask, the audience sees protected output. Measure exposure and public concealment. No claims for unrestricted live websites.
+5. Freeze then compare all compatible detectors in Chrome with identical fresh strings, timed synthetic replays and local VP8 decoding. Use a perfect label control. Also evaluate PR9 targeted text and measure external generalization for leading candidates. Report regression results separately. Never silently retry a completed quality measurement to improve the score.
+
+## Release and stopping criteria
+Complete credentials, zero exposed or unresolved credential episodes, ≥99% contacts per language, ≤5% clean alarms, ≤1% public ink loss, ≤1% output stall time and unavailable frames, ≥27 FPS, output p95 ≤100 ms and p99 ≤200 ms, ≤5 MB weights. Measure receiver delay separately. Keep demonstrations synthetic if any gate fails. Report any departure from the protocol and all failed attempts. No publication.

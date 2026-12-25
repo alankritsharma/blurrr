@@ -1,0 +1,20 @@
+{
+  "pack": "9bd97c861948ca3dd7029e7929e95db56beb2fea4ea85dda493079bd66a5f479",
+  "files": {
+    "quality.mjs": "57e0378d287591ed9e595c6ed057dcc96f1c5c010f33454755ee4702117b4e1e",
+    "schedule.mjs": "15dbd3a763bb4b0636ce6291807712ea547c02f817638cd49d02133406a068db",
+    "video.mjs": "f14e6ca0390bfc094310343d53578741c8c6354c64d9728e9cb5974448ca20b7",
+    "train.mjs": "b91cfa89e8b019ab5e22f05b28d668bb8230bc7d7f3cdb0f4aedb6e477849dfd",
+    "../../extension/paint.mjs": "0c607558f76575f1204d548f52bc91841c065ad8471b5d6e5e728cf25c80bc4f"
+  },
+  "order": [
+    "until-complete",
+    "learned",
+    "no-meta",
+    "raw",
+    "cue",
+    "oracle",
+    "immediate",
+    "all"
+  ]
+}

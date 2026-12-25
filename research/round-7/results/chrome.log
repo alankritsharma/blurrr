@@ -1,0 +1,103 @@
+{
+  chrome: '158.0.8127.108',
+  executable: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+  cpu: 'Apple M2',
+  os: '27.2.0',
+  node: 'v23.11.0',
+  ua: 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36',
+  isolated: true,
+  webcodecs: true
+} 1280 800 228
+oracle decoded 0 black or missing 0
+refit-anchors7 { covered: 481, total: 520 } 91 1.4350000023841858
+refit-anchors7 decoded 39 black or missing 0
+gate7 { covered: 438, total: 520 } 126 1.4399999976158142
+gate7 decoded 82 black or missing 0
+tree7 { covered: 319, total: 520 } 272 1.050000011920929
+tree7 decoded 201 black or missing 0
+byte7 { covered: 202, total: 520 } 126 0.16499996185302734
+byte7 decoded 310 black or missing 0
+refit7 { covered: 436, total: 520 } 91 1.3949999809265137
+refit7 decoded 84 black or missing 0
+mini-plain { covered: 303, total: 520 } 344 0.18000000715255737
+mini-plain decoded 217 black or missing 0
+mini-span { covered: 307, total: 520 } 293 0.18000000715255737
+mini-span decoded 213 black or missing 0
+mini-paired { covered: 267, total: 520 } 194 0.1850000023841858
+mini-paired decoded 253 black or missing 0
+mini-distill { covered: 289, total: 520 } 233 0.1850000023841858
+mini-distill decoded 231 black or missing 0
+anchors7 { covered: 96, total: 520 } 0 0.004999995231628418
+anchors7 decoded 424 black or missing 0
+fusion7 { covered: 481, total: 520 } 100 1.5450000166893005
+fusion7 decoded 39 black or missing 0
+fusion-wide7 { covered: 491, total: 520 } 344 1.5699999928474426
+fusion-wide7 decoded 29 black or missing 2
+control6 { covered: 405, total: 520 } 153 1.375
+control6 decoded 115 black or missing 0
+plus6 { covered: 403, total: 520 } 98 1.3650000095367432
+plus6 decoded 117 black or missing 0
+recall6 { covered: 438, total: 520 } 164 1.4200000166893005
+recall6 decoded 82 black or missing 0
+wide { covered: 430, total: 520 } 88 1.4900000095367432
+wide decoded 90 black or missing 0
+contextual { covered: 389, total: 520 } 82 1.5
+contextual decoded 131 black or missing 0
+aligned { covered: 392, total: 520 } 88 1.3700000047683716
+aligned decoded 128 black or missing 6
+layout { covered: 349, total: 520 } 50 0.06499999761581421
+layout decoded 171 black or missing 0
+refined { covered: 315, total: 520 } 93 1.3949999809265137
+refined decoded 205 black or missing 0
+guard { covered: 354, total: 520 } 109 1.3399999737739563
+guard decoded 166 black or missing 0
+balanced { covered: 343, total: 520 } 168 1.3350000381469727
+balanced decoded 177 black or missing 0
+slots { covered: 280, total: 520 } 40 0.04500001668930054
+slots decoded 240 black or missing 0
+one-fp32 { covered: 271, total: 520 } 281 0.15500003099441528
+one-fp32 decoded 244 black or missing 0
+one-int8 { covered: 273, total: 520 } 279 0.1600000262260437
+one-int8 decoded 242 black or missing 0
+both-fp32 { covered: 352, total: 520 } 503 0.15500003099441528
+both-fp32 decoded 153 black or missing 0
+both-int8 { covered: 350, total: 520 } 499 0.15500003099441528
+both-int8 decoded 155 black or missing 0
+v3+both-int8 { covered: 382, total: 520 } 536 1.284999966621399
+v3+both-int8 decoded 122 black or missing 0
+varied { covered: 287, total: 520 } 253 0.5049999952316284
+varied decoded 233 black or missing 0
+varied+both-int8 { covered: 393, total: 520 } 533 0.6899999976158142
+varied+both-int8 decoded 127 black or missing 0
+rules { covered: 42, total: 520 } 0 0.009999990463256836
+rules decoded 478 black or missing 1
+parser2 { covered: 122, total: 520 } 20 0.014999985694885254
+parser2 decoded 398 black or missing 0
+v1 { covered: 268, total: 520 } 545 0.42500001192092896
+v1 decoded 252 black or missing 0
+compact { covered: 313, total: 520 } 553 0.5049999952316284
+compact decoded 207 black or missing 0
+subset { covered: 307, total: 520 } 548 1.0400000214576721
+subset decoded 213 black or missing 0
+standard { covered: 311, total: 520 } 531 1.1050000190734863
+standard decoded 209 black or missing 0
+v2 { covered: 311, total: 520 } 512 1.5299999713897705
+v2 decoded 209 black or missing 0
+nano { covered: 358, total: 520 } 519 17.4200000166893
+nano decoded 148 black or missing 0
+parser3 { covered: 162, total: 520 } 20 0.014999985694885254
+parser3 decoded 358 black or missing 0
+v3 { covered: 254, total: 520 } 260 1.1649999618530273
+v3 decoded 266 black or missing 4
+fp32 { covered: 376, total: 520 } 572 0.1600000262260437
+fp32 decoded 118 black or missing 13
+int8 { covered: 376, total: 520 } 574 0.20499998331069946
+int8 decoded 117 black or missing 3
+parser3+int8 { covered: 394, total: 520 } 574 0.16500002145767212
+parser3+int8 decoded 101 black or missing 0
+v3+int8 { covered: 406, total: 520 } 588 1.2400000095367432
+v3+int8 decoded 87 black or missing 7
+parser3+nano { covered: 398, total: 520 } 519 17.39500004053116
+parser3+nano decoded 110 black or missing 0
+v3+selective { covered: 319, total: 520 } 549 13.129999995231628
+v3+selective decoded 200 black or missing 16

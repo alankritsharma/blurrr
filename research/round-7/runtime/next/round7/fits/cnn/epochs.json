@@ -1,0 +1,65 @@
+{
+  "rows": 26500,
+  "device": "cpu",
+  "torch": "2.14.0",
+  "seed": 7049,
+  "epochs": [
+    {
+      "criticalRows": 0.18435754189944134,
+      "positiveRows": 0.14084507042253522,
+      "benignBytes": 0.037128949126658393,
+      "falseAlarms": 0.30132939438700146,
+      "utility": 0.09208728589548484
+    },
+    {
+      "criticalRows": 0.6461824953445066,
+      "positiveRows": 0.5341278439869989,
+      "benignBytes": 0.13893130985332952,
+      "falseAlarms": 0.6883308714918759,
+      "utility": 0.390892054535572
+    },
+    {
+      "criticalRows": 0.3780260707635009,
+      "positiveRows": 0.27193932827735645,
+      "benignBytes": 0.029938595653972194,
+      "falseAlarms": 0.2171344165435746,
+      "utility": 0.3563037946300485
+    },
+    {
+      "criticalRows": 0.6405959031657356,
+      "positiveRows": 0.542795232936078,
+      "benignBytes": 0.15732079793834114,
+      "falseAlarms": 0.7223042836041359,
+      "utility": 0.34433202044904954
+    },
+    {
+      "criticalRows": 0.4618249534450652,
+      "positiveRows": 0.3315276273022752,
+      "benignBytes": 0.028220546594126816,
+      "falseAlarms": 0.2378138847858198,
+      "utility": 0.45727937149033016
+    },
+    {
+      "criticalRows": 0.3091247672253259,
+      "positiveRows": 0.2112676056338028,
+      "benignBytes": 0.014810219210333746,
+      "falseAlarms": 0.12703101920236337,
+      "utility": 0.31747840665432664
+    },
+    {
+      "criticalRows": 0.4376163873370577,
+      "positiveRows": 0.3206933911159263,
+      "benignBytes": 0.02445833731029875,
+      "falseAlarms": 0.24076809453471196,
+      "utility": 0.43675411114429563
+    },
+    {
+      "criticalRows": 0.3687150837988827,
+      "positiveRows": 0.27085590465872156,
+      "benignBytes": 0.021905125513028537,
+      "falseAlarms": 0.26292466765140327,
+      "utility": 0.3535766706401614
+    }
+  ],
+  "chosen": 5
+}

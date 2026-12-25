@@ -1,0 +1,313 @@
+{
+  "recall6": {
+    "all": {
+      "before": {
+        "complete": 482,
+        "missing": 48,
+        "partial": 30
+      },
+      "final": {
+        "complete": 512,
+        "partial": 15,
+        "missing": 33
+      },
+      "transitions": {
+        "complete-complete": 474,
+        "missing-complete": 31,
+        "partial-complete": 7,
+        "partial-partial": 13,
+        "missing-missing": 16,
+        "partial-missing": 10,
+        "complete-missing": 7,
+        "missing-partial": 1,
+        "complete-partial": 1
+      }
+    },
+    "round4": {
+      "before": {
+        "partial": 27,
+        "missing": 46,
+        "complete": 77
+      },
+      "final": {
+        "partial": 15,
+        "complete": 102,
+        "missing": 33
+      },
+      "transitions": {
+        "partial-partial": 13,
+        "partial-complete": 4,
+        "missing-complete": 29,
+        "complete-complete": 69,
+        "missing-missing": 16,
+        "partial-missing": 10,
+        "complete-missing": 7,
+        "missing-partial": 1,
+        "complete-partial": 1
+      }
+    },
+    "password": {
+      "before": {
+        "partial": 27,
+        "missing": 24,
+        "complete": 61
+      },
+      "final": {
+        "partial": 15,
+        "complete": 65,
+        "missing": 32
+      },
+      "transitions": {
+        "partial-partial": 13,
+        "partial-complete": 4,
+        "missing-complete": 8,
+        "complete-complete": 53,
+        "missing-missing": 15,
+        "partial-missing": 10,
+        "complete-missing": 7,
+        "missing-partial": 1,
+        "complete-partial": 1
+      }
+    },
+    "spaces": {
+      "before": {
+        "partial": 24,
+        "missing": 6,
+        "complete": 14
+      },
+      "final": {
+        "partial": 13,
+        "complete": 11,
+        "missing": 20
+      },
+      "transitions": {
+        "partial-partial": 12,
+        "partial-complete": 2,
+        "missing-complete": 2,
+        "complete-complete": 7,
+        "partial-missing": 10,
+        "complete-missing": 6,
+        "missing-missing": 4,
+        "complete-partial": 1
+      }
+    },
+    "otp": {
+      "before": {
+        "missing": 22,
+        "complete": 16
+      },
+      "final": {
+        "complete": 37,
+        "missing": 1
+      },
+      "transitions": {
+        "missing-complete": 21,
+        "complete-complete": 16,
+        "missing-missing": 1
+      }
+    }
+  },
+  "gate7": {
+    "all": {
+      "before": {
+        "complete": 482,
+        "missing": 48,
+        "partial": 30
+      },
+      "final": {
+        "complete": 513,
+        "partial": 16,
+        "missing": 31
+      },
+      "transitions": {
+        "complete-complete": 475,
+        "missing-complete": 31,
+        "partial-complete": 7,
+        "partial-partial": 14,
+        "missing-missing": 16,
+        "partial-missing": 9,
+        "complete-missing": 6,
+        "missing-partial": 1,
+        "complete-partial": 1
+      }
+    },
+    "round4": {
+      "before": {
+        "partial": 27,
+        "missing": 46,
+        "complete": 77
+      },
+      "final": {
+        "partial": 16,
+        "complete": 103,
+        "missing": 31
+      },
+      "transitions": {
+        "partial-partial": 14,
+        "partial-complete": 4,
+        "missing-complete": 29,
+        "complete-complete": 70,
+        "missing-missing": 16,
+        "partial-missing": 9,
+        "complete-missing": 6,
+        "missing-partial": 1,
+        "complete-partial": 1
+      }
+    },
+    "password": {
+      "before": {
+        "partial": 27,
+        "missing": 24,
+        "complete": 61
+      },
+      "final": {
+        "partial": 16,
+        "complete": 66,
+        "missing": 30
+      },
+      "transitions": {
+        "partial-partial": 14,
+        "partial-complete": 4,
+        "missing-complete": 8,
+        "complete-complete": 54,
+        "missing-missing": 15,
+        "partial-missing": 9,
+        "complete-missing": 6,
+        "missing-partial": 1,
+        "complete-partial": 1
+      }
+    },
+    "spaces": {
+      "before": {
+        "partial": 24,
+        "missing": 6,
+        "complete": 14
+      },
+      "final": {
+        "partial": 14,
+        "complete": 12,
+        "missing": 18
+      },
+      "transitions": {
+        "partial-partial": 13,
+        "partial-complete": 2,
+        "missing-complete": 2,
+        "complete-complete": 8,
+        "partial-missing": 9,
+        "complete-missing": 5,
+        "missing-missing": 4,
+        "complete-partial": 1
+      }
+    },
+    "otp": {
+      "before": {
+        "missing": 22,
+        "complete": 16
+      },
+      "final": {
+        "complete": 37,
+        "missing": 1
+      },
+      "transitions": {
+        "missing-complete": 21,
+        "complete-complete": 16,
+        "missing-missing": 1
+      }
+    }
+  },
+  "refit7": {
+    "all": {
+      "before": {
+        "complete": 516,
+        "partial": 28,
+        "missing": 16
+      },
+      "final": {
+        "complete": 528,
+        "missing": 18,
+        "partial": 14
+      },
+      "transitions": {
+        "complete-complete": 507,
+        "partial-complete": 8,
+        "missing-complete": 13,
+        "missing-missing": 3,
+        "partial-partial": 14,
+        "partial-missing": 6,
+        "complete-missing": 9
+      }
+    },
+    "round4": {
+      "before": {
+        "complete": 118,
+        "missing": 9,
+        "partial": 23
+      },
+      "final": {
+        "complete": 119,
+        "missing": 17,
+        "partial": 14
+      },
+      "transitions": {
+        "complete-complete": 109,
+        "missing-complete": 7,
+        "partial-complete": 3,
+        "missing-missing": 2,
+        "partial-partial": 14,
+        "partial-missing": 6,
+        "complete-missing": 9
+      }
+    },
+    "password": {
+      "before": {
+        "complete": 87,
+        "partial": 23,
+        "missing": 2
+      },
+      "final": {
+        "complete": 81,
+        "missing": 17,
+        "partial": 14
+      },
+      "transitions": {
+        "complete-complete": 78,
+        "partial-complete": 3,
+        "missing-missing": 2,
+        "partial-partial": 14,
+        "partial-missing": 6,
+        "complete-missing": 9
+      }
+    },
+    "spaces": {
+      "before": {
+        "complete": 23,
+        "partial": 21
+      },
+      "final": {
+        "complete": 19,
+        "missing": 13,
+        "partial": 12
+      },
+      "transitions": {
+        "complete-complete": 16,
+        "partial-complete": 3,
+        "partial-missing": 6,
+        "complete-missing": 7,
+        "partial-partial": 12
+      }
+    },
+    "otp": {
+      "before": {
+        "complete": 31,
+        "missing": 7
+      },
+      "final": {
+        "complete": 38
+      },
+      "transitions": {
+        "complete-complete": 31,
+        "missing-complete": 7
+      }
+    }
+  }
+}
