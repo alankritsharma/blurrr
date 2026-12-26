@@ -1,0 +1,11 @@
+import {read,digest} from '../chrome/host.mjs';
+import {writeFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+const p='next/round10/';
+export const models=read(p+'roster.json'),finalists=['baseline','adaptive'];
+const files=['models.mjs','relations.mjs','roster.json','verifier/index.mjs','verifier/calibration.json','verifier/detector.json','verifier/review.json','experts/index.mjs','experts/otp.json','experts/password.json','experts/train.jsonl','experts/dev.jsonl','mini/infer.mjs','mini/w48-1001.bin','mini/calibration.json','browser/context.mjs','browser/graph.json','browser/tree.json','../round9/models.mjs','../round9/config.json','../round9/freeze.json','../round9/blind/test.jsonl','../round7/blind/test.jsonl','../round7/v3/data/test-round4.jsonl'];
+const plan={models,finalists,primary:'adaptive',criteria:'No regression, zero leaks required for release, then readability and p95.',hashes:Object.fromEntries(files.map(f=>[f,digest(p+f)])),blind:'05020e96ce76b355550570ccfa6606d131e25c8ab68c3118b07a2e40c546d072',replay:'795cff4de8e2ec433b6ea6d88f590bb8fafafcd42082bd03e489b59a4f757cc3'};
+if(process.argv.includes('--freeze'))writeFileSync(p+'freeze.json',JSON.stringify(plan,null,2),{flag:'wx'});
+assert.deepEqual(plan,read(p+'freeze.json'));
+export const lock=digest(p+'freeze.json');
+assert.equal(plan.blind,digest(p+'blind/test.jsonl'));assert.equal(plan.replay,digest(p+'blind/test-replay.json'));

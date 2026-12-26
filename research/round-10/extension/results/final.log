@@ -1,0 +1,289 @@
+initial masks {
+  all: 10822,
+  project: 537,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 269
+}
+identical release value with OTP metadata {
+  all: 10762,
+  project: 553,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 0
+}
+approved single OTP reveal {
+  all: 11043,
+  project: 553,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+role update revokes reveal {
+  all: 10762,
+  project: 553,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 0
+}
+restored public role {
+  all: 11043,
+  project: 553,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+temporary owner reveal {
+  all: 12277,
+  project: 553,
+  key: 0,
+  user: 372,
+  domain: 862,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+automatic expiry {
+  all: 11043,
+  project: 553,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+branch 0 MASK {
+  all: 12038,
+  project: 553,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+branch 2 HOLD {
+  all: 11043,
+  project: 553,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+branch 1 SHOW {
+  all: 12906,
+  project: 553,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 702,
+  release: 281
+}
+scoped message reveal {
+  all: 12739,
+  project: 553,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 702,
+  release: 281
+}
+message update revokes reveal {
+  all: 11043,
+  project: 553,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+selected domain {
+  all: 11909,
+  project: 553,
+  key: 0,
+  user: 0,
+  domain: 866,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+redact again {
+  all: 11043,
+  project: 553,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+first occurrence {
+  all: 12277,
+  project: 553,
+  key: 0,
+  user: 372,
+  domain: 862,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+recycled field cancels reveal {
+  all: 11155,
+  project: 576,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+manual whole field {
+  all: 9968,
+  project: 0,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+return to automatic {
+  all: 11043,
+  project: 553,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+credential rejected {
+  all: 11043,
+  project: 553,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+credential approved {
+  all: 11926,
+  project: 553,
+  key: 883,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+emergency blackout {
+  all: 0,
+  project: 0,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 0
+}
+resume with masks {
+  all: 11043,
+  project: 553,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+20 reveal cycles {
+  all: 11043,
+  project: 553,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 281
+}
+missing heartbeat {
+  all: 0,
+  project: 0,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 0
+}
+Freeze state 11043
+Lifecycle freeze event false
+silent worker timeout {
+  all: 0,
+  project: 0,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 0
+}
+navigation {
+  all: 0,
+  project: 0,
+  key: 0,
+  user: 0,
+  domain: 0,
+  copy: 0,
+  password: 0,
+  message: 0,
+  release: 0
+}
+Passed 26 checks

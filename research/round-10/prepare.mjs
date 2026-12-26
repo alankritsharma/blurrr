@@ -1,0 +1,10 @@
+import '../round-9/prepare.mjs';
+import {cpSync,readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+import {gunzipSync} from 'node:zlib';
+const src='research/round-10/',p='.cache/round89/next/round10/';
+cpSync(src,p,{recursive:true});
+for(const f of ['','../round7/','experts/','browser/'])mkdirSync(p+f+'.cache',{recursive:true});
+for(const [a,b] of Object.entries({'train.json':'.cache/train.json','mini-dev.json':'../round7/.cache/dev.json','verifier.json':'.cache/verifier.json','password.bin':'experts/.cache/password.bin','otp.bin':'experts/.cache/otp.bin'}))writeFileSync(p+b,gunzipSync(readFileSync(src+'data/'+a+'.gz')));
+cpSync(src+'data/browser-train.json',p+'browser/.cache/train.json');
+cpSync(src+'data/shape.json',p+'experts/.cache/shape.json');
+cpSync(src+'mini/fp32/w48-1001-ref.json',p+'.cache/w48-1001-ref.json');

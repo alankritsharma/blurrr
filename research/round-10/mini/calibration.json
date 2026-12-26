@@ -1,0 +1,122 @@
+[
+  {
+    "cut": 1,
+    "coverage": {
+      "covered": 896,
+      "total": 2560
+    },
+    "alarms": 589,
+    "loss": 0.043197122367909964,
+    "utility": 0.2191975925034208
+  },
+  {
+    "cut": 1.5,
+    "coverage": {
+      "covered": 864,
+      "total": 2560
+    },
+    "alarms": 530,
+    "loss": 0.03936506693040609,
+    "utility": 0.21905755462867177
+  },
+  {
+    "cut": 2,
+    "coverage": {
+      "covered": 830,
+      "total": 2560
+    },
+    "alarms": 464,
+    "loss": 0.03553301149290221,
+    "utility": 0.2189207269705832
+  },
+  {
+    "cut": 2.5,
+    "coverage": {
+      "covered": 797,
+      "total": 2560
+    },
+    "alarms": 419,
+    "loss": 0.03207959185671899,
+    "utility": 0.2162531899605323
+  },
+  {
+    "cut": 3,
+    "coverage": {
+      "covered": 768,
+      "total": 2560
+    },
+    "alarms": 365,
+    "loss": 0.028877508054171032,
+    "utility": 0.2157797409071633
+  },
+  {
+    "cut": 0.5,
+    "coverage": {
+      "covered": 921,
+      "total": 2560
+    },
+    "alarms": 671,
+    "loss": 0.04741434181020554,
+    "utility": 0.21344799723052654
+  },
+  {
+    "cut": 0,
+    "coverage": {
+      "covered": 939,
+      "total": 2560
+    },
+    "alarms": 739,
+    "loss": 0.05168052277853396,
+    "utility": 0.20645950510190397
+  },
+  {
+    "cut": 4,
+    "coverage": {
+      "covered": 680,
+      "total": 2560
+    },
+    "alarms": 281,
+    "loss": 0.022626753230644694,
+    "utility": 0.20019439574237813
+  },
+  {
+    "cut": -1,
+    "coverage": {
+      "covered": 997,
+      "total": 2560
+    },
+    "alarms": 892,
+    "loss": 0.06136184852609486,
+    "utility": 0.1974477074592701
+  },
+  {
+    "cut": -2,
+    "coverage": {
+      "covered": 1073,
+      "total": 2560
+    },
+    "alarms": 1043,
+    "loss": 0.0737719633245529,
+    "utility": 0.19159810773076497
+  },
+  {
+    "cut": -3,
+    "coverage": {
+      "covered": 1152,
+      "total": 2560
+    },
+    "alarms": 1203,
+    "loss": 0.08960938494530997,
+    "utility": 0.18077083106167646
+  },
+  {
+    "cut": 5,
+    "coverage": {
+      "covered": 576,
+      "total": 2560
+    },
+    "alarms": 192,
+    "loss": 0.01684602905703365,
+    "utility": 0.17821433332890602
+  }
+]

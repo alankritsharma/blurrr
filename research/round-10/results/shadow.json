@@ -1,0 +1,27 @@
+{
+  "main": {
+    "rows": 1280,
+    "suggestions": 0,
+    "wouldExpose": 0,
+    "cleanRestored": 0
+  },
+  "target": {
+    "rows": 800,
+    "suggestions": 0,
+    "wouldExpose": 0,
+    "cleanRestored": 0
+  },
+  "previous": {
+    "rows": 6000,
+    "suggestions": 100,
+    "wouldExpose": 0,
+    "cleanRestored": 0
+  },
+  "blind": {
+    "rows": 10000,
+    "suggestions": 0,
+    "wouldExpose": 0,
+    "cleanRestored": 0
+  },
+  "exactOverlap": 0
+}

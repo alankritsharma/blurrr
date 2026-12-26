@@ -1,0 +1,181 @@
+{
+  "models": {
+    "baseline": {
+      "base": "noVerifier",
+      "bytes": 937363
+    },
+    "fixed": {
+      "base": "fixed",
+      "bytes": 299772
+    },
+    "span": {
+      "base": "span",
+      "bytes": 333651
+    },
+    "large": {
+      "base": "large",
+      "bytes": 2591303
+    },
+    "legacyWide": {
+      "base": "noContextGate",
+      "bytes": 906950
+    },
+    "legacyXL": {
+      "base": "xl",
+      "bytes": 3592135
+    },
+    "specialist": {
+      "expert": "both",
+      "bytes": 91224
+    },
+    "words": {
+      "base": "noVerifier",
+      "expert": "password",
+      "bytes": 983083
+    },
+    "otp": {
+      "base": "noVerifier",
+      "expert": "otp",
+      "bytes": 982867
+    },
+    "rules": {
+      "base": "noVerifier",
+      "expert": "rules",
+      "bytes": 937363
+    },
+    "paired": {
+      "base": "noVerifier",
+      "expert": "both",
+      "bytes": 1028587
+    },
+    "grammar": {
+      "base": "noVerifier",
+      "extra": "all",
+      "bytes": 937363
+    },
+    "tech": {
+      "base": "noVerifier",
+      "extra": "tech",
+      "bytes": 937363
+    },
+    "phrases": {
+      "base": "noVerifier",
+      "extra": "words",
+      "bytes": 937363
+    },
+    "tiny": {
+      "base": "fixed",
+      "expert": "both",
+      "extra": "all",
+      "bytes": 390996
+    },
+    "compact": {
+      "base": "span",
+      "expert": "both",
+      "extra": "all",
+      "bytes": 424875
+    },
+    "adaptive": {
+      "base": "noVerifier",
+      "expert": "both",
+      "extra": "all",
+      "review": true,
+      "bytes": 1107664
+    },
+    "mini": {
+      "mini": "always",
+      "cut": 1,
+      "bytes": 540488
+    },
+    "newMini": {
+      "base": "span",
+      "expert": "both",
+      "extra": "all",
+      "mini": "cue",
+      "cut": 1,
+      "bytes": 965363
+    },
+    "edge": {
+      "base": "noVerifier",
+      "expert": "both",
+      "extra": "all",
+      "mini": "edge",
+      "cut": 1,
+      "bytes": 1569075
+    },
+    "plus": {
+      "base": "noVerifier",
+      "expert": "both",
+      "extra": "all",
+      "mini": "cue",
+      "cut": 1,
+      "bytes": 1569075
+    },
+    "pro": {
+      "base": "large",
+      "expert": "both",
+      "extra": "all",
+      "bytes": 2682527
+    },
+    "xl": {
+      "base": "xl",
+      "expert": "both",
+      "extra": "all",
+      "bytes": 3683359
+    },
+    "wide": {
+      "base": "noContextGate",
+      "expert": "both",
+      "extra": "all",
+      "bytes": 998174
+    },
+    "medium": {
+      "base": "medium",
+      "expert": "both",
+      "extra": "all",
+      "bytes": 1331705
+    },
+    "always": {
+      "base": "noVerifier",
+      "expert": "both",
+      "extra": "all",
+      "mini": "always",
+      "cut": 1,
+      "bytes": 1569075
+    }
+  },
+  "finalists": [
+    "baseline",
+    "adaptive"
+  ],
+  "primary": "adaptive",
+  "criteria": "No regression, zero leaks required for release, then readability and p95.",
+  "hashes": {
+    "models.mjs": "b54b8025b155d22de6964228c21635bda617fa5ecc1bf4eab7c6250296d561cb",
+    "relations.mjs": "f6b15f6a164182bfecf32f891eaadfda48a31177c1487b1733365bfc08fbab68",
+    "roster.json": "154c3a5c61bc8ddd5d148fd85335ea780afc12c49dcf93b7fa3ccce94c2fd934",
+    "verifier/index.mjs": "7aee9556b95ab7a397e9b1bf09a3185507113856ff1f6e7dd12462169214d01f",
+    "verifier/calibration.json": "f5ae61a9f85fd1eafb027f8f9cf3485f237f27d3957eeaa7b9efc35152eab909",
+    "verifier/detector.json": "576677b9f8f137d3580a7e623dc24c5d8f29c619e27bcebd16b8902198d64995",
+    "verifier/review.json": "c556ba9fd7dc993e69f31fbe5ca0ac78860df085262f53d276714aa66687fa00",
+    "experts/index.mjs": "da2aafaf7b433d4b0f817497ffe786ef6915707c033ffaee25fc734c18dcf191",
+    "experts/otp.json": "629989594c3767d729ad60af3ca3f91d95a4077c1cf1dafb21c991be7924f43e",
+    "experts/password.json": "dfb5cd8c21202b80926b321825b0800e517a95d10a9fd57565e8e43a0616c3fe",
+    "experts/train.jsonl": "a13eaa53db0151f2ba732c83eaec1edf7f3849bec9582b6f0ec6f8c29bd8c488",
+    "experts/dev.jsonl": "24160c950e6a8981e13b42500035d5475d26d9c05e834554468bbf76055cdc1f",
+    "mini/infer.mjs": "675cda25b0a8f2f47f047763a2d8e29e1d5fa16928786229d3ea473dbd93a89c",
+    "mini/w48-1001.bin": "a40faf6516b4bb7396a43d4200c970af735d3db77515ee8cdea92f475248d7aa",
+    "mini/calibration.json": "2578cf620f335e73c697b7463671395f93d924ef7db0ddcaf771e5c2374ec008",
+    "browser/context.mjs": "d68424e460961b0cfd411cd2ef980907fbf6e3ac26b87aed18c013ac8b43b383",
+    "browser/graph.json": "31f465d225583914165f63222704e1413fe3ac8cedc255b7bc0b0e3ceb885198",
+    "browser/tree.json": "6c2167078e03f3a4cd4316944cdc7bb5c3e4470758ffc857c3cb24ae2acb9cb2",
+    "../round9/models.mjs": "c49f025e1c5d2296cc034471b368db6793f268943c04ab81d953f19241601484",
+    "../round9/config.json": "acfa85351bf555d14977768c9667883cae71b962eacb7eb2aed513501ddd615b",
+    "../round9/freeze.json": "9678e5a61f894ebaa535a27d14d95210be88de46faa06a698402856174d10442",
+    "../round9/blind/test.jsonl": "711e2205d3be785bb2c929a46b3a50fc58fec27588a474fd92b1c4f6f00d42d3",
+    "../round7/blind/test.jsonl": "172d5d9ca9bd947b58cb802fe81a052a58fcac752e8abf00145a2b64e07e678d",
+    "../round7/v3/data/test-round4.jsonl": "b8194fe98a9296481a4c07b7257b89cff033b364302cb33aadbeafc280aa1902"
+  },
+  "blind": "05020e96ce76b355550570ccfa6606d131e25c8ab68c3118b07a2e40c546d072",
+  "replay": "795cff4de8e2ec433b6ea6d88f590bb8fafafcd42082bd03e489b59a4f757cc3"
+}

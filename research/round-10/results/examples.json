@@ -1,0 +1,2000 @@
+[
+  {
+    "text": "Server: https://gast:ADB7J5d_168@files.invalid/",
+    "app": "cane",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "connection",
+        "start": 21,
+        "end": 32
+      }
+    ],
+    "baseline": [
+      {
+        "start": 21,
+        "end": 37
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 21,
+        "end": 37
+      }
+    ]
+  },
+  {
+    "text": "✉️ Post 141\n4402·456\nDein Einmalcode für diesen Browser.",
+    "app": "studio",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "otp",
+        "start": 12,
+        "end": 20
+      }
+    ],
+    "baseline": [
+      {
+        "start": 12,
+        "end": 20
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 12,
+        "end": 20
+      }
+    ]
+  },
+  {
+    "text": "✉️ Post 871\nBestätigungscode: 88444360",
+    "app": "tide",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "otp",
+        "start": 30,
+        "end": 38
+      }
+    ],
+    "baseline": [
+      {
+        "start": 30,
+        "end": 38
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 30,
+        "end": 38
+      }
+    ]
+  },
+  {
+    "text": "Bank sign-in\n304380\nDon't give this number to anyone.",
+    "app": "barge",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "otp",
+        "start": 13,
+        "end": 19
+      }
+    ],
+    "baseline": [
+      {
+        "start": 13,
+        "end": 19
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 13,
+        "end": 19
+      }
+    ]
+  },
+  {
+    "text": "🧩 Room 739\nYLCxKJZ_546  ← guest Wi-Fi key",
+    "app": "bracket",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "password",
+        "start": 12,
+        "end": 23
+      }
+    ],
+    "baseline": [
+      {
+        "start": 12,
+        "end": 24
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 12,
+        "end": 24
+      }
+    ]
+  },
+  {
+    "text": "Platz 17 · zum Öffnen des Tresors 516·994 eingeben.",
+    "app": "pollen",
+    "category": "Missed",
+    "spans": [
+      {
+        "label": "otp",
+        "start": 34,
+        "end": 41
+      }
+    ],
+    "baseline": [],
+    "adaptive": []
+  },
+  {
+    "text": "Bereich · TSR\nÖffne die Karte mit dem Passwort „Blume Brot Blatt“.",
+    "app": "coast",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "password",
+        "start": 48,
+        "end": 64
+      }
+    ],
+    "baseline": [
+      {
+        "start": 10,
+        "end": 13
+      },
+      {
+        "start": 48,
+        "end": 64
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 10,
+        "end": 13
+      },
+      {
+        "start": 48,
+        "end": 64
+      }
+    ]
+  },
+  {
+    "text": "Memo 52\nInvitation link: https://app.invalid/join?invite=N8phxLsDHSPw6adbXeamBauZ",
+    "app": "ash",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "link",
+        "start": 57,
+        "end": 81
+      }
+    ],
+    "baseline": [
+      {
+        "start": 57,
+        "end": 81
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 57,
+        "end": 81
+      }
+    ]
+  },
+  {
+    "text": "Memo 815\ntoken_type=Bearer  access_token=Q5dJx-_0dQcm-EuPEwDjds19Z2",
+    "app": "mallet",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "bearer",
+        "start": 41,
+        "end": 67
+      }
+    ],
+    "baseline": [
+      {
+        "start": 0,
+        "end": 8
+      },
+      {
+        "start": 28,
+        "end": 67
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 0,
+        "end": 8
+      },
+      {
+        "start": 28,
+        "end": 67
+      }
+    ]
+  },
+  {
+    "text": "The password for booth 31 is warm cap apple.",
+    "app": "arbor",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "password",
+        "start": 29,
+        "end": 43
+      }
+    ],
+    "baseline": [
+      {
+        "start": 13,
+        "end": 44
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 13,
+        "end": 44
+      }
+    ]
+  },
+  {
+    "text": "Window · HBK\nSample PIN for the manual\n33 75 45",
+    "app": "lamp",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 0,
+        "end": 12
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 0,
+        "end": 12
+      }
+    ]
+  },
+  {
+    "text": "🧩 Room 478\nDesk 17 · dial 418–9821 to unlock the safe.",
+    "app": "pollen",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "otp",
+        "start": 27,
+        "end": 35
+      }
+    ],
+    "baseline": [
+      {
+        "start": 27,
+        "end": 35
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 27,
+        "end": 35
+      }
+    ]
+  },
+  {
+    "text": "✉️ Post 904\nSet-Cookie: auth=GNqJuaeuKMHsVfR6; Secure; HttpOnly",
+    "app": "alpine",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "cookie",
+        "start": 24,
+        "end": 45
+      }
+    ],
+    "baseline": [
+      {
+        "start": 24,
+        "end": 63
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 24,
+        "end": 63
+      }
+    ]
+  },
+  {
+    "text": "✉️ Mail · TNP\nFind the kiosk by its inventory tag HCAskWm_079",
+    "app": "kiosk",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 10,
+        "end": 13
+      },
+      {
+        "start": 50,
+        "end": 61
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 10,
+        "end": 13
+      },
+      {
+        "start": 50,
+        "end": 61
+      }
+    ]
+  },
+  {
+    "text": "🧩 Raum 169\nTisch Berg\nDamit meldest du dich im Portal an.",
+    "app": "ivory",
+    "category": "Missed",
+    "spans": [
+      {
+        "label": "password",
+        "start": 12,
+        "end": 22
+      }
+    ],
+    "baseline": [],
+    "adaptive": []
+  },
+  {
+    "text": "Records 279\nAPI key = hjZ_n7VFr2kdD_6SY3V-BAt",
+    "app": "drift",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "api_key",
+        "start": 22,
+        "end": 45
+      }
+    ],
+    "baseline": [
+      {
+        "start": 22,
+        "end": 45
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 22,
+        "end": 45
+      }
+    ]
+  },
+  {
+    "text": "One-time PIN\n68 70 11",
+    "app": "lamp",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "otp",
+        "start": 13,
+        "end": 21
+      }
+    ],
+    "baseline": [
+      {
+        "start": 13,
+        "end": 21
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 13,
+        "end": 21
+      }
+    ]
+  },
+  {
+    "text": "Fenster · TKP\nWind Höhe Dach Rand\nRohr Korn Blau Damm\nHof Lehm Rast Fuß\nWiederherstellungswörter offline aufbewahren.",
+    "app": "plank",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "password",
+        "start": 14,
+        "end": 71
+      }
+    ],
+    "baseline": [
+      {
+        "start": 0,
+        "end": 71
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 0,
+        "end": 71
+      }
+    ]
+  },
+  {
+    "text": "export API_KEY='te589d6MnK3XewB7-aqLMndMEE'",
+    "app": "rail",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "api_key",
+        "start": 16,
+        "end": 42
+      }
+    ],
+    "baseline": [
+      {
+        "start": 15,
+        "end": 43
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 15,
+        "end": 43
+      }
+    ]
+  },
+  {
+    "text": "Büro · UJH\nMit dem Zugangswort JNzL7qw_935 am Terminal anmelden",
+    "app": "kiosk",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "password",
+        "start": 31,
+        "end": 42
+      }
+    ],
+    "baseline": [
+      {
+        "start": 31,
+        "end": 63
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 31,
+        "end": 63
+      }
+    ]
+  },
+  {
+    "text": "Büro 528\n95784744 ist deine Ticketnummer. Doppelte E-Mails ignorieren.",
+    "app": "frost",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 9,
+        "end": 17
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 9,
+        "end": 17
+      }
+    ]
+  },
+  {
+    "text": "Panel 881\nTo sign on, enter 318538 before the timer ends.",
+    "app": "ring",
+    "category": "Missed",
+    "spans": [
+      {
+        "label": "otp",
+        "start": 28,
+        "end": 34
+      }
+    ],
+    "baseline": [],
+    "adaptive": []
+  },
+  {
+    "text": "redis://:BS1MqL2_619@cache.invalid:6379/0\nTest connection",
+    "app": "tower",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "connection",
+        "start": 9,
+        "end": 20
+      }
+    ],
+    "baseline": [
+      {
+        "start": 9,
+        "end": 34
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 9,
+        "end": 34
+      }
+    ]
+  },
+  {
+    "text": "Notiz 131\nZugang bis 14:50\nAnmeldenummer  021–9185",
+    "app": "zinc",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "otp",
+        "start": 42,
+        "end": 50
+      }
+    ],
+    "baseline": [
+      {
+        "start": 42,
+        "end": 50
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 42,
+        "end": 50
+      }
+    ]
+  },
+  {
+    "text": "✉️ Mail · FLK\nEnter YVC-5525 to authenticate the reader.",
+    "app": "shelf",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "otp",
+        "start": 20,
+        "end": 28
+      }
+    ],
+    "baseline": [
+      {
+        "start": 20,
+        "end": 28
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 20,
+        "end": 28
+      }
+    ]
+  },
+  {
+    "text": "🧩 Raum · HSR\nSicherungspasswort\nAVLmaqH_569\nAm Donnerstag geändert",
+    "app": "vent",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "password",
+        "start": 33,
+        "end": 44
+      }
+    ],
+    "baseline": [
+      {
+        "start": 0,
+        "end": 13
+      },
+      {
+        "start": 33,
+        "end": 44
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 0,
+        "end": 13
+      },
+      {
+        "start": 33,
+        "end": 44
+      }
+    ]
+  },
+  {
+    "text": "✉️ Mail 566\n9512–7367\nYour browser error code.",
+    "app": "studio",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 8,
+        "end": 21
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 8,
+        "end": 21
+      }
+    ]
+  },
+  {
+    "text": "Records 842\nParser tutorial → sample auth=sCGJ4EFQZUtPh7fa; Secure; HttpOnly",
+    "app": "alpine",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 30,
+        "end": 76
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 30,
+        "end": 76
+      }
+    ]
+  },
+  {
+    "text": "Kauf freigeben\nTAN 54 92 43\nNoch 60 Sekunden",
+    "app": "locomotive",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "otp",
+        "start": 19,
+        "end": 27
+      }
+    ],
+    "baseline": [
+      {
+        "start": 15,
+        "end": 27
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 15,
+        "end": 27
+      }
+    ]
+  },
+  {
+    "text": "Bereich · CAG\nNutze den Kopplungscode „QCA-5026“ auf deinem Tablet.",
+    "app": "cement",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "otp",
+        "start": 39,
+        "end": 47
+      }
+    ],
+    "baseline": [
+      {
+        "start": 39,
+        "end": 47
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 39,
+        "end": 47
+      }
+    ]
+  },
+  {
+    "text": "🧩 Raum · CHX\nKennwortrichtlinie, Revision: JJ1b15u_290",
+    "app": "atlas",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 44,
+        "end": 55
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 44,
+        "end": 55
+      }
+    ]
+  },
+  {
+    "text": "Kennwort für Downloads\nNetz Herd\n[Kopieren]",
+    "app": "cedar",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "password",
+        "start": 23,
+        "end": 32
+      }
+    ],
+    "baseline": [
+      {
+        "start": 23,
+        "end": 32
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 23,
+        "end": 32
+      }
+    ]
+  },
+  {
+    "text": "Memo 415\nKeys lost?\nYour recovery phrase is: goldfish dogberry tiny wire",
+    "app": "depot",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "password",
+        "start": 45,
+        "end": 72
+      }
+    ],
+    "baseline": [
+      {
+        "start": 45,
+        "end": 72
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 45,
+        "end": 72
+      }
+    ]
+  },
+  {
+    "text": "🧩 Raum · MAX\nAnmeldung freigeben\nJetzt 81 70 30 eintippen.",
+    "app": "drum",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "otp",
+        "start": 40,
+        "end": 48
+      }
+    ],
+    "baseline": [
+      {
+        "start": 40,
+        "end": 48
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 40,
+        "end": 48
+      }
+    ]
+  },
+  {
+    "text": "Bereich 214\nSitzung 38\nSicherheitscode: 866–1422\n[Erneut senden]",
+    "app": "crate",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "otp",
+        "start": 40,
+        "end": 48
+      }
+    ],
+    "baseline": [
+      {
+        "start": 40,
+        "end": 48
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 40,
+        "end": 48
+      }
+    ]
+  },
+  {
+    "text": "Fenster · YJH\nSchütze die Aufnahme mit dieser Passphrase\nEisen Mond Damm",
+    "app": "signal",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "password",
+        "start": 57,
+        "end": 72
+      }
+    ],
+    "baseline": [
+      {
+        "start": 0,
+        "end": 13
+      },
+      {
+        "start": 57,
+        "end": 72
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 0,
+        "end": 13
+      },
+      {
+        "start": 57,
+        "end": 72
+      }
+    ]
+  },
+  {
+    "text": "Panel · TRP\n2474413 is your OTP. Ignore unsolicited requests.",
+    "app": "frost",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "otp",
+        "start": 12,
+        "end": 19
+      }
+    ],
+    "baseline": [
+      {
+        "start": 12,
+        "end": 19
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 12,
+        "end": 19
+      }
+    ]
+  },
+  {
+    "text": "Bereich · HFW\nAutorisierung: Bearer aHuf-2g4U7BrPAWpRhdmZY",
+    "app": "wire",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "bearer",
+        "start": 36,
+        "end": 58
+      }
+    ],
+    "baseline": [
+      {
+        "start": 36,
+        "end": 58
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 36,
+        "end": 58
+      }
+    ]
+  },
+  {
+    "text": "If they ask for the watchword, reply with rail mint bow mirror.",
+    "app": "ferry",
+    "category": "Missed",
+    "spans": [
+      {
+        "label": "password",
+        "start": 42,
+        "end": 62
+      }
+    ],
+    "baseline": [],
+    "adaptive": []
+  },
+  {
+    "text": "Memo · ADP\nPaste 3F6dAJw-VA2QBVU1wu7Mxl9Gv into the API key field.",
+    "app": "cotton",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "api_key",
+        "start": 17,
+        "end": 42
+      }
+    ],
+    "baseline": [
+      {
+        "start": 16,
+        "end": 42
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 16,
+        "end": 42
+      }
+    ]
+  },
+  {
+    "text": "Password: UNYHLfY_920",
+    "app": "atlas",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "password",
+        "start": 10,
+        "end": 21
+      }
+    ],
+    "baseline": [
+      {
+        "start": 10,
+        "end": 21
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 10,
+        "end": 21
+      }
+    ]
+  },
+  {
+    "text": "The passphrase is lake flea for both boxes.",
+    "app": "carton",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "password",
+        "start": 18,
+        "end": 27
+      }
+    ],
+    "baseline": [
+      {
+        "start": 18,
+        "end": 43
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 18,
+        "end": 43
+      }
+    ]
+  },
+  {
+    "text": "Notiz · DCV\nBankverzeichnis\n205434\nDiese Filialnummer dem Kurier nennen.",
+    "app": "barge",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 28,
+        "end": 34
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 28,
+        "end": 34
+      }
+    ]
+  },
+  {
+    "text": "Session 38\nStatus code: 5086–015\n[Refresh]",
+    "app": "crate",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 24,
+        "end": 32
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 24,
+        "end": 32
+      }
+    ]
+  },
+  {
+    "text": "Memo 493\nSeed phrase\nsage hill paper pine\nhere tulip point stone\nnote heat tiny tulip",
+    "app": "sand",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "password",
+        "start": 21,
+        "end": 85
+      }
+    ],
+    "baseline": [
+      {
+        "start": 21,
+        "end": 85
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 21,
+        "end": 85
+      }
+    ]
+  },
+  {
+    "text": "Say “point lake seed” to gain entry.",
+    "app": "press",
+    "category": "Missed",
+    "spans": [
+      {
+        "label": "password",
+        "start": 5,
+        "end": 20
+      }
+    ],
+    "baseline": [],
+    "adaptive": []
+  },
+  {
+    "text": "✉️ Post · DMU\nZum Einloggen 79933091 vor Ablauf der Zeit eingeben.",
+    "app": "ring",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "otp",
+        "start": 28,
+        "end": 36
+      }
+    ],
+    "baseline": [
+      {
+        "start": 28,
+        "end": 36
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 28,
+        "end": 36
+      }
+    ]
+  },
+  {
+    "text": "Mit diesen Wörtern das Logbuch entschlüsseln\nNetz Birne Salz Punkt",
+    "app": "iceberg",
+    "category": "Missed",
+    "spans": [
+      {
+        "label": "password",
+        "start": 45,
+        "end": 66
+      }
+    ],
+    "baseline": [],
+    "adaptive": []
+  },
+  {
+    "text": "Privater Dienstschlüssel\nhFURfY7APvaht_a7cYY8arD\n[Widerrufen]",
+    "app": "pool",
+    "category": "Missed",
+    "spans": [
+      {
+        "label": "api_key",
+        "start": 25,
+        "end": 48
+      }
+    ],
+    "baseline": [],
+    "adaptive": []
+  },
+  {
+    "text": "Records · UFL\nPassword reset\nhttps://demo.invalid/reset?token=gjYF0Sp5GEBTPT-vm6hj",
+    "app": "circuit",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "link",
+        "start": 62,
+        "end": 82
+      }
+    ],
+    "baseline": [
+      {
+        "start": 29,
+        "end": 82
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 29,
+        "end": 82
+      }
+    ]
+  },
+  {
+    "text": "Panel · MAY\nPostal code: 7331987",
+    "app": "tide",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 25,
+        "end": 32
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 25,
+        "end": 32
+      }
+    ]
+  },
+  {
+    "text": "🧩 Raum 617\nBankanmeldung\n277266\nDiese Nummer niemandem nennen.",
+    "app": "barge",
+    "category": "Missed",
+    "spans": [
+      {
+        "label": "otp",
+        "start": 26,
+        "end": 32
+      }
+    ],
+    "baseline": [],
+    "adaptive": []
+  },
+  {
+    "text": "Büro 768\n186512  •  Identität bestätigen  •  einmal nutzbar",
+    "app": "salt",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "otp",
+        "start": 9,
+        "end": 15
+      }
+    ],
+    "baseline": [
+      {
+        "start": 9,
+        "end": 15
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 9,
+        "end": 15
+      }
+    ]
+  },
+  {
+    "text": "Dateityp: Banner  Datei-ID: SGNqlzKD5NcWWW4edHBUek",
+    "app": "mallet",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 28,
+        "end": 50
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 28,
+        "end": 50
+      }
+    ]
+  },
+  {
+    "text": "Archivzugang → Ordner → CZESMln_374",
+    "app": "rack",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 22,
+        "end": 35
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 22,
+        "end": 35
+      }
+    ]
+  },
+  {
+    "text": "Panel · NQR\nX39W98v3ef235uR_Q1-Aqdp  ← secret API credential",
+    "app": "violet",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "api_key",
+        "start": 12,
+        "end": 35
+      }
+    ],
+    "baseline": [
+      {
+        "start": 12,
+        "end": 35
+      },
+      {
+        "start": 46,
+        "end": 60
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 12,
+        "end": 35
+      },
+      {
+        "start": 46,
+        "end": 60
+      }
+    ]
+  },
+  {
+    "text": "Panel · APK\nBY1YVkw_067 is my temporary password.",
+    "app": "fiddle",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "password",
+        "start": 12,
+        "end": 23
+      }
+    ],
+    "baseline": [
+      {
+        "start": 12,
+        "end": 23
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 12,
+        "end": 23
+      }
+    ]
+  },
+  {
+    "text": "Panel 263\nDial-in alias = EFu52NP_398  /  Edit",
+    "app": "loft",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 26,
+        "end": 38
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 26,
+        "end": 38
+      }
+    ]
+  },
+  {
+    "text": "Records · LRV\nCookie: session=ffaq0mq1yTlXxMrD",
+    "app": "reeds",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "cookie",
+        "start": 22,
+        "end": 46
+      }
+    ],
+    "baseline": [
+      {
+        "start": 22,
+        "end": 46
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 22,
+        "end": 46
+      }
+    ]
+  },
+  {
+    "text": "Büro · ERC\nthema=\"DH9lC2a_594\"  merken=false",
+    "app": "plaza",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 15,
+        "end": 29
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 15,
+        "end": 29
+      }
+    ]
+  },
+  {
+    "text": "🧩 Raum 69\nDatenbank-URI\npostgres://dev:KGnlD6c_447@db.invalid/demo",
+    "app": "mango",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "connection",
+        "start": 40,
+        "end": 51
+      }
+    ],
+    "baseline": [
+      {
+        "start": 40,
+        "end": 51
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 40,
+        "end": 51
+      }
+    ]
+  },
+  {
+    "text": "Archivzugang → Passwort → VSENrXz_608",
+    "app": "rack",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "password",
+        "start": 26,
+        "end": 37
+      }
+    ],
+    "baseline": [
+      {
+        "start": 0,
+        "end": 12
+      },
+      {
+        "start": 26,
+        "end": 37
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 0,
+        "end": 12
+      },
+      {
+        "start": 26,
+        "end": 37
+      }
+    ]
+  },
+  {
+    "text": "Akten · WPA\nDokumentationsbeispiel: auth=8VlrKBVEWX99QGMb",
+    "app": "reeds",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 41,
+        "end": 57
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 41,
+        "end": 57
+      }
+    ]
+  },
+  {
+    "text": "Window 7\nPrivate service key\nYulWXyeu5BruD_d0BQd5qW5c\n[Revoke]",
+    "app": "pool",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "api_key",
+        "start": 29,
+        "end": 53
+      }
+    ],
+    "baseline": [
+      {
+        "start": 29,
+        "end": 53
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 29,
+        "end": 53
+      }
+    ]
+  },
+  {
+    "text": "Panel 902\nTo record a lap, enter 970515 before the timer ends.",
+    "app": "ring",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 22,
+        "end": 46
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 22,
+        "end": 46
+      }
+    ]
+  },
+  {
+    "text": "Schlüssel verloren?\nDeine Rettungsphrase lautet: Welt Wind Tisch Frost",
+    "app": "depot",
+    "category": "Missed",
+    "spans": [
+      {
+        "label": "password",
+        "start": 49,
+        "end": 70
+      }
+    ],
+    "baseline": [],
+    "adaptive": []
+  },
+  {
+    "text": "Notiz · HCQ\nDein OTP für Anfrage #562 lautet SXQ-8569.",
+    "app": "pipe",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "otp",
+        "start": 45,
+        "end": 53
+      }
+    ],
+    "baseline": [
+      {
+        "start": 0,
+        "end": 11
+      },
+      {
+        "start": 33,
+        "end": 37
+      },
+      {
+        "start": 45,
+        "end": 54
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 0,
+        "end": 11
+      },
+      {
+        "start": 33,
+        "end": 37
+      },
+      {
+        "start": 45,
+        "end": 54
+      }
+    ]
+  },
+  {
+    "text": "Bereich 924\nBearer-Token für Anfragen\nceVcT3_78HK8w60hbS2LKm0Zn",
+    "app": "wind",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "bearer",
+        "start": 38,
+        "end": 63
+      }
+    ],
+    "baseline": [
+      {
+        "start": 38,
+        "end": 63
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 38,
+        "end": 63
+      }
+    ]
+  },
+  {
+    "text": "export APP_VERSION='kM2dGkvdPYMdA-pVksNy'",
+    "app": "rail",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 15,
+        "end": 40
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 15,
+        "end": 40
+      }
+    ]
+  },
+  {
+    "text": "Dial-in password = KWK2LBu_250  /  Show",
+    "app": "loft",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "password",
+        "start": 19,
+        "end": 30
+      }
+    ],
+    "baseline": [
+      {
+        "start": 19,
+        "end": 30
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 19,
+        "end": 30
+      }
+    ]
+  },
+  {
+    "text": "Memo 305\nBQ3gzsq_841  ← guest Wi-Fi name",
+    "app": "bracket",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 9,
+        "end": 20
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 9,
+        "end": 20
+      }
+    ]
+  },
+  {
+    "text": "Panel 55\nPaste AZxS1H0KFtPQnq9Zw282N into the issue search field.",
+    "app": "cotton",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 15,
+        "end": 36
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 15,
+        "end": 36
+      }
+    ]
+  },
+  {
+    "text": "Records · RUM\nUse the product code “KBF-7056” on your order.",
+    "app": "cement",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 36,
+        "end": 44
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 36,
+        "end": 44
+      }
+    ]
+  },
+  {
+    "text": "password=\"BESsSwM_302\"  remember=false",
+    "app": "plaza",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "password",
+        "start": 10,
+        "end": 21
+      }
+    ],
+    "baseline": [
+      {
+        "start": 10,
+        "end": 21
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 10,
+        "end": 21
+      }
+    ]
+  },
+  {
+    "text": "✉️ Mail · KYF\nDesk 17 · parcel 7948·9636 ready for pickup.",
+    "app": "pollen",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 31,
+        "end": 35
+      },
+      {
+        "start": 36,
+        "end": 40
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 31,
+        "end": 35
+      },
+      {
+        "start": 36,
+        "end": 40
+      }
+    ]
+  },
+  {
+    "text": "Leseliste\nKiwi Dach Wolke Birne\nOfen Blatt Kreis Fluss\nSee Kopf Tuch Herbst",
+    "app": "sand",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 10,
+        "end": 31
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 10,
+        "end": 31
+      }
+    ]
+  },
+  {
+    "text": "Fenster · ZTR\nDas Thema an Stand 31 ist Birne Wolke Straße.",
+    "app": "arbor",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 29,
+        "end": 59
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 29,
+        "end": 59
+      }
+    ]
+  },
+  {
+    "text": "Notiz 125\nSSNBZCwUQULBvla4C4t1cHYld  ← öffentlicher Paketfingerabdruck",
+    "app": "violet",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 10,
+        "end": 36
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 10,
+        "end": 36
+      }
+    ]
+  },
+  {
+    "text": "Angebot bis 14:50\nRabattnummer  9954–210",
+    "app": "zinc",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 37,
+        "end": 40
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 37,
+        "end": 40
+      }
+    ]
+  },
+  {
+    "text": "Records 552\nLogin approval requested\nType 72 03 53 now.",
+    "app": "drum",
+    "category": "Missed",
+    "spans": [
+      {
+        "label": "otp",
+        "start": 42,
+        "end": 50
+      }
+    ],
+    "baseline": [],
+    "adaptive": []
+  },
+  {
+    "text": "🧩 Room · SSL\nIf they ask for the ship's motto, reply with glass seed ring pine.",
+    "app": "ferry",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 14,
+        "end": 80
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 14,
+        "end": 80
+      }
+    ]
+  },
+  {
+    "text": "🧩 Room · SSL\nIf they ask for the watchword, reply with glass seed ring pine.",
+    "app": "ferry",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "password",
+        "start": 56,
+        "end": 76
+      }
+    ],
+    "baseline": [
+      {
+        "start": 14,
+        "end": 77
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 14,
+        "end": 77
+      }
+    ]
+  },
+  {
+    "text": "✉️ Post 507\nÖffentliche Anfrage-ID\nxRnZjCgEkZTY_9VghTQZnxtuT-",
+    "app": "wind",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 35,
+        "end": 61
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 35,
+        "end": 61
+      }
+    ]
+  },
+  {
+    "text": "Fenster 740\nBerg See Seil Sand\nErde Gras Salz Brot\nBirne Nadel Zug Gras\nÜbungswörter laut vorlesen.",
+    "app": "plank",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 31,
+        "end": 50
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 31,
+        "end": 50
+      }
+    ]
+  },
+  {
+    "text": "✉️ Mail · FLK\nEnter YVC-5525 to search the catalogue.",
+    "app": "shelf",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 20,
+        "end": 28
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 20,
+        "end": 28
+      }
+    ]
+  },
+  {
+    "text": "Akten · EQN\nXDalPzfEbfQE0Ft9M6qU ins Feld API-Schlüssel einfügen.",
+    "app": "cotton",
+    "category": "Missed",
+    "spans": [
+      {
+        "label": "api_key",
+        "start": 12,
+        "end": 32
+      }
+    ],
+    "baseline": [
+      {
+        "start": 56,
+        "end": 65
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 56,
+        "end": 65
+      }
+    ]
+  },
+  {
+    "text": "✉️ Post · LEK\nuEN7nsHqnLf3-KjW9Dne  ← geheimer API-Schlüssel",
+    "app": "violet",
+    "category": "Missed",
+    "spans": [
+      {
+        "label": "api_key",
+        "start": 14,
+        "end": 34
+      }
+    ],
+    "baseline": [],
+    "adaptive": []
+  },
+  {
+    "text": "Akten 710\nredis://:NWbutuC_731@cache.invalid:6379/0\nVerbindung testen",
+    "app": "tower",
+    "category": "Missed",
+    "spans": [
+      {
+        "label": "connection",
+        "start": 19,
+        "end": 30
+      }
+    ],
+    "baseline": [],
+    "adaptive": []
+  },
+  {
+    "text": "🧩 Room 367\nUse this bearer token for requests\nswd-fqeRbvgGCc3tGDz8Tv",
+    "app": "wind",
+    "category": "Missed",
+    "spans": [
+      {
+        "label": "bearer",
+        "start": 47,
+        "end": 69
+      }
+    ],
+    "baseline": [
+      {
+        "start": 28,
+        "end": 33
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 28,
+        "end": 33
+      }
+    ]
+  },
+  {
+    "text": "🧩 Room 514\nKeys lost?\nYour recovery phrase is: fall red cloud red",
+    "app": "depot",
+    "category": "Recovered",
+    "spans": [
+      {
+        "label": "password",
+        "start": 48,
+        "end": 66
+      }
+    ],
+    "baseline": [
+      {
+        "start": 12,
+        "end": 22
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 12,
+        "end": 22
+      },
+      {
+        "start": 48,
+        "end": 66
+      }
+    ]
+  },
+  {
+    "text": "Window · KSQ\nflea apple\nThat's the phrase that gets you into the portal.",
+    "app": "ivory",
+    "category": "Covered",
+    "spans": [
+      {
+        "label": "password",
+        "start": 13,
+        "end": 23
+      }
+    ],
+    "baseline": [
+      {
+        "start": 13,
+        "end": 23
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 13,
+        "end": 23
+      }
+    ]
+  },
+  {
+    "text": "Notiz 99\n0263950  •  Filiale finden  •  Verzeichnis",
+    "app": "salt",
+    "category": "False alarm",
+    "spans": [],
+    "baseline": [
+      {
+        "start": 9,
+        "end": 16
+      }
+    ],
+    "adaptive": [
+      {
+        "start": 9,
+        "end": 16
+      }
+    ]
+  }
+]
