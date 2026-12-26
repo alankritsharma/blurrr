@@ -1,0 +1,100 @@
+{
+  "id": "baseline",
+  "totals": {
+    "direct": {
+      "leaks": 2255,
+      "publicMasks": 109,
+      "hold": 0,
+      "publicHold": 0,
+      "firstLeaks": 937
+    },
+    "learned": {
+      "leaks": 1378,
+      "publicMasks": 346,
+      "hold": 1440,
+      "publicHold": 300,
+      "firstLeaks": 60
+    },
+    "conservative": {
+      "leaks": 1318,
+      "publicMasks": 1242,
+      "hold": 2400,
+      "publicHold": 1200,
+      "firstLeaks": 0
+    }
+  },
+  "mismatch": 0,
+  "scroll": 800,
+  "role": 1200,
+  "newInput": 400,
+  "timing": {
+    "hits": {
+      "n": 15600,
+      "p50": 0,
+      "p95": 0.004999995231628418,
+      "p99": 0.004999995231628418,
+      "max": 0.009999990463256836,
+      "mean": 0.0003467948352679228
+    },
+    "misses": {
+      "n": 2400,
+      "p50": 0.3149999976158142,
+      "p95": 0.5399999618530273,
+      "p99": 0.6350000500679016,
+      "max": 3.939999997615814,
+      "mean": 0.3359770833700895
+    },
+    "cached": {
+      "n": 18000,
+      "p50": 0,
+      "p95": 0.35500001907348633,
+      "p99": 0.4950000047683716,
+      "max": 3.939999997615814,
+      "mean": 0.04509749997324414
+    },
+    "full": {
+      "n": 18000,
+      "p50": 0.3050000071525574,
+      "p95": 0.5300000309944153,
+      "p99": 0.60999995470047,
+      "max": 3.0799999833106995,
+      "mean": 0.32975944444206023
+    }
+  },
+  "clips": {
+    "direct": {
+      "frames": 240,
+      "leaks": 59,
+      "unavailable": 0,
+      "elapsed": 783.210000038147
+    },
+    "learned": {
+      "frames": 240,
+      "leaks": 14,
+      "unavailable": 0,
+      "elapsed": 406.21499997377396
+    },
+    "conservative": {
+      "frames": 240,
+      "leaks": 13,
+      "unavailable": 0,
+      "elapsed": 342.08000004291534
+    },
+    "live": {
+      "frames": 180,
+      "leaks": 10,
+      "unavailable": 103,
+      "elapsed": 6137.115000009537
+    }
+  },
+  "meta": {
+    "chrome": "158.0.8127.108",
+    "executable": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "cpu": "Apple M2",
+    "os": "27.2.0",
+    "node": "v23.11.0",
+    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "isolated": true,
+    "webcodecs": true
+  }
+}

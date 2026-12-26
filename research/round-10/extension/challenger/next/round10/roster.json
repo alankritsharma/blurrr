@@ -1,0 +1,145 @@
+{
+  "baseline": {
+    "base": "noVerifier",
+    "bytes": 937363
+  },
+  "fixed": {
+    "base": "fixed",
+    "bytes": 299772
+  },
+  "span": {
+    "base": "span",
+    "bytes": 333651
+  },
+  "large": {
+    "base": "large",
+    "bytes": 2591303
+  },
+  "legacyWide": {
+    "base": "noContextGate",
+    "bytes": 906950
+  },
+  "legacyXL": {
+    "base": "xl",
+    "bytes": 3592135
+  },
+  "specialist": {
+    "expert": "both",
+    "bytes": 91224
+  },
+  "words": {
+    "base": "noVerifier",
+    "expert": "password",
+    "bytes": 983083
+  },
+  "otp": {
+    "base": "noVerifier",
+    "expert": "otp",
+    "bytes": 982867
+  },
+  "rules": {
+    "base": "noVerifier",
+    "expert": "rules",
+    "bytes": 937363
+  },
+  "paired": {
+    "base": "noVerifier",
+    "expert": "both",
+    "bytes": 1028587
+  },
+  "grammar": {
+    "base": "noVerifier",
+    "extra": "all",
+    "bytes": 937363
+  },
+  "tech": {
+    "base": "noVerifier",
+    "extra": "tech",
+    "bytes": 937363
+  },
+  "phrases": {
+    "base": "noVerifier",
+    "extra": "words",
+    "bytes": 937363
+  },
+  "tiny": {
+    "base": "fixed",
+    "expert": "both",
+    "extra": "all",
+    "bytes": 390996
+  },
+  "compact": {
+    "base": "span",
+    "expert": "both",
+    "extra": "all",
+    "bytes": 424875
+  },
+  "adaptive": {
+    "base": "noVerifier",
+    "expert": "both",
+    "extra": "all",
+    "review": true,
+    "bytes": 1107664
+  },
+  "mini": {
+    "mini": "always",
+    "cut": 1,
+    "bytes": 540488
+  },
+  "newMini": {
+    "base": "span",
+    "expert": "both",
+    "extra": "all",
+    "mini": "cue",
+    "cut": 1,
+    "bytes": 965363
+  },
+  "edge": {
+    "base": "noVerifier",
+    "expert": "both",
+    "extra": "all",
+    "mini": "edge",
+    "cut": 1,
+    "bytes": 1569075
+  },
+  "plus": {
+    "base": "noVerifier",
+    "expert": "both",
+    "extra": "all",
+    "mini": "cue",
+    "cut": 1,
+    "bytes": 1569075
+  },
+  "pro": {
+    "base": "large",
+    "expert": "both",
+    "extra": "all",
+    "bytes": 2682527
+  },
+  "xl": {
+    "base": "xl",
+    "expert": "both",
+    "extra": "all",
+    "bytes": 3683359
+  },
+  "wide": {
+    "base": "noContextGate",
+    "expert": "both",
+    "extra": "all",
+    "bytes": 998174
+  },
+  "medium": {
+    "base": "medium",
+    "expert": "both",
+    "extra": "all",
+    "bytes": 1331705
+  },
+  "always": {
+    "base": "noVerifier",
+    "expert": "both",
+    "extra": "all",
+    "mini": "always",
+    "cut": 1,
+    "bytes": 1569075
+  }
+}

@@ -1,0 +1,5232 @@
+[
+  {
+    "id": "baseline",
+    "bytes": 937363,
+    "main": {
+      "covered": 513,
+      "total": 520,
+      "alarms": 93,
+      "clean": 640,
+      "precision": 0.6511391285113913,
+      "p95": 1.9000000357627869,
+      "p99": 2.3899999856948853,
+      "loss": 11.149010090489908,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 0,
+      "leaks": 7,
+      "labels": {
+        "otp": {
+          "covered": 153,
+          "total": 160
+        },
+        "password": {
+          "covered": 240,
+          "total": 240
+        },
+        "bearer": {
+          "covered": 20,
+          "total": 20
+        },
+        "private_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "api_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "username": {
+          "covered": 19,
+          "total": 20
+        },
+        "cookie": {
+          "covered": 20,
+          "total": 20
+        },
+        "link": {
+          "covered": 20,
+          "total": 20
+        },
+        "connection": {
+          "covered": 20,
+          "total": 20
+        },
+        "finance": {
+          "covered": 20,
+          "total": 20
+        },
+        "address": {
+          "covered": 10,
+          "total": 20
+        },
+        "email": {
+          "covered": 60,
+          "total": 60
+        },
+        "phone": {
+          "covered": 20,
+          "total": 20
+        },
+        "person": {
+          "covered": 4,
+          "total": 20
+        }
+      },
+      "live": {
+        "frames": 228,
+        "leaks": 0,
+        "bad": 21,
+        "releasesP95": null
+      }
+    },
+    "target": {
+      "covered": 364,
+      "total": 400,
+      "alarms": 52,
+      "clean": 400,
+      "precision": 0.4844129358065456,
+      "p95": 3.7350000143051147,
+      "p99": 4.564999997615814,
+      "loss": 14.23777309452634,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 0,
+      "leaks": 36,
+      "labels": {
+        "otp": {
+          "covered": 42,
+          "total": 42
+        },
+        "password": {
+          "covered": 286,
+          "total": 321
+        },
+        "api_key": {
+          "covered": 36,
+          "total": 37
+        }
+      },
+      "live": null
+    },
+    "previous": {
+      "covered": 2773,
+      "total": 3000,
+      "alarms": 801,
+      "clean": 3000,
+      "precision": 0.5744840077656425,
+      "p95": 1.5149999856948853,
+      "p99": 2.0149999856948853,
+      "loss": 13.78431789135398,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 0,
+      "leaks": 227,
+      "labels": {
+        "bearer": {
+          "covered": 200,
+          "total": 200
+        },
+        "password": {
+          "covered": 1061,
+          "total": 1200
+        },
+        "cookie": {
+          "covered": 100,
+          "total": 100
+        },
+        "api_key": {
+          "covered": 296,
+          "total": 300
+        },
+        "otp": {
+          "covered": 916,
+          "total": 1000
+        },
+        "link": {
+          "covered": 100,
+          "total": 100
+        },
+        "connection": {
+          "covered": 100,
+          "total": 100
+        }
+      },
+      "live": {
+        "frames": 228,
+        "leaks": 31,
+        "bad": 0,
+        "releasesP95": 5.776666680972085
+      }
+    },
+    "blind": {
+      "covered": 4346,
+      "total": 5000,
+      "alarms": 914,
+      "clean": 5000,
+      "precision": 0.6350098727512067,
+      "p95": 1.3299999833106995,
+      "p99": 1.5950000286102295,
+      "loss": 8.647318273783666,
+      "full": 4,
+      "blankClean": 2,
+      "regressions": 0,
+      "recovered": 0,
+      "leaks": 654,
+      "labels": {
+        "connection": {
+          "covered": 299,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1336,
+          "total": 1500
+        },
+        "password": {
+          "covered": 1552,
+          "total": 2000
+        },
+        "link": {
+          "covered": 200,
+          "total": 200
+        },
+        "bearer": {
+          "covered": 299,
+          "total": 300
+        },
+        "cookie": {
+          "covered": 200,
+          "total": 200
+        },
+        "api_key": {
+          "covered": 460,
+          "total": 500
+        }
+      },
+      "live": {
+        "frames": 2280,
+        "leaks": 184,
+        "bad": 0,
+        "releasesP95": 6.1566666165986135
+      }
+    }
+  },
+  {
+    "id": "fixed",
+    "bytes": 299772,
+    "main": {
+      "covered": 501,
+      "total": 520,
+      "alarms": 91,
+      "clean": 640,
+      "precision": 0.6763698630136986,
+      "p95": 1.4850000143051147,
+      "p99": 2.0950000286102295,
+      "loss": 9.96158502107286,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 12,
+      "recovered": 0,
+      "leaks": 19,
+      "labels": {
+        "otp": {
+          "covered": 144,
+          "total": 160
+        },
+        "password": {
+          "covered": 237,
+          "total": 240
+        },
+        "bearer": {
+          "covered": 20,
+          "total": 20
+        },
+        "private_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "api_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "username": {
+          "covered": 19,
+          "total": 20
+        },
+        "cookie": {
+          "covered": 20,
+          "total": 20
+        },
+        "link": {
+          "covered": 20,
+          "total": 20
+        },
+        "connection": {
+          "covered": 20,
+          "total": 20
+        },
+        "finance": {
+          "covered": 20,
+          "total": 20
+        },
+        "address": {
+          "covered": 10,
+          "total": 20
+        },
+        "email": {
+          "covered": 60,
+          "total": 60
+        },
+        "phone": {
+          "covered": 20,
+          "total": 20
+        },
+        "person": {
+          "covered": 4,
+          "total": 20
+        }
+      },
+      "live": null
+    },
+    "target": {
+      "covered": 341,
+      "total": 400,
+      "alarms": 52,
+      "clean": 400,
+      "precision": 0.47366062537343157,
+      "p95": 3.4199999570846558,
+      "p99": 3.975000023841858,
+      "loss": 14.169881664238604,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 23,
+      "recovered": 0,
+      "leaks": 59,
+      "labels": {
+        "otp": {
+          "covered": 42,
+          "total": 42
+        },
+        "password": {
+          "covered": 270,
+          "total": 321
+        },
+        "api_key": {
+          "covered": 29,
+          "total": 37
+        }
+      },
+      "live": null
+    },
+    "previous": {
+      "covered": 2672,
+      "total": 3000,
+      "alarms": 754,
+      "clean": 3000,
+      "precision": 0.6083822650399072,
+      "p95": 1.2799999713897705,
+      "p99": 1.8799999952316284,
+      "loss": 11.756856047270926,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 101,
+      "recovered": 0,
+      "leaks": 328,
+      "labels": {
+        "bearer": {
+          "covered": 200,
+          "total": 200
+        },
+        "password": {
+          "covered": 1051,
+          "total": 1200
+        },
+        "cookie": {
+          "covered": 100,
+          "total": 100
+        },
+        "api_key": {
+          "covered": 296,
+          "total": 300
+        },
+        "otp": {
+          "covered": 825,
+          "total": 1000
+        },
+        "link": {
+          "covered": 100,
+          "total": 100
+        },
+        "connection": {
+          "covered": 100,
+          "total": 100
+        }
+      },
+      "live": null
+    },
+    "blind": {
+      "covered": 4234,
+      "total": 5000,
+      "alarms": 643,
+      "clean": 5000,
+      "precision": 0.6646669907632474,
+      "p95": 1.0850000381469727,
+      "p99": 1.3849999904632568,
+      "loss": 7.434174115626135,
+      "full": 4,
+      "blankClean": 2,
+      "regressions": 112,
+      "recovered": 0,
+      "leaks": 766,
+      "labels": {
+        "connection": {
+          "covered": 299,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1286,
+          "total": 1500
+        },
+        "password": {
+          "covered": 1499,
+          "total": 2000
+        },
+        "link": {
+          "covered": 200,
+          "total": 200
+        },
+        "bearer": {
+          "covered": 298,
+          "total": 300
+        },
+        "cookie": {
+          "covered": 200,
+          "total": 200
+        },
+        "api_key": {
+          "covered": 452,
+          "total": 500
+        }
+      },
+      "live": null
+    }
+  },
+  {
+    "id": "span",
+    "bytes": 333651,
+    "main": {
+      "covered": 511,
+      "total": 520,
+      "alarms": 91,
+      "clean": 640,
+      "precision": 0.6662890288666334,
+      "p95": 1.4049999713897705,
+      "p99": 1.9649999737739563,
+      "loss": 10.476116453541584,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 2,
+      "recovered": 0,
+      "leaks": 9,
+      "labels": {
+        "otp": {
+          "covered": 151,
+          "total": 160
+        },
+        "password": {
+          "covered": 240,
+          "total": 240
+        },
+        "bearer": {
+          "covered": 20,
+          "total": 20
+        },
+        "private_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "api_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "username": {
+          "covered": 19,
+          "total": 20
+        },
+        "cookie": {
+          "covered": 20,
+          "total": 20
+        },
+        "link": {
+          "covered": 20,
+          "total": 20
+        },
+        "connection": {
+          "covered": 20,
+          "total": 20
+        },
+        "finance": {
+          "covered": 20,
+          "total": 20
+        },
+        "address": {
+          "covered": 10,
+          "total": 20
+        },
+        "email": {
+          "covered": 60,
+          "total": 60
+        },
+        "phone": {
+          "covered": 20,
+          "total": 20
+        },
+        "person": {
+          "covered": 4,
+          "total": 20
+        }
+      },
+      "live": null
+    },
+    "target": {
+      "covered": 347,
+      "total": 400,
+      "alarms": 52,
+      "clean": 400,
+      "precision": 0.4749094157939147,
+      "p95": 3.300000011920929,
+      "p99": 3.85999995470047,
+      "loss": 14.17774409090795,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 17,
+      "recovered": 0,
+      "leaks": 53,
+      "labels": {
+        "otp": {
+          "covered": 42,
+          "total": 42
+        },
+        "password": {
+          "covered": 276,
+          "total": 321
+        },
+        "api_key": {
+          "covered": 29,
+          "total": 37
+        }
+      },
+      "live": null
+    },
+    "previous": {
+      "covered": 2748,
+      "total": 3000,
+      "alarms": 754,
+      "clean": 3000,
+      "precision": 0.6058307217281695,
+      "p95": 1.3399999737739563,
+      "p99": 1.8449999690055847,
+      "loss": 11.997720758798092,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 25,
+      "recovered": 0,
+      "leaks": 252,
+      "labels": {
+        "bearer": {
+          "covered": 200,
+          "total": 200
+        },
+        "password": {
+          "covered": 1052,
+          "total": 1200
+        },
+        "cookie": {
+          "covered": 100,
+          "total": 100
+        },
+        "api_key": {
+          "covered": 296,
+          "total": 300
+        },
+        "otp": {
+          "covered": 900,
+          "total": 1000
+        },
+        "link": {
+          "covered": 100,
+          "total": 100
+        },
+        "connection": {
+          "covered": 100,
+          "total": 100
+        }
+      },
+      "live": null
+    },
+    "blind": {
+      "covered": 4337,
+      "total": 5000,
+      "alarms": 643,
+      "clean": 5000,
+      "precision": 0.6674762896136942,
+      "p95": 1.215000033378601,
+      "p99": 1.4599999785423279,
+      "loss": 7.437040877120649,
+      "full": 4,
+      "blankClean": 2,
+      "regressions": 9,
+      "recovered": 0,
+      "leaks": 663,
+      "labels": {
+        "connection": {
+          "covered": 299,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1336,
+          "total": 1500
+        },
+        "password": {
+          "covered": 1552,
+          "total": 2000
+        },
+        "link": {
+          "covered": 200,
+          "total": 200
+        },
+        "bearer": {
+          "covered": 298,
+          "total": 300
+        },
+        "cookie": {
+          "covered": 200,
+          "total": 200
+        },
+        "api_key": {
+          "covered": 452,
+          "total": 500
+        }
+      },
+      "live": null
+    }
+  },
+  {
+    "id": "large",
+    "bytes": 2591303,
+    "main": {
+      "covered": 518,
+      "total": 520,
+      "alarms": 93,
+      "clean": 640,
+      "precision": 0.6509917246814659,
+      "p95": 3.60999995470047,
+      "p99": 4.314999997615814,
+      "loss": 11.26769430459561,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 5,
+      "leaks": 2,
+      "labels": {
+        "otp": {
+          "covered": 158,
+          "total": 160
+        },
+        "password": {
+          "covered": 240,
+          "total": 240
+        },
+        "bearer": {
+          "covered": 20,
+          "total": 20
+        },
+        "private_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "api_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "username": {
+          "covered": 18,
+          "total": 20
+        },
+        "cookie": {
+          "covered": 20,
+          "total": 20
+        },
+        "link": {
+          "covered": 20,
+          "total": 20
+        },
+        "connection": {
+          "covered": 20,
+          "total": 20
+        },
+        "finance": {
+          "covered": 20,
+          "total": 20
+        },
+        "address": {
+          "covered": 16,
+          "total": 20
+        },
+        "email": {
+          "covered": 60,
+          "total": 60
+        },
+        "phone": {
+          "covered": 20,
+          "total": 20
+        },
+        "person": {
+          "covered": 5,
+          "total": 20
+        }
+      },
+      "live": null
+    },
+    "target": {
+      "covered": 363,
+      "total": 400,
+      "alarms": 49,
+      "clean": 400,
+      "precision": 0.4923235901978152,
+      "p95": 7.5799999833106995,
+      "p99": 11.020000040531158,
+      "loss": 13.821938084013984,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 5,
+      "recovered": 4,
+      "leaks": 36,
+      "labels": {
+        "otp": {
+          "covered": 42,
+          "total": 42
+        },
+        "password": {
+          "covered": 286,
+          "total": 321
+        },
+        "api_key": {
+          "covered": 35,
+          "total": 37
+        }
+      },
+      "live": null
+    },
+    "previous": {
+      "covered": 2791,
+      "total": 3000,
+      "alarms": 778,
+      "clean": 3000,
+      "precision": 0.5724726864447035,
+      "p95": 2.9950000047683716,
+      "p99": 3.6399999856948853,
+      "loss": 13.791392788420588,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 11,
+      "recovered": 29,
+      "leaks": 209,
+      "labels": {
+        "bearer": {
+          "covered": 200,
+          "total": 200
+        },
+        "password": {
+          "covered": 1054,
+          "total": 1200
+        },
+        "cookie": {
+          "covered": 100,
+          "total": 100
+        },
+        "api_key": {
+          "covered": 300,
+          "total": 300
+        },
+        "otp": {
+          "covered": 937,
+          "total": 1000
+        },
+        "link": {
+          "covered": 100,
+          "total": 100
+        },
+        "connection": {
+          "covered": 100,
+          "total": 100
+        }
+      },
+      "live": null
+    },
+    "blind": {
+      "covered": 4342,
+      "total": 5000,
+      "alarms": 854,
+      "clean": 5000,
+      "precision": 0.6184723200513565,
+      "p95": 2.7450000047683716,
+      "p99": 3.4149999618530273,
+      "loss": 9.303201800855465,
+      "full": 18,
+      "blankClean": 3,
+      "regressions": 14,
+      "recovered": 10,
+      "leaks": 658,
+      "labels": {
+        "connection": {
+          "covered": 299,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1337,
+          "total": 1500
+        },
+        "password": {
+          "covered": 1551,
+          "total": 2000
+        },
+        "link": {
+          "covered": 200,
+          "total": 200
+        },
+        "bearer": {
+          "covered": 300,
+          "total": 300
+        },
+        "cookie": {
+          "covered": 200,
+          "total": 200
+        },
+        "api_key": {
+          "covered": 455,
+          "total": 500
+        }
+      },
+      "live": null
+    }
+  },
+  {
+    "id": "legacyWide",
+    "bytes": 906950,
+    "main": {
+      "covered": 517,
+      "total": 520,
+      "alarms": 97,
+      "clean": 640,
+      "precision": 0.6497401567867525,
+      "p95": 1.5450000166893005,
+      "p99": 2.009999990463257,
+      "loss": 11.244726927209737,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 4,
+      "leaks": 3,
+      "labels": {
+        "otp": {
+          "covered": 157,
+          "total": 160
+        },
+        "password": {
+          "covered": 240,
+          "total": 240
+        },
+        "bearer": {
+          "covered": 20,
+          "total": 20
+        },
+        "private_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "api_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "username": {
+          "covered": 19,
+          "total": 20
+        },
+        "cookie": {
+          "covered": 20,
+          "total": 20
+        },
+        "link": {
+          "covered": 20,
+          "total": 20
+        },
+        "connection": {
+          "covered": 20,
+          "total": 20
+        },
+        "finance": {
+          "covered": 20,
+          "total": 20
+        },
+        "address": {
+          "covered": 11,
+          "total": 20
+        },
+        "email": {
+          "covered": 60,
+          "total": 60
+        },
+        "phone": {
+          "covered": 20,
+          "total": 20
+        },
+        "person": {
+          "covered": 4,
+          "total": 20
+        }
+      },
+      "live": null
+    },
+    "target": {
+      "covered": 369,
+      "total": 400,
+      "alarms": 53,
+      "clean": 400,
+      "precision": 0.49642099027496667,
+      "p95": 3.5,
+      "p99": 4.259999990463257,
+      "loss": 13.685947222732974,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 5,
+      "leaks": 31,
+      "labels": {
+        "otp": {
+          "covered": 42,
+          "total": 42
+        },
+        "password": {
+          "covered": 290,
+          "total": 321
+        },
+        "api_key": {
+          "covered": 37,
+          "total": 37
+        }
+      },
+      "live": null
+    },
+    "previous": {
+      "covered": 2792,
+      "total": 3000,
+      "alarms": 791,
+      "clean": 3000,
+      "precision": 0.5582682291666666,
+      "p95": 1.4300000071525574,
+      "p99": 1.949999988079071,
+      "loss": 14.515164304672856,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 4,
+      "recovered": 23,
+      "leaks": 208,
+      "labels": {
+        "bearer": {
+          "covered": 200,
+          "total": 200
+        },
+        "password": {
+          "covered": 1058,
+          "total": 1200
+        },
+        "cookie": {
+          "covered": 100,
+          "total": 100
+        },
+        "api_key": {
+          "covered": 300,
+          "total": 300
+        },
+        "otp": {
+          "covered": 934,
+          "total": 1000
+        },
+        "link": {
+          "covered": 100,
+          "total": 100
+        },
+        "connection": {
+          "covered": 100,
+          "total": 100
+        }
+      },
+      "live": null
+    },
+    "blind": {
+      "covered": 4349,
+      "total": 5000,
+      "alarms": 889,
+      "clean": 5000,
+      "precision": 0.6145772543194157,
+      "p95": 1.2099999785423279,
+      "p99": 1.4450000524520874,
+      "loss": 9.456324668110927,
+      "full": 4,
+      "blankClean": 2,
+      "regressions": 1,
+      "recovered": 4,
+      "leaks": 651,
+      "labels": {
+        "connection": {
+          "covered": 299,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1338,
+          "total": 1500
+        },
+        "password": {
+          "covered": 1551,
+          "total": 2000
+        },
+        "link": {
+          "covered": 200,
+          "total": 200
+        },
+        "bearer": {
+          "covered": 300,
+          "total": 300
+        },
+        "cookie": {
+          "covered": 200,
+          "total": 200
+        },
+        "api_key": {
+          "covered": 461,
+          "total": 500
+        }
+      },
+      "live": null
+    }
+  },
+  {
+    "id": "legacyXL",
+    "bytes": 3592135,
+    "main": {
+      "covered": 512,
+      "total": 520,
+      "alarms": 92,
+      "clean": 640,
+      "precision": 0.6550838829622416,
+      "p95": 4.574999988079071,
+      "p99": 5.790000021457672,
+      "loss": 10.966475790013664,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 1,
+      "recovered": 0,
+      "leaks": 8,
+      "labels": {
+        "otp": {
+          "covered": 152,
+          "total": 160
+        },
+        "password": {
+          "covered": 240,
+          "total": 240
+        },
+        "bearer": {
+          "covered": 20,
+          "total": 20
+        },
+        "private_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "api_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "username": {
+          "covered": 18,
+          "total": 20
+        },
+        "cookie": {
+          "covered": 20,
+          "total": 20
+        },
+        "link": {
+          "covered": 20,
+          "total": 20
+        },
+        "connection": {
+          "covered": 20,
+          "total": 20
+        },
+        "finance": {
+          "covered": 20,
+          "total": 20
+        },
+        "address": {
+          "covered": 13,
+          "total": 20
+        },
+        "email": {
+          "covered": 60,
+          "total": 60
+        },
+        "phone": {
+          "covered": 20,
+          "total": 20
+        },
+        "person": {
+          "covered": 5,
+          "total": 20
+        }
+      },
+      "live": null
+    },
+    "target": {
+      "covered": 362,
+      "total": 400,
+      "alarms": 51,
+      "clean": 400,
+      "precision": 0.4795689487029452,
+      "p95": 9.59500002861023,
+      "p99": 15.465000033378601,
+      "loss": 14.264397184835254,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 7,
+      "recovered": 5,
+      "leaks": 38,
+      "labels": {
+        "otp": {
+          "covered": 42,
+          "total": 42
+        },
+        "password": {
+          "covered": 284,
+          "total": 321
+        },
+        "api_key": {
+          "covered": 36,
+          "total": 37
+        }
+      },
+      "live": null
+    },
+    "previous": {
+      "covered": 2749,
+      "total": 3000,
+      "alarms": 749,
+      "clean": 3000,
+      "precision": 0.5868516217154245,
+      "p95": 3.774999976158142,
+      "p99": 4.685000002384186,
+      "loss": 12.894864377829629,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 28,
+      "recovered": 4,
+      "leaks": 251,
+      "labels": {
+        "bearer": {
+          "covered": 200,
+          "total": 200
+        },
+        "password": {
+          "covered": 1050,
+          "total": 1200
+        },
+        "cookie": {
+          "covered": 100,
+          "total": 100
+        },
+        "api_key": {
+          "covered": 299,
+          "total": 300
+        },
+        "otp": {
+          "covered": 900,
+          "total": 1000
+        },
+        "link": {
+          "covered": 100,
+          "total": 100
+        },
+        "connection": {
+          "covered": 100,
+          "total": 100
+        }
+      },
+      "live": null
+    },
+    "blind": {
+      "covered": 4336,
+      "total": 5000,
+      "alarms": 752,
+      "clean": 5000,
+      "precision": 0.6152385347153202,
+      "p95": 3.774999976158142,
+      "p99": 4.655000030994415,
+      "loss": 9.314435725569147,
+      "full": 17,
+      "blankClean": 2,
+      "regressions": 14,
+      "recovered": 4,
+      "leaks": 664,
+      "labels": {
+        "connection": {
+          "covered": 299,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1331,
+          "total": 1500
+        },
+        "password": {
+          "covered": 1551,
+          "total": 2000
+        },
+        "link": {
+          "covered": 200,
+          "total": 200
+        },
+        "bearer": {
+          "covered": 300,
+          "total": 300
+        },
+        "cookie": {
+          "covered": 200,
+          "total": 200
+        },
+        "api_key": {
+          "covered": 455,
+          "total": 500
+        }
+      },
+      "live": null
+    }
+  },
+  {
+    "id": "specialist",
+    "bytes": 91224,
+    "main": {
+      "covered": 162,
+      "total": 520,
+      "alarms": 0,
+      "clean": 640,
+      "precision": 1,
+      "p95": 0.050000011920928955,
+      "p99": 0.06499999761581421,
+      "loss": 0,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 358,
+      "recovered": 7,
+      "leaks": 358,
+      "labels": {
+        "otp": {
+          "covered": 125,
+          "total": 160
+        },
+        "password": {
+          "covered": 37,
+          "total": 240
+        },
+        "bearer": {
+          "covered": 0,
+          "total": 20
+        },
+        "private_key": {
+          "covered": 0,
+          "total": 20
+        },
+        "api_key": {
+          "covered": 0,
+          "total": 20
+        },
+        "username": {
+          "covered": 0,
+          "total": 20
+        },
+        "cookie": {
+          "covered": 0,
+          "total": 20
+        },
+        "link": {
+          "covered": 0,
+          "total": 20
+        },
+        "connection": {
+          "covered": 0,
+          "total": 20
+        },
+        "finance": {
+          "covered": 0,
+          "total": 20
+        },
+        "address": {
+          "covered": 0,
+          "total": 20
+        },
+        "email": {
+          "covered": 0,
+          "total": 60
+        },
+        "phone": {
+          "covered": 0,
+          "total": 20
+        },
+        "person": {
+          "covered": 0,
+          "total": 20
+        }
+      },
+      "live": null
+    },
+    "target": {
+      "covered": 125,
+      "total": 400,
+      "alarms": 0,
+      "clean": 400,
+      "precision": 0.9625557680050988,
+      "p95": 0.06000000238418579,
+      "p99": 0.10000002384185791,
+      "loss": 0.30051941936186655,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 268,
+      "recovered": 29,
+      "leaks": 275,
+      "labels": {
+        "otp": {
+          "covered": 31,
+          "total": 42
+        },
+        "password": {
+          "covered": 94,
+          "total": 321
+        },
+        "api_key": {
+          "covered": 0,
+          "total": 37
+        }
+      },
+      "live": null
+    },
+    "previous": {
+      "covered": 1423,
+      "total": 3000,
+      "alarms": 100,
+      "clean": 3000,
+      "precision": 0.9614641684373189,
+      "p95": 0.04500001668930054,
+      "p99": 0.06999999284744263,
+      "loss": 0.29121634027560184,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 1577,
+      "recovered": 227,
+      "leaks": 1577,
+      "labels": {
+        "bearer": {
+          "covered": 0,
+          "total": 200
+        },
+        "password": {
+          "covered": 400,
+          "total": 1200
+        },
+        "cookie": {
+          "covered": 0,
+          "total": 100
+        },
+        "api_key": {
+          "covered": 105,
+          "total": 300
+        },
+        "otp": {
+          "covered": 918,
+          "total": 1000
+        },
+        "link": {
+          "covered": 0,
+          "total": 100
+        },
+        "connection": {
+          "covered": 0,
+          "total": 100
+        }
+      },
+      "live": null
+    },
+    "blind": {
+      "covered": 1087,
+      "total": 5000,
+      "alarms": 0,
+      "clean": 5000,
+      "precision": 0.9147987940752392,
+      "p95": 0.0350000262260437,
+      "p99": 0.05500000715255737,
+      "loss": 0.28415591956636455,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 3261,
+      "recovered": 2,
+      "leaks": 3913,
+      "labels": {
+        "connection": {
+          "covered": 0,
+          "total": 300
+        },
+        "otp": {
+          "covered": 839,
+          "total": 1500
+        },
+        "password": {
+          "covered": 248,
+          "total": 2000
+        },
+        "link": {
+          "covered": 0,
+          "total": 200
+        },
+        "bearer": {
+          "covered": 0,
+          "total": 300
+        },
+        "cookie": {
+          "covered": 0,
+          "total": 200
+        },
+        "api_key": {
+          "covered": 0,
+          "total": 500
+        }
+      },
+      "live": null
+    }
+  },
+  {
+    "id": "words",
+    "bytes": 983083,
+    "main": {
+      "covered": 513,
+      "total": 520,
+      "alarms": 93,
+      "clean": 640,
+      "precision": 0.6511391285113913,
+      "p95": 1.6299999952316284,
+      "p99": 2.1649999618530273,
+      "loss": 11.149010090489908,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 0,
+      "leaks": 7,
+      "labels": {
+        "otp": {
+          "covered": 153,
+          "total": 160
+        },
+        "password": {
+          "covered": 240,
+          "total": 240
+        },
+        "bearer": {
+          "covered": 20,
+          "total": 20
+        },
+        "private_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "api_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "username": {
+          "covered": 19,
+          "total": 20
+        },
+        "cookie": {
+          "covered": 20,
+          "total": 20
+        },
+        "link": {
+          "covered": 20,
+          "total": 20
+        },
+        "connection": {
+          "covered": 20,
+          "total": 20
+        },
+        "finance": {
+          "covered": 20,
+          "total": 20
+        },
+        "address": {
+          "covered": 10,
+          "total": 20
+        },
+        "email": {
+          "covered": 60,
+          "total": 60
+        },
+        "phone": {
+          "covered": 20,
+          "total": 20
+        },
+        "person": {
+          "covered": 4,
+          "total": 20
+        }
+      },
+      "live": null
+    },
+    "target": {
+      "covered": 393,
+      "total": 400,
+      "alarms": 52,
+      "clean": 400,
+      "precision": 0.5197896238188625,
+      "p95": 3.7850000262260437,
+      "p99": 4.6049999594688416,
+      "loss": 14.432253754204737,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 29,
+      "leaks": 7,
+      "labels": {
+        "otp": {
+          "covered": 42,
+          "total": 42
+        },
+        "password": {
+          "covered": 315,
+          "total": 321
+        },
+        "api_key": {
+          "covered": 36,
+          "total": 37
+        }
+      },
+      "live": null
+    },
+    "previous": {
+      "covered": 2916,
+      "total": 3000,
+      "alarms": 801,
+      "clean": 3000,
+      "precision": 0.5847788584673024,
+      "p95": 1.524999976158142,
+      "p99": 2.0300000309944153,
+      "loss": 13.78431789135398,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 143,
+      "leaks": 84,
+      "labels": {
+        "bearer": {
+          "covered": 200,
+          "total": 200
+        },
+        "password": {
+          "covered": 1200,
+          "total": 1200
+        },
+        "cookie": {
+          "covered": 100,
+          "total": 100
+        },
+        "api_key": {
+          "covered": 300,
+          "total": 300
+        },
+        "otp": {
+          "covered": 916,
+          "total": 1000
+        },
+        "link": {
+          "covered": 100,
+          "total": 100
+        },
+        "connection": {
+          "covered": 100,
+          "total": 100
+        }
+      },
+      "live": null
+    },
+    "blind": {
+      "covered": 4348,
+      "total": 5000,
+      "alarms": 914,
+      "clean": 5000,
+      "precision": 0.6351366170154437,
+      "p95": 1.300000011920929,
+      "p99": 1.5700000524520874,
+      "loss": 8.647318273783666,
+      "full": 4,
+      "blankClean": 2,
+      "regressions": 0,
+      "recovered": 2,
+      "leaks": 652,
+      "labels": {
+        "connection": {
+          "covered": 299,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1336,
+          "total": 1500
+        },
+        "password": {
+          "covered": 1554,
+          "total": 2000
+        },
+        "link": {
+          "covered": 200,
+          "total": 200
+        },
+        "bearer": {
+          "covered": 299,
+          "total": 300
+        },
+        "cookie": {
+          "covered": 200,
+          "total": 200
+        },
+        "api_key": {
+          "covered": 460,
+          "total": 500
+        }
+      },
+      "live": null
+    }
+  },
+  {
+    "id": "otp",
+    "bytes": 982867,
+    "main": {
+      "covered": 520,
+      "total": 520,
+      "alarms": 93,
+      "clean": 640,
+      "precision": 0.6518783384099236,
+      "p95": 1.7049999833106995,
+      "p99": 2.199999988079071,
+      "loss": 11.149010090489908,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 7,
+      "leaks": 0,
+      "labels": {
+        "otp": {
+          "covered": 160,
+          "total": 160
+        },
+        "password": {
+          "covered": 240,
+          "total": 240
+        },
+        "bearer": {
+          "covered": 20,
+          "total": 20
+        },
+        "private_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "api_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "username": {
+          "covered": 19,
+          "total": 20
+        },
+        "cookie": {
+          "covered": 20,
+          "total": 20
+        },
+        "link": {
+          "covered": 20,
+          "total": 20
+        },
+        "connection": {
+          "covered": 20,
+          "total": 20
+        },
+        "finance": {
+          "covered": 20,
+          "total": 20
+        },
+        "address": {
+          "covered": 10,
+          "total": 20
+        },
+        "email": {
+          "covered": 60,
+          "total": 60
+        },
+        "phone": {
+          "covered": 20,
+          "total": 20
+        },
+        "person": {
+          "covered": 4,
+          "total": 20
+        }
+      },
+      "live": null
+    },
+    "target": {
+      "covered": 364,
+      "total": 400,
+      "alarms": 52,
+      "clean": 400,
+      "precision": 0.4844129358065456,
+      "p95": 3.550000011920929,
+      "p99": 4.379999995231628,
+      "loss": 14.23777309452634,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 0,
+      "leaks": 36,
+      "labels": {
+        "otp": {
+          "covered": 42,
+          "total": 42
+        },
+        "password": {
+          "covered": 286,
+          "total": 321
+        },
+        "api_key": {
+          "covered": 36,
+          "total": 37
+        }
+      },
+      "live": null
+    },
+    "previous": {
+      "covered": 2857,
+      "total": 3000,
+      "alarms": 801,
+      "clean": 3000,
+      "precision": 0.5774992192463843,
+      "p95": 1.4649999737739563,
+      "p99": 1.899999976158142,
+      "loss": 13.78431789135398,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 84,
+      "leaks": 143,
+      "labels": {
+        "bearer": {
+          "covered": 200,
+          "total": 200
+        },
+        "password": {
+          "covered": 1061,
+          "total": 1200
+        },
+        "cookie": {
+          "covered": 100,
+          "total": 100
+        },
+        "api_key": {
+          "covered": 296,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1000,
+          "total": 1000
+        },
+        "link": {
+          "covered": 100,
+          "total": 100
+        },
+        "connection": {
+          "covered": 100,
+          "total": 100
+        }
+      },
+      "live": null
+    },
+    "blind": {
+      "covered": 4346,
+      "total": 5000,
+      "alarms": 914,
+      "clean": 5000,
+      "precision": 0.6350098727512067,
+      "p95": 1.300000011920929,
+      "p99": 1.5899999737739563,
+      "loss": 8.647318273783666,
+      "full": 4,
+      "blankClean": 2,
+      "regressions": 0,
+      "recovered": 0,
+      "leaks": 654,
+      "labels": {
+        "connection": {
+          "covered": 299,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1336,
+          "total": 1500
+        },
+        "password": {
+          "covered": 1552,
+          "total": 2000
+        },
+        "link": {
+          "covered": 200,
+          "total": 200
+        },
+        "bearer": {
+          "covered": 299,
+          "total": 300
+        },
+        "cookie": {
+          "covered": 200,
+          "total": 200
+        },
+        "api_key": {
+          "covered": 460,
+          "total": 500
+        }
+      },
+      "live": null
+    }
+  },
+  {
+    "id": "rules",
+    "bytes": 937363,
+    "main": {
+      "covered": 520,
+      "total": 520,
+      "alarms": 93,
+      "clean": 640,
+      "precision": 0.6518783384099236,
+      "p95": 1.600000023841858,
+      "p99": 2.1200000047683716,
+      "loss": 11.149010090489908,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 7,
+      "leaks": 0,
+      "labels": {
+        "otp": {
+          "covered": 160,
+          "total": 160
+        },
+        "password": {
+          "covered": 240,
+          "total": 240
+        },
+        "bearer": {
+          "covered": 20,
+          "total": 20
+        },
+        "private_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "api_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "username": {
+          "covered": 19,
+          "total": 20
+        },
+        "cookie": {
+          "covered": 20,
+          "total": 20
+        },
+        "link": {
+          "covered": 20,
+          "total": 20
+        },
+        "connection": {
+          "covered": 20,
+          "total": 20
+        },
+        "finance": {
+          "covered": 20,
+          "total": 20
+        },
+        "address": {
+          "covered": 10,
+          "total": 20
+        },
+        "email": {
+          "covered": 60,
+          "total": 60
+        },
+        "phone": {
+          "covered": 20,
+          "total": 20
+        },
+        "person": {
+          "covered": 4,
+          "total": 20
+        }
+      },
+      "live": null
+    },
+    "target": {
+      "covered": 390,
+      "total": 400,
+      "alarms": 52,
+      "clean": 400,
+      "precision": 0.5187139471448374,
+      "p95": 3.450000047683716,
+      "p99": 4.435000002384186,
+      "loss": 14.41598809903163,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 26,
+      "leaks": 10,
+      "labels": {
+        "otp": {
+          "covered": 42,
+          "total": 42
+        },
+        "password": {
+          "covered": 312,
+          "total": 321
+        },
+        "api_key": {
+          "covered": 36,
+          "total": 37
+        }
+      },
+      "live": null
+    },
+    "previous": {
+      "covered": 3000,
+      "total": 3000,
+      "alarms": 801,
+      "clean": 3000,
+      "precision": 0.5858401701610453,
+      "p95": 1.5149999856948853,
+      "p99": 2.0149999856948853,
+      "loss": 13.897537458503928,
+      "full": 2,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 227,
+      "leaks": 0,
+      "labels": {
+        "bearer": {
+          "covered": 200,
+          "total": 200
+        },
+        "password": {
+          "covered": 1200,
+          "total": 1200
+        },
+        "cookie": {
+          "covered": 100,
+          "total": 100
+        },
+        "api_key": {
+          "covered": 300,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1000,
+          "total": 1000
+        },
+        "link": {
+          "covered": 100,
+          "total": 100
+        },
+        "connection": {
+          "covered": 100,
+          "total": 100
+        }
+      },
+      "live": null
+    },
+    "blind": {
+      "covered": 4346,
+      "total": 5000,
+      "alarms": 914,
+      "clean": 5000,
+      "precision": 0.6350098727512067,
+      "p95": 1.2599999904632568,
+      "p99": 1.5300000309944153,
+      "loss": 8.647318273783666,
+      "full": 4,
+      "blankClean": 2,
+      "regressions": 0,
+      "recovered": 0,
+      "leaks": 654,
+      "labels": {
+        "connection": {
+          "covered": 299,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1336,
+          "total": 1500
+        },
+        "password": {
+          "covered": 1552,
+          "total": 2000
+        },
+        "link": {
+          "covered": 200,
+          "total": 200
+        },
+        "bearer": {
+          "covered": 299,
+          "total": 300
+        },
+        "cookie": {
+          "covered": 200,
+          "total": 200
+        },
+        "api_key": {
+          "covered": 460,
+          "total": 500
+        }
+      },
+      "live": null
+    }
+  },
+  {
+    "id": "paired",
+    "bytes": 1028587,
+    "main": {
+      "covered": 520,
+      "total": 520,
+      "alarms": 93,
+      "clean": 640,
+      "precision": 0.6518783384099236,
+      "p95": 1.899999976158142,
+      "p99": 2.465000033378601,
+      "loss": 11.149010090489908,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 7,
+      "leaks": 0,
+      "labels": {
+        "otp": {
+          "covered": 160,
+          "total": 160
+        },
+        "password": {
+          "covered": 240,
+          "total": 240
+        },
+        "bearer": {
+          "covered": 20,
+          "total": 20
+        },
+        "private_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "api_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "username": {
+          "covered": 19,
+          "total": 20
+        },
+        "cookie": {
+          "covered": 20,
+          "total": 20
+        },
+        "link": {
+          "covered": 20,
+          "total": 20
+        },
+        "connection": {
+          "covered": 20,
+          "total": 20
+        },
+        "finance": {
+          "covered": 20,
+          "total": 20
+        },
+        "address": {
+          "covered": 10,
+          "total": 20
+        },
+        "email": {
+          "covered": 60,
+          "total": 60
+        },
+        "phone": {
+          "covered": 20,
+          "total": 20
+        },
+        "person": {
+          "covered": 4,
+          "total": 20
+        }
+      },
+      "live": null
+    },
+    "target": {
+      "covered": 393,
+      "total": 400,
+      "alarms": 52,
+      "clean": 400,
+      "precision": 0.5197896238188625,
+      "p95": 4.550000011920929,
+      "p99": 7.2799999713897705,
+      "loss": 14.432253754204737,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 29,
+      "leaks": 7,
+      "labels": {
+        "otp": {
+          "covered": 42,
+          "total": 42
+        },
+        "password": {
+          "covered": 315,
+          "total": 321
+        },
+        "api_key": {
+          "covered": 36,
+          "total": 37
+        }
+      },
+      "live": null
+    },
+    "previous": {
+      "covered": 3000,
+      "total": 3000,
+      "alarms": 801,
+      "clean": 3000,
+      "precision": 0.5876504282936571,
+      "p95": 1.5199999809265137,
+      "p99": 1.9800000190734863,
+      "loss": 13.78431789135398,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 227,
+      "leaks": 0,
+      "labels": {
+        "bearer": {
+          "covered": 200,
+          "total": 200
+        },
+        "password": {
+          "covered": 1200,
+          "total": 1200
+        },
+        "cookie": {
+          "covered": 100,
+          "total": 100
+        },
+        "api_key": {
+          "covered": 300,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1000,
+          "total": 1000
+        },
+        "link": {
+          "covered": 100,
+          "total": 100
+        },
+        "connection": {
+          "covered": 100,
+          "total": 100
+        }
+      },
+      "live": null
+    },
+    "blind": {
+      "covered": 4348,
+      "total": 5000,
+      "alarms": 914,
+      "clean": 5000,
+      "precision": 0.6351366170154437,
+      "p95": 1.5049999952316284,
+      "p99": 1.8849999904632568,
+      "loss": 8.647318273783666,
+      "full": 4,
+      "blankClean": 2,
+      "regressions": 0,
+      "recovered": 2,
+      "leaks": 652,
+      "labels": {
+        "connection": {
+          "covered": 299,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1336,
+          "total": 1500
+        },
+        "password": {
+          "covered": 1554,
+          "total": 2000
+        },
+        "link": {
+          "covered": 200,
+          "total": 200
+        },
+        "bearer": {
+          "covered": 299,
+          "total": 300
+        },
+        "cookie": {
+          "covered": 200,
+          "total": 200
+        },
+        "api_key": {
+          "covered": 460,
+          "total": 500
+        }
+      },
+      "live": null
+    }
+  },
+  {
+    "id": "grammar",
+    "bytes": 937363,
+    "main": {
+      "covered": 513,
+      "total": 520,
+      "alarms": 93,
+      "clean": 640,
+      "precision": 0.6493008072698399,
+      "p95": 1.8450000286102295,
+      "p99": 2.39000004529953,
+      "loss": 11.231397298709977,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 0,
+      "leaks": 7,
+      "labels": {
+        "otp": {
+          "covered": 153,
+          "total": 160
+        },
+        "password": {
+          "covered": 240,
+          "total": 240
+        },
+        "bearer": {
+          "covered": 20,
+          "total": 20
+        },
+        "private_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "api_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "username": {
+          "covered": 19,
+          "total": 20
+        },
+        "cookie": {
+          "covered": 20,
+          "total": 20
+        },
+        "link": {
+          "covered": 20,
+          "total": 20
+        },
+        "connection": {
+          "covered": 20,
+          "total": 20
+        },
+        "finance": {
+          "covered": 20,
+          "total": 20
+        },
+        "address": {
+          "covered": 10,
+          "total": 20
+        },
+        "email": {
+          "covered": 60,
+          "total": 60
+        },
+        "phone": {
+          "covered": 20,
+          "total": 20
+        },
+        "person": {
+          "covered": 4,
+          "total": 20
+        }
+      },
+      "live": null
+    },
+    "target": {
+      "covered": 364,
+      "total": 400,
+      "alarms": 52,
+      "clean": 400,
+      "precision": 0.4844129358065456,
+      "p95": 4.425000011920929,
+      "p99": 5.615000009536743,
+      "loss": 14.23777309452634,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 0,
+      "leaks": 36,
+      "labels": {
+        "otp": {
+          "covered": 42,
+          "total": 42
+        },
+        "password": {
+          "covered": 286,
+          "total": 321
+        },
+        "api_key": {
+          "covered": 36,
+          "total": 37
+        }
+      },
+      "live": null
+    },
+    "previous": {
+      "covered": 2866,
+      "total": 3000,
+      "alarms": 801,
+      "clean": 3000,
+      "precision": 0.5810278368018109,
+      "p95": 1.6299999952316284,
+      "p99": 2.175000011920929,
+      "loss": 13.785633164571752,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 93,
+      "leaks": 134,
+      "labels": {
+        "bearer": {
+          "covered": 200,
+          "total": 200
+        },
+        "password": {
+          "covered": 1154,
+          "total": 1200
+        },
+        "cookie": {
+          "covered": 100,
+          "total": 100
+        },
+        "api_key": {
+          "covered": 296,
+          "total": 300
+        },
+        "otp": {
+          "covered": 916,
+          "total": 1000
+        },
+        "link": {
+          "covered": 100,
+          "total": 100
+        },
+        "connection": {
+          "covered": 100,
+          "total": 100
+        }
+      },
+      "live": null
+    },
+    "blind": {
+      "covered": 4346,
+      "total": 5000,
+      "alarms": 914,
+      "clean": 5000,
+      "precision": 0.6350098727512067,
+      "p95": 1.4550000429153442,
+      "p99": 1.7450000047683716,
+      "loss": 8.647318273783666,
+      "full": 4,
+      "blankClean": 2,
+      "regressions": 0,
+      "recovered": 0,
+      "leaks": 654,
+      "labels": {
+        "connection": {
+          "covered": 299,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1336,
+          "total": 1500
+        },
+        "password": {
+          "covered": 1552,
+          "total": 2000
+        },
+        "link": {
+          "covered": 200,
+          "total": 200
+        },
+        "bearer": {
+          "covered": 299,
+          "total": 300
+        },
+        "cookie": {
+          "covered": 200,
+          "total": 200
+        },
+        "api_key": {
+          "covered": 460,
+          "total": 500
+        }
+      },
+      "live": null
+    }
+  },
+  {
+    "id": "tech",
+    "bytes": 937363,
+    "main": {
+      "covered": 513,
+      "total": 520,
+      "alarms": 93,
+      "clean": 640,
+      "precision": 0.6511391285113913,
+      "p95": 1.5299999713897705,
+      "p99": 2.0149999856948853,
+      "loss": 11.149010090489908,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 0,
+      "leaks": 7,
+      "labels": {
+        "otp": {
+          "covered": 153,
+          "total": 160
+        },
+        "password": {
+          "covered": 240,
+          "total": 240
+        },
+        "bearer": {
+          "covered": 20,
+          "total": 20
+        },
+        "private_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "api_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "username": {
+          "covered": 19,
+          "total": 20
+        },
+        "cookie": {
+          "covered": 20,
+          "total": 20
+        },
+        "link": {
+          "covered": 20,
+          "total": 20
+        },
+        "connection": {
+          "covered": 20,
+          "total": 20
+        },
+        "finance": {
+          "covered": 20,
+          "total": 20
+        },
+        "address": {
+          "covered": 10,
+          "total": 20
+        },
+        "email": {
+          "covered": 60,
+          "total": 60
+        },
+        "phone": {
+          "covered": 20,
+          "total": 20
+        },
+        "person": {
+          "covered": 4,
+          "total": 20
+        }
+      },
+      "live": null
+    },
+    "target": {
+      "covered": 364,
+      "total": 400,
+      "alarms": 52,
+      "clean": 400,
+      "precision": 0.4844129358065456,
+      "p95": 3.759999990463257,
+      "p99": 4.8299999833106995,
+      "loss": 14.23777309452634,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 0,
+      "leaks": 36,
+      "labels": {
+        "otp": {
+          "covered": 42,
+          "total": 42
+        },
+        "password": {
+          "covered": 286,
+          "total": 321
+        },
+        "api_key": {
+          "covered": 36,
+          "total": 37
+        }
+      },
+      "live": null
+    },
+    "previous": {
+      "covered": 2773,
+      "total": 3000,
+      "alarms": 801,
+      "clean": 3000,
+      "precision": 0.5744840077656425,
+      "p95": 1.3950000405311584,
+      "p99": 1.8499999642372131,
+      "loss": 13.78431789135398,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 0,
+      "leaks": 227,
+      "labels": {
+        "bearer": {
+          "covered": 200,
+          "total": 200
+        },
+        "password": {
+          "covered": 1061,
+          "total": 1200
+        },
+        "cookie": {
+          "covered": 100,
+          "total": 100
+        },
+        "api_key": {
+          "covered": 296,
+          "total": 300
+        },
+        "otp": {
+          "covered": 916,
+          "total": 1000
+        },
+        "link": {
+          "covered": 100,
+          "total": 100
+        },
+        "connection": {
+          "covered": 100,
+          "total": 100
+        }
+      },
+      "live": null
+    },
+    "blind": {
+      "covered": 4346,
+      "total": 5000,
+      "alarms": 914,
+      "clean": 5000,
+      "precision": 0.6350098727512067,
+      "p95": 1.2450000047683716,
+      "p99": 1.48499995470047,
+      "loss": 8.647318273783666,
+      "full": 4,
+      "blankClean": 2,
+      "regressions": 0,
+      "recovered": 0,
+      "leaks": 654,
+      "labels": {
+        "connection": {
+          "covered": 299,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1336,
+          "total": 1500
+        },
+        "password": {
+          "covered": 1552,
+          "total": 2000
+        },
+        "link": {
+          "covered": 200,
+          "total": 200
+        },
+        "bearer": {
+          "covered": 299,
+          "total": 300
+        },
+        "cookie": {
+          "covered": 200,
+          "total": 200
+        },
+        "api_key": {
+          "covered": 460,
+          "total": 500
+        }
+      },
+      "live": null
+    }
+  },
+  {
+    "id": "phrases",
+    "bytes": 937363,
+    "main": {
+      "covered": 513,
+      "total": 520,
+      "alarms": 93,
+      "clean": 640,
+      "precision": 0.6493008072698399,
+      "p95": 1.5049999952316284,
+      "p99": 1.9850000143051147,
+      "loss": 11.231397298709977,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 0,
+      "leaks": 7,
+      "labels": {
+        "otp": {
+          "covered": 153,
+          "total": 160
+        },
+        "password": {
+          "covered": 240,
+          "total": 240
+        },
+        "bearer": {
+          "covered": 20,
+          "total": 20
+        },
+        "private_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "api_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "username": {
+          "covered": 19,
+          "total": 20
+        },
+        "cookie": {
+          "covered": 20,
+          "total": 20
+        },
+        "link": {
+          "covered": 20,
+          "total": 20
+        },
+        "connection": {
+          "covered": 20,
+          "total": 20
+        },
+        "finance": {
+          "covered": 20,
+          "total": 20
+        },
+        "address": {
+          "covered": 10,
+          "total": 20
+        },
+        "email": {
+          "covered": 60,
+          "total": 60
+        },
+        "phone": {
+          "covered": 20,
+          "total": 20
+        },
+        "person": {
+          "covered": 4,
+          "total": 20
+        }
+      },
+      "live": null
+    },
+    "target": {
+      "covered": 364,
+      "total": 400,
+      "alarms": 52,
+      "clean": 400,
+      "precision": 0.4844129358065456,
+      "p95": 3.439999997615814,
+      "p99": 4.259999990463257,
+      "loss": 14.23777309452634,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 0,
+      "leaks": 36,
+      "labels": {
+        "otp": {
+          "covered": 42,
+          "total": 42
+        },
+        "password": {
+          "covered": 286,
+          "total": 321
+        },
+        "api_key": {
+          "covered": 36,
+          "total": 37
+        }
+      },
+      "live": null
+    },
+    "previous": {
+      "covered": 2866,
+      "total": 3000,
+      "alarms": 801,
+      "clean": 3000,
+      "precision": 0.5810278368018109,
+      "p95": 1.425000011920929,
+      "p99": 1.909999966621399,
+      "loss": 13.785633164571752,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 93,
+      "leaks": 134,
+      "labels": {
+        "bearer": {
+          "covered": 200,
+          "total": 200
+        },
+        "password": {
+          "covered": 1154,
+          "total": 1200
+        },
+        "cookie": {
+          "covered": 100,
+          "total": 100
+        },
+        "api_key": {
+          "covered": 296,
+          "total": 300
+        },
+        "otp": {
+          "covered": 916,
+          "total": 1000
+        },
+        "link": {
+          "covered": 100,
+          "total": 100
+        },
+        "connection": {
+          "covered": 100,
+          "total": 100
+        }
+      },
+      "live": null
+    },
+    "blind": {
+      "covered": 4346,
+      "total": 5000,
+      "alarms": 914,
+      "clean": 5000,
+      "precision": 0.6350098727512067,
+      "p95": 1.215000033378601,
+      "p99": 1.4599999785423279,
+      "loss": 8.647318273783666,
+      "full": 4,
+      "blankClean": 2,
+      "regressions": 0,
+      "recovered": 0,
+      "leaks": 654,
+      "labels": {
+        "connection": {
+          "covered": 299,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1336,
+          "total": 1500
+        },
+        "password": {
+          "covered": 1552,
+          "total": 2000
+        },
+        "link": {
+          "covered": 200,
+          "total": 200
+        },
+        "bearer": {
+          "covered": 299,
+          "total": 300
+        },
+        "cookie": {
+          "covered": 200,
+          "total": 200
+        },
+        "api_key": {
+          "covered": 460,
+          "total": 500
+        }
+      },
+      "live": null
+    }
+  },
+  {
+    "id": "tiny",
+    "bytes": 390996,
+    "main": {
+      "covered": 519,
+      "total": 520,
+      "alarms": 91,
+      "clean": 640,
+      "precision": 0.6765366457349773,
+      "p95": 1.3549999594688416,
+      "p99": 1.9399999976158142,
+      "loss": 10.04397222929293,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 1,
+      "recovered": 7,
+      "leaks": 1,
+      "labels": {
+        "otp": {
+          "covered": 159,
+          "total": 160
+        },
+        "password": {
+          "covered": 240,
+          "total": 240
+        },
+        "bearer": {
+          "covered": 20,
+          "total": 20
+        },
+        "private_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "api_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "username": {
+          "covered": 19,
+          "total": 20
+        },
+        "cookie": {
+          "covered": 20,
+          "total": 20
+        },
+        "link": {
+          "covered": 20,
+          "total": 20
+        },
+        "connection": {
+          "covered": 20,
+          "total": 20
+        },
+        "finance": {
+          "covered": 20,
+          "total": 20
+        },
+        "address": {
+          "covered": 10,
+          "total": 20
+        },
+        "email": {
+          "covered": 60,
+          "total": 60
+        },
+        "phone": {
+          "covered": 20,
+          "total": 20
+        },
+        "person": {
+          "covered": 4,
+          "total": 20
+        }
+      },
+      "live": null
+    },
+    "target": {
+      "covered": 376,
+      "total": 400,
+      "alarms": 52,
+      "clean": 400,
+      "precision": 0.5132843670656511,
+      "p95": 3.1549999713897705,
+      "p99": 3.619999945163727,
+      "loss": 14.372224750586348,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 17,
+      "recovered": 29,
+      "leaks": 24,
+      "labels": {
+        "otp": {
+          "covered": 42,
+          "total": 42
+        },
+        "password": {
+          "covered": 305,
+          "total": 321
+        },
+        "api_key": {
+          "covered": 29,
+          "total": 37
+        }
+      },
+      "live": null
+    },
+    "previous": {
+      "covered": 3000,
+      "total": 3000,
+      "alarms": 754,
+      "clean": 3000,
+      "precision": 0.6258969450694608,
+      "p95": 1.3100000023841858,
+      "p99": 1.840000033378601,
+      "loss": 11.758171320488698,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 227,
+      "leaks": 0,
+      "labels": {
+        "bearer": {
+          "covered": 200,
+          "total": 200
+        },
+        "password": {
+          "covered": 1200,
+          "total": 1200
+        },
+        "cookie": {
+          "covered": 100,
+          "total": 100
+        },
+        "api_key": {
+          "covered": 300,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1000,
+          "total": 1000
+        },
+        "link": {
+          "covered": 100,
+          "total": 100
+        },
+        "connection": {
+          "covered": 100,
+          "total": 100
+        }
+      },
+      "live": null
+    },
+    "blind": {
+      "covered": 4289,
+      "total": 5000,
+      "alarms": 643,
+      "clean": 5000,
+      "precision": 0.6661148543990086,
+      "p95": 1.074999988079071,
+      "p99": 1.3899999856948853,
+      "loss": 7.434174115626135,
+      "full": 4,
+      "blankClean": 2,
+      "regressions": 59,
+      "recovered": 2,
+      "leaks": 711,
+      "labels": {
+        "connection": {
+          "covered": 299,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1336,
+          "total": 1500
+        },
+        "password": {
+          "covered": 1504,
+          "total": 2000
+        },
+        "link": {
+          "covered": 200,
+          "total": 200
+        },
+        "bearer": {
+          "covered": 298,
+          "total": 300
+        },
+        "cookie": {
+          "covered": 200,
+          "total": 200
+        },
+        "api_key": {
+          "covered": 452,
+          "total": 500
+        }
+      },
+      "live": null
+    }
+  },
+  {
+    "id": "compact",
+    "bytes": 424875,
+    "main": {
+      "covered": 519,
+      "total": 520,
+      "alarms": 91,
+      "clean": 640,
+      "precision": 0.6652244456462953,
+      "p95": 1.6399999856948853,
+      "p99": 2.1050000190734863,
+      "loss": 10.558503661761653,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 1,
+      "recovered": 7,
+      "leaks": 1,
+      "labels": {
+        "otp": {
+          "covered": 159,
+          "total": 160
+        },
+        "password": {
+          "covered": 240,
+          "total": 240
+        },
+        "bearer": {
+          "covered": 20,
+          "total": 20
+        },
+        "private_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "api_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "username": {
+          "covered": 19,
+          "total": 20
+        },
+        "cookie": {
+          "covered": 20,
+          "total": 20
+        },
+        "link": {
+          "covered": 20,
+          "total": 20
+        },
+        "connection": {
+          "covered": 20,
+          "total": 20
+        },
+        "finance": {
+          "covered": 20,
+          "total": 20
+        },
+        "address": {
+          "covered": 10,
+          "total": 20
+        },
+        "email": {
+          "covered": 60,
+          "total": 60
+        },
+        "phone": {
+          "covered": 20,
+          "total": 20
+        },
+        "person": {
+          "covered": 4,
+          "total": 20
+        }
+      },
+      "live": null
+    },
+    "target": {
+      "covered": 380,
+      "total": 400,
+      "alarms": 52,
+      "clean": 400,
+      "precision": 0.5136371873867344,
+      "p95": 3.4649999737739563,
+      "p99": 4.245000004768372,
+      "loss": 14.372224750586348,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 13,
+      "recovered": 29,
+      "leaks": 20,
+      "labels": {
+        "otp": {
+          "covered": 42,
+          "total": 42
+        },
+        "password": {
+          "covered": 309,
+          "total": 321
+        },
+        "api_key": {
+          "covered": 29,
+          "total": 37
+        }
+      },
+      "live": null
+    },
+    "previous": {
+      "covered": 3000,
+      "total": 3000,
+      "alarms": 754,
+      "clean": 3000,
+      "precision": 0.6212306393191263,
+      "p95": 1.449999988079071,
+      "p99": 1.9549999833106995,
+      "loss": 11.999036032015875,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 227,
+      "leaks": 0,
+      "labels": {
+        "bearer": {
+          "covered": 200,
+          "total": 200
+        },
+        "password": {
+          "covered": 1200,
+          "total": 1200
+        },
+        "cookie": {
+          "covered": 100,
+          "total": 100
+        },
+        "api_key": {
+          "covered": 300,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1000,
+          "total": 1000
+        },
+        "link": {
+          "covered": 100,
+          "total": 100
+        },
+        "connection": {
+          "covered": 100,
+          "total": 100
+        }
+      },
+      "live": null
+    },
+    "blind": {
+      "covered": 4339,
+      "total": 5000,
+      "alarms": 643,
+      "clean": 5000,
+      "precision": 0.6675980344927257,
+      "p95": 1.3550000190734863,
+      "p99": 1.6850000023841858,
+      "loss": 7.437040877120649,
+      "full": 4,
+      "blankClean": 2,
+      "regressions": 9,
+      "recovered": 2,
+      "leaks": 661,
+      "labels": {
+        "connection": {
+          "covered": 299,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1336,
+          "total": 1500
+        },
+        "password": {
+          "covered": 1554,
+          "total": 2000
+        },
+        "link": {
+          "covered": 200,
+          "total": 200
+        },
+        "bearer": {
+          "covered": 298,
+          "total": 300
+        },
+        "cookie": {
+          "covered": 200,
+          "total": 200
+        },
+        "api_key": {
+          "covered": 452,
+          "total": 500
+        }
+      },
+      "live": null
+    }
+  },
+  {
+    "id": "adaptive",
+    "bytes": 1107664,
+    "main": {
+      "covered": 520,
+      "total": 520,
+      "alarms": 93,
+      "clean": 640,
+      "precision": 0.6500418189021437,
+      "p95": 1.925000011920929,
+      "p99": 2.4649999737739563,
+      "loss": 11.231397298709977,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 7,
+      "leaks": 0,
+      "labels": {
+        "otp": {
+          "covered": 160,
+          "total": 160
+        },
+        "password": {
+          "covered": 240,
+          "total": 240
+        },
+        "bearer": {
+          "covered": 20,
+          "total": 20
+        },
+        "private_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "api_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "username": {
+          "covered": 19,
+          "total": 20
+        },
+        "cookie": {
+          "covered": 20,
+          "total": 20
+        },
+        "link": {
+          "covered": 20,
+          "total": 20
+        },
+        "connection": {
+          "covered": 20,
+          "total": 20
+        },
+        "finance": {
+          "covered": 20,
+          "total": 20
+        },
+        "address": {
+          "covered": 10,
+          "total": 20
+        },
+        "email": {
+          "covered": 60,
+          "total": 60
+        },
+        "phone": {
+          "covered": 20,
+          "total": 20
+        },
+        "person": {
+          "covered": 4,
+          "total": 20
+        }
+      },
+      "live": {
+        "frames": 228,
+        "leaks": 0,
+        "bad": 0,
+        "releasesP95": 7.870000004768372
+      }
+    },
+    "target": {
+      "covered": 393,
+      "total": 400,
+      "alarms": 52,
+      "clean": 400,
+      "precision": 0.5197896238188625,
+      "p95": 3.8550000190734863,
+      "p99": 5.230000019073486,
+      "loss": 14.432253754204737,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 29,
+      "leaks": 7,
+      "labels": {
+        "otp": {
+          "covered": 42,
+          "total": 42
+        },
+        "password": {
+          "covered": 315,
+          "total": 321
+        },
+        "api_key": {
+          "covered": 36,
+          "total": 37
+        }
+      },
+      "live": null
+    },
+    "previous": {
+      "covered": 3000,
+      "total": 3000,
+      "alarms": 801,
+      "clean": 3000,
+      "precision": 0.5876195480819758,
+      "p95": 1.7800000309944153,
+      "p99": 2.35999995470047,
+      "loss": 13.785633164571752,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 227,
+      "leaks": 0,
+      "labels": {
+        "bearer": {
+          "covered": 200,
+          "total": 200
+        },
+        "password": {
+          "covered": 1200,
+          "total": 1200
+        },
+        "cookie": {
+          "covered": 100,
+          "total": 100
+        },
+        "api_key": {
+          "covered": 300,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1000,
+          "total": 1000
+        },
+        "link": {
+          "covered": 100,
+          "total": 100
+        },
+        "connection": {
+          "covered": 100,
+          "total": 100
+        }
+      },
+      "live": {
+        "frames": 228,
+        "leaks": 0,
+        "bad": 0,
+        "releasesP95": 7.944999992847443
+      }
+    },
+    "blind": {
+      "covered": 4348,
+      "total": 5000,
+      "alarms": 914,
+      "clean": 5000,
+      "precision": 0.6351366170154437,
+      "p95": 1.4350000023841858,
+      "p99": 1.7549999952316284,
+      "loss": 8.647318273783666,
+      "full": 4,
+      "blankClean": 2,
+      "regressions": 0,
+      "recovered": 2,
+      "leaks": 652,
+      "labels": {
+        "connection": {
+          "covered": 299,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1336,
+          "total": 1500
+        },
+        "password": {
+          "covered": 1554,
+          "total": 2000
+        },
+        "link": {
+          "covered": 200,
+          "total": 200
+        },
+        "bearer": {
+          "covered": 299,
+          "total": 300
+        },
+        "cookie": {
+          "covered": 200,
+          "total": 200
+        },
+        "api_key": {
+          "covered": 460,
+          "total": 500
+        }
+      },
+      "live": {
+        "frames": 2280,
+        "leaks": 181,
+        "bad": 33,
+        "releasesP95": 7.826666633288369
+      }
+    }
+  },
+  {
+    "id": "mini",
+    "bytes": 540488,
+    "main": {
+      "covered": 319,
+      "total": 520,
+      "alarms": 235,
+      "clean": 640,
+      "precision": 0.693972280334728,
+      "p95": 0.2200000286102295,
+      "p99": 0.3149999976158142,
+      "loss": 6.928259006728932,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 198,
+      "recovered": 4,
+      "leaks": 201,
+      "labels": {
+        "otp": {
+          "covered": 114,
+          "total": 160
+        },
+        "password": {
+          "covered": 98,
+          "total": 240
+        },
+        "bearer": {
+          "covered": 19,
+          "total": 20
+        },
+        "private_key": {
+          "covered": 19,
+          "total": 20
+        },
+        "api_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "username": {
+          "covered": 10,
+          "total": 20
+        },
+        "cookie": {
+          "covered": 11,
+          "total": 20
+        },
+        "link": {
+          "covered": 19,
+          "total": 20
+        },
+        "connection": {
+          "covered": 19,
+          "total": 20
+        },
+        "finance": {
+          "covered": 20,
+          "total": 20
+        },
+        "address": {
+          "covered": 2,
+          "total": 20
+        },
+        "email": {
+          "covered": 48,
+          "total": 60
+        },
+        "phone": {
+          "covered": 20,
+          "total": 20
+        },
+        "person": {
+          "covered": 3,
+          "total": 20
+        }
+      },
+      "live": null
+    },
+    "target": {
+      "covered": 243,
+      "total": 400,
+      "alarms": 64,
+      "clean": 400,
+      "precision": 0.7785368929997898,
+      "p95": 0.6349999904632568,
+      "p99": 0.7750000357627869,
+      "loss": 3.035146295216229,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 125,
+      "recovered": 4,
+      "leaks": 157,
+      "labels": {
+        "otp": {
+          "covered": 36,
+          "total": 42
+        },
+        "password": {
+          "covered": 190,
+          "total": 321
+        },
+        "api_key": {
+          "covered": 17,
+          "total": 37
+        }
+      },
+      "live": null
+    },
+    "previous": {
+      "covered": 1815,
+      "total": 3000,
+      "alarms": 1572,
+      "clean": 3000,
+      "precision": 0.4584870584870585,
+      "p95": 0.16999995708465576,
+      "p99": 0.23500001430511475,
+      "loss": 14.679774990694971,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 1003,
+      "recovered": 45,
+      "leaks": 1185,
+      "labels": {
+        "bearer": {
+          "covered": 191,
+          "total": 200
+        },
+        "password": {
+          "covered": 433,
+          "total": 1200
+        },
+        "cookie": {
+          "covered": 100,
+          "total": 100
+        },
+        "api_key": {
+          "covered": 246,
+          "total": 300
+        },
+        "otp": {
+          "covered": 647,
+          "total": 1000
+        },
+        "link": {
+          "covered": 98,
+          "total": 100
+        },
+        "connection": {
+          "covered": 100,
+          "total": 100
+        }
+      },
+      "live": null
+    },
+    "blind": {
+      "covered": 3108,
+      "total": 5000,
+      "alarms": 2502,
+      "clean": 5000,
+      "precision": 0.4847175752804566,
+      "p95": 0.18000000715255737,
+      "p99": 0.21999996900558472,
+      "loss": 12.266897637334884,
+      "full": 16,
+      "blankClean": 16,
+      "regressions": 1353,
+      "recovered": 115,
+      "leaks": 1892,
+      "labels": {
+        "connection": {
+          "covered": 300,
+          "total": 300
+        },
+        "otp": {
+          "covered": 790,
+          "total": 1500
+        },
+        "password": {
+          "covered": 847,
+          "total": 2000
+        },
+        "link": {
+          "covered": 198,
+          "total": 200
+        },
+        "bearer": {
+          "covered": 295,
+          "total": 300
+        },
+        "cookie": {
+          "covered": 200,
+          "total": 200
+        },
+        "api_key": {
+          "covered": 478,
+          "total": 500
+        }
+      },
+      "live": null
+    }
+  },
+  {
+    "id": "newMini",
+    "bytes": 965363,
+    "main": {
+      "covered": 520,
+      "total": 520,
+      "alarms": 105,
+      "clean": 640,
+      "precision": 0.6474766519051168,
+      "p95": 2.540000021457672,
+      "p99": 3.209999978542328,
+      "loss": 11.382414605852986,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 7,
+      "leaks": 0,
+      "labels": {
+        "otp": {
+          "covered": 160,
+          "total": 160
+        },
+        "password": {
+          "covered": 240,
+          "total": 240
+        },
+        "bearer": {
+          "covered": 20,
+          "total": 20
+        },
+        "private_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "api_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "username": {
+          "covered": 19,
+          "total": 20
+        },
+        "cookie": {
+          "covered": 20,
+          "total": 20
+        },
+        "link": {
+          "covered": 20,
+          "total": 20
+        },
+        "connection": {
+          "covered": 20,
+          "total": 20
+        },
+        "finance": {
+          "covered": 20,
+          "total": 20
+        },
+        "address": {
+          "covered": 10,
+          "total": 20
+        },
+        "email": {
+          "covered": 60,
+          "total": 60
+        },
+        "phone": {
+          "covered": 20,
+          "total": 20
+        },
+        "person": {
+          "covered": 4,
+          "total": 20
+        }
+      },
+      "live": null
+    },
+    "target": {
+      "covered": 391,
+      "total": 400,
+      "alarms": 68,
+      "clean": 400,
+      "precision": 0.5082166768107121,
+      "p95": 6.004999995231628,
+      "p99": 7.289999961853027,
+      "loss": 15.21088359531716,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 4,
+      "recovered": 31,
+      "leaks": 9,
+      "labels": {
+        "otp": {
+          "covered": 42,
+          "total": 42
+        },
+        "password": {
+          "covered": 315,
+          "total": 321
+        },
+        "api_key": {
+          "covered": 34,
+          "total": 37
+        }
+      },
+      "live": null
+    },
+    "previous": {
+      "covered": 3000,
+      "total": 3000,
+      "alarms": 835,
+      "clean": 3000,
+      "precision": 0.5724817234247332,
+      "p95": 2.0800000429153442,
+      "p99": 2.7549999952316284,
+      "loss": 14.6889500820932,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 227,
+      "leaks": 0,
+      "labels": {
+        "bearer": {
+          "covered": 200,
+          "total": 200
+        },
+        "password": {
+          "covered": 1200,
+          "total": 1200
+        },
+        "cookie": {
+          "covered": 100,
+          "total": 100
+        },
+        "api_key": {
+          "covered": 300,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1000,
+          "total": 1000
+        },
+        "link": {
+          "covered": 100,
+          "total": 100
+        },
+        "connection": {
+          "covered": 100,
+          "total": 100
+        }
+      },
+      "live": null
+    },
+    "blind": {
+      "covered": 4400,
+      "total": 5000,
+      "alarms": 970,
+      "clean": 5000,
+      "precision": 0.6262684758688892,
+      "p95": 2.8199999928474426,
+      "p99": 3.6200000047683716,
+      "loss": 9.12199097152846,
+      "full": 4,
+      "blankClean": 2,
+      "regressions": 1,
+      "recovered": 55,
+      "leaks": 600,
+      "labels": {
+        "connection": {
+          "covered": 299,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1365,
+          "total": 1500
+        },
+        "password": {
+          "covered": 1554,
+          "total": 2000
+        },
+        "link": {
+          "covered": 200,
+          "total": 200
+        },
+        "bearer": {
+          "covered": 300,
+          "total": 300
+        },
+        "cookie": {
+          "covered": 200,
+          "total": 200
+        },
+        "api_key": {
+          "covered": 482,
+          "total": 500
+        }
+      },
+      "live": null
+    }
+  },
+  {
+    "id": "edge",
+    "bytes": 1569075,
+    "main": {
+      "covered": 520,
+      "total": 520,
+      "alarms": 93,
+      "clean": 640,
+      "precision": 0.6463147759103641,
+      "p95": 5.689999997615814,
+      "p99": 7.134999990463257,
+      "loss": 11.399047495059678,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 7,
+      "leaks": 0,
+      "labels": {
+        "otp": {
+          "covered": 160,
+          "total": 160
+        },
+        "password": {
+          "covered": 240,
+          "total": 240
+        },
+        "bearer": {
+          "covered": 20,
+          "total": 20
+        },
+        "private_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "api_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "username": {
+          "covered": 19,
+          "total": 20
+        },
+        "cookie": {
+          "covered": 20,
+          "total": 20
+        },
+        "link": {
+          "covered": 20,
+          "total": 20
+        },
+        "connection": {
+          "covered": 20,
+          "total": 20
+        },
+        "finance": {
+          "covered": 20,
+          "total": 20
+        },
+        "address": {
+          "covered": 10,
+          "total": 20
+        },
+        "email": {
+          "covered": 60,
+          "total": 60
+        },
+        "phone": {
+          "covered": 20,
+          "total": 20
+        },
+        "person": {
+          "covered": 4,
+          "total": 20
+        }
+      },
+      "live": null
+    },
+    "target": {
+      "covered": 394,
+      "total": 400,
+      "alarms": 52,
+      "clean": 400,
+      "precision": 0.5184070796460177,
+      "p95": 9.1700000166893,
+      "p99": 12.305000007152557,
+      "loss": 14.58725587997195,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 30,
+      "leaks": 6,
+      "labels": {
+        "otp": {
+          "covered": 42,
+          "total": 42
+        },
+        "password": {
+          "covered": 316,
+          "total": 321
+        },
+        "api_key": {
+          "covered": 36,
+          "total": 37
+        }
+      },
+      "live": null
+    },
+    "previous": {
+      "covered": 3000,
+      "total": 3000,
+      "alarms": 801,
+      "clean": 3000,
+      "precision": 0.5755342364227776,
+      "p95": 4.789999961853027,
+      "p99": 6.264999985694885,
+      "loss": 14.36366392266024,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 227,
+      "leaks": 0,
+      "labels": {
+        "bearer": {
+          "covered": 200,
+          "total": 200
+        },
+        "password": {
+          "covered": 1200,
+          "total": 1200
+        },
+        "cookie": {
+          "covered": 100,
+          "total": 100
+        },
+        "api_key": {
+          "covered": 300,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1000,
+          "total": 1000
+        },
+        "link": {
+          "covered": 100,
+          "total": 100
+        },
+        "connection": {
+          "covered": 100,
+          "total": 100
+        }
+      },
+      "live": null
+    },
+    "blind": {
+      "covered": 4352,
+      "total": 5000,
+      "alarms": 914,
+      "clean": 5000,
+      "precision": 0.6285964880554099,
+      "p95": 3.2850000262260437,
+      "p99": 4.084999978542328,
+      "loss": 8.889657278978358,
+      "full": 4,
+      "blankClean": 2,
+      "regressions": 0,
+      "recovered": 6,
+      "leaks": 648,
+      "labels": {
+        "connection": {
+          "covered": 299,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1340,
+          "total": 1500
+        },
+        "password": {
+          "covered": 1554,
+          "total": 2000
+        },
+        "link": {
+          "covered": 200,
+          "total": 200
+        },
+        "bearer": {
+          "covered": 299,
+          "total": 300
+        },
+        "cookie": {
+          "covered": 200,
+          "total": 200
+        },
+        "api_key": {
+          "covered": 460,
+          "total": 500
+        }
+      },
+      "live": null
+    }
+  },
+  {
+    "id": "plus",
+    "bytes": 1569075,
+    "main": {
+      "covered": 520,
+      "total": 520,
+      "alarms": 105,
+      "clean": 640,
+      "precision": 0.6350851539652503,
+      "p95": 3.939999997615814,
+      "p99": 5.199999988079071,
+      "loss": 11.968141022028867,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 7,
+      "leaks": 0,
+      "labels": {
+        "otp": {
+          "covered": 160,
+          "total": 160
+        },
+        "password": {
+          "covered": 240,
+          "total": 240
+        },
+        "bearer": {
+          "covered": 20,
+          "total": 20
+        },
+        "private_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "api_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "username": {
+          "covered": 19,
+          "total": 20
+        },
+        "cookie": {
+          "covered": 20,
+          "total": 20
+        },
+        "link": {
+          "covered": 20,
+          "total": 20
+        },
+        "connection": {
+          "covered": 20,
+          "total": 20
+        },
+        "finance": {
+          "covered": 20,
+          "total": 20
+        },
+        "address": {
+          "covered": 10,
+          "total": 20
+        },
+        "email": {
+          "covered": 60,
+          "total": 60
+        },
+        "phone": {
+          "covered": 20,
+          "total": 20
+        },
+        "person": {
+          "covered": 4,
+          "total": 20
+        }
+      },
+      "live": null
+    },
+    "target": {
+      "covered": 395,
+      "total": 400,
+      "alarms": 68,
+      "clean": 400,
+      "precision": 0.5087666132733019,
+      "p95": 7.314999997615814,
+      "p99": 9.39000004529953,
+      "loss": 15.26375737466501,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 31,
+      "leaks": 5,
+      "labels": {
+        "otp": {
+          "covered": 42,
+          "total": 42
+        },
+        "password": {
+          "covered": 316,
+          "total": 321
+        },
+        "api_key": {
+          "covered": 37,
+          "total": 37
+        }
+      },
+      "live": null
+    },
+    "previous": {
+      "covered": 3000,
+      "total": 3000,
+      "alarms": 844,
+      "clean": 3000,
+      "precision": 0.5538309147640038,
+      "p95": 3.590000033378601,
+      "p99": 4.60999995470047,
+      "loss": 15.77660678390348,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 227,
+      "leaks": 0,
+      "labels": {
+        "bearer": {
+          "covered": 200,
+          "total": 200
+        },
+        "password": {
+          "covered": 1200,
+          "total": 1200
+        },
+        "cookie": {
+          "covered": 100,
+          "total": 100
+        },
+        "api_key": {
+          "covered": 300,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1000,
+          "total": 1000
+        },
+        "link": {
+          "covered": 100,
+          "total": 100
+        },
+        "connection": {
+          "covered": 100,
+          "total": 100
+        }
+      },
+      "live": null
+    },
+    "blind": {
+      "covered": 4401,
+      "total": 5000,
+      "alarms": 1016,
+      "clean": 5000,
+      "precision": 0.6126639647884256,
+      "p95": 3.034999966621399,
+      "p99": 4.314999997615814,
+      "loss": 9.67825611180949,
+      "full": 4,
+      "blankClean": 2,
+      "regressions": 0,
+      "recovered": 55,
+      "leaks": 599,
+      "labels": {
+        "connection": {
+          "covered": 299,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1365,
+          "total": 1500
+        },
+        "password": {
+          "covered": 1554,
+          "total": 2000
+        },
+        "link": {
+          "covered": 200,
+          "total": 200
+        },
+        "bearer": {
+          "covered": 300,
+          "total": 300
+        },
+        "cookie": {
+          "covered": 200,
+          "total": 200
+        },
+        "api_key": {
+          "covered": 483,
+          "total": 500
+        }
+      },
+      "live": null
+    }
+  },
+  {
+    "id": "pro",
+    "bytes": 2682527,
+    "main": {
+      "covered": 520,
+      "total": 520,
+      "alarms": 93,
+      "clean": 640,
+      "precision": 0.6493716180834351,
+      "p95": 5.1700000166893005,
+      "p99": 6.715000033378601,
+      "loss": 11.35008151281568,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 7,
+      "leaks": 0,
+      "labels": {
+        "otp": {
+          "covered": 160,
+          "total": 160
+        },
+        "password": {
+          "covered": 240,
+          "total": 240
+        },
+        "bearer": {
+          "covered": 20,
+          "total": 20
+        },
+        "private_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "api_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "username": {
+          "covered": 18,
+          "total": 20
+        },
+        "cookie": {
+          "covered": 20,
+          "total": 20
+        },
+        "link": {
+          "covered": 20,
+          "total": 20
+        },
+        "connection": {
+          "covered": 20,
+          "total": 20
+        },
+        "finance": {
+          "covered": 20,
+          "total": 20
+        },
+        "address": {
+          "covered": 16,
+          "total": 20
+        },
+        "email": {
+          "covered": 60,
+          "total": 60
+        },
+        "phone": {
+          "covered": 20,
+          "total": 20
+        },
+        "person": {
+          "covered": 5,
+          "total": 20
+        }
+      },
+      "live": null
+    },
+    "target": {
+      "covered": 390,
+      "total": 400,
+      "alarms": 49,
+      "clean": 400,
+      "precision": 0.526617859725235,
+      "p95": 9.055000007152557,
+      "p99": 14.555000007152557,
+      "loss": 14.018082749336692,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 3,
+      "recovered": 29,
+      "leaks": 10,
+      "labels": {
+        "otp": {
+          "covered": 42,
+          "total": 42
+        },
+        "password": {
+          "covered": 313,
+          "total": 321
+        },
+        "api_key": {
+          "covered": 35,
+          "total": 37
+        }
+      },
+      "live": null
+    },
+    "previous": {
+      "covered": 3000,
+      "total": 3000,
+      "alarms": 778,
+      "clean": 3000,
+      "precision": 0.5853556397747022,
+      "p95": 5.120000004768372,
+      "p99": 7.010000050067902,
+      "loss": 13.79270806163837,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 227,
+      "leaks": 0,
+      "labels": {
+        "bearer": {
+          "covered": 200,
+          "total": 200
+        },
+        "password": {
+          "covered": 1200,
+          "total": 1200
+        },
+        "cookie": {
+          "covered": 100,
+          "total": 100
+        },
+        "api_key": {
+          "covered": 300,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1000,
+          "total": 1000
+        },
+        "link": {
+          "covered": 100,
+          "total": 100
+        },
+        "connection": {
+          "covered": 100,
+          "total": 100
+        }
+      },
+      "live": null
+    },
+    "blind": {
+      "covered": 4345,
+      "total": 5000,
+      "alarms": 854,
+      "clean": 5000,
+      "precision": 0.6185562417016423,
+      "p95": 3.2049999833106995,
+      "p99": 3.9300000071525574,
+      "loss": 9.306188273269534,
+      "full": 18,
+      "blankClean": 3,
+      "regressions": 13,
+      "recovered": 12,
+      "leaks": 655,
+      "labels": {
+        "connection": {
+          "covered": 299,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1337,
+          "total": 1500
+        },
+        "password": {
+          "covered": 1554,
+          "total": 2000
+        },
+        "link": {
+          "covered": 200,
+          "total": 200
+        },
+        "bearer": {
+          "covered": 300,
+          "total": 300
+        },
+        "cookie": {
+          "covered": 200,
+          "total": 200
+        },
+        "api_key": {
+          "covered": 455,
+          "total": 500
+        }
+      },
+      "live": null
+    }
+  },
+  {
+    "id": "xl",
+    "bytes": 3683359,
+    "main": {
+      "covered": 520,
+      "total": 520,
+      "alarms": 92,
+      "clean": 640,
+      "precision": 0.6541035575907009,
+      "p95": 5.464999973773956,
+      "p99": 7.019999980926514,
+      "loss": 11.048862998233721,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 7,
+      "leaks": 0,
+      "labels": {
+        "otp": {
+          "covered": 160,
+          "total": 160
+        },
+        "password": {
+          "covered": 240,
+          "total": 240
+        },
+        "bearer": {
+          "covered": 20,
+          "total": 20
+        },
+        "private_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "api_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "username": {
+          "covered": 18,
+          "total": 20
+        },
+        "cookie": {
+          "covered": 20,
+          "total": 20
+        },
+        "link": {
+          "covered": 20,
+          "total": 20
+        },
+        "connection": {
+          "covered": 20,
+          "total": 20
+        },
+        "finance": {
+          "covered": 20,
+          "total": 20
+        },
+        "address": {
+          "covered": 13,
+          "total": 20
+        },
+        "email": {
+          "covered": 60,
+          "total": 60
+        },
+        "phone": {
+          "covered": 20,
+          "total": 20
+        },
+        "person": {
+          "covered": 5,
+          "total": 20
+        }
+      },
+      "live": null
+    },
+    "target": {
+      "covered": 389,
+      "total": 400,
+      "alarms": 51,
+      "clean": 400,
+      "precision": 0.5167327659195223,
+      "p95": 11.839999973773956,
+      "p99": 18.080000042915344,
+      "loss": 14.479927515914138,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 5,
+      "recovered": 30,
+      "leaks": 11,
+      "labels": {
+        "otp": {
+          "covered": 42,
+          "total": 42
+        },
+        "password": {
+          "covered": 311,
+          "total": 321
+        },
+        "api_key": {
+          "covered": 36,
+          "total": 37
+        }
+      },
+      "live": null
+    },
+    "previous": {
+      "covered": 3000,
+      "total": 3000,
+      "alarms": 749,
+      "clean": 3000,
+      "precision": 0.6023766685700126,
+      "p95": 4.475000023841858,
+      "p99": 5.379999995231628,
+      "loss": 12.896179651047412,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 227,
+      "leaks": 0,
+      "labels": {
+        "bearer": {
+          "covered": 200,
+          "total": 200
+        },
+        "password": {
+          "covered": 1200,
+          "total": 1200
+        },
+        "cookie": {
+          "covered": 100,
+          "total": 100
+        },
+        "api_key": {
+          "covered": 300,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1000,
+          "total": 1000
+        },
+        "link": {
+          "covered": 100,
+          "total": 100
+        },
+        "connection": {
+          "covered": 100,
+          "total": 100
+        }
+      },
+      "live": null
+    },
+    "blind": {
+      "covered": 4339,
+      "total": 5000,
+      "alarms": 752,
+      "clean": 5000,
+      "precision": 0.6153238966936285,
+      "p95": 4.480000019073486,
+      "p99": 6.039999961853027,
+      "loss": 9.317422197983216,
+      "full": 17,
+      "blankClean": 2,
+      "regressions": 13,
+      "recovered": 6,
+      "leaks": 661,
+      "labels": {
+        "connection": {
+          "covered": 299,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1331,
+          "total": 1500
+        },
+        "password": {
+          "covered": 1554,
+          "total": 2000
+        },
+        "link": {
+          "covered": 200,
+          "total": 200
+        },
+        "bearer": {
+          "covered": 300,
+          "total": 300
+        },
+        "cookie": {
+          "covered": 200,
+          "total": 200
+        },
+        "api_key": {
+          "covered": 455,
+          "total": 500
+        }
+      },
+      "live": null
+    }
+  },
+  {
+    "id": "wide",
+    "bytes": 998174,
+    "main": {
+      "covered": 520,
+      "total": 520,
+      "alarms": 97,
+      "clean": 640,
+      "precision": 0.6482383396954938,
+      "p95": 1.899999976158142,
+      "p99": 2.5100000500679016,
+      "loss": 11.327114135429806,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 7,
+      "leaks": 0,
+      "labels": {
+        "otp": {
+          "covered": 160,
+          "total": 160
+        },
+        "password": {
+          "covered": 240,
+          "total": 240
+        },
+        "bearer": {
+          "covered": 20,
+          "total": 20
+        },
+        "private_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "api_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "username": {
+          "covered": 19,
+          "total": 20
+        },
+        "cookie": {
+          "covered": 20,
+          "total": 20
+        },
+        "link": {
+          "covered": 20,
+          "total": 20
+        },
+        "connection": {
+          "covered": 20,
+          "total": 20
+        },
+        "finance": {
+          "covered": 20,
+          "total": 20
+        },
+        "address": {
+          "covered": 11,
+          "total": 20
+        },
+        "email": {
+          "covered": 60,
+          "total": 60
+        },
+        "phone": {
+          "covered": 20,
+          "total": 20
+        },
+        "person": {
+          "covered": 4,
+          "total": 20
+        }
+      },
+      "live": null
+    },
+    "target": {
+      "covered": 395,
+      "total": 400,
+      "alarms": 53,
+      "clean": 400,
+      "precision": 0.5304422615544792,
+      "p95": 3.6800000071525574,
+      "p99": 4.620000004768372,
+      "loss": 13.901477553811858,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 31,
+      "leaks": 5,
+      "labels": {
+        "otp": {
+          "covered": 42,
+          "total": 42
+        },
+        "password": {
+          "covered": 316,
+          "total": 321
+        },
+        "api_key": {
+          "covered": 37,
+          "total": 37
+        }
+      },
+      "live": null
+    },
+    "previous": {
+      "covered": 3000,
+      "total": 3000,
+      "alarms": 791,
+      "clean": 3000,
+      "precision": 0.5706237753102548,
+      "p95": 1.7700000405311584,
+      "p99": 2.5,
+      "loss": 14.516479577890639,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 227,
+      "leaks": 0,
+      "labels": {
+        "bearer": {
+          "covered": 200,
+          "total": 200
+        },
+        "password": {
+          "covered": 1200,
+          "total": 1200
+        },
+        "cookie": {
+          "covered": 100,
+          "total": 100
+        },
+        "api_key": {
+          "covered": 300,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1000,
+          "total": 1000
+        },
+        "link": {
+          "covered": 100,
+          "total": 100
+        },
+        "connection": {
+          "covered": 100,
+          "total": 100
+        }
+      },
+      "live": null
+    },
+    "blind": {
+      "covered": 4352,
+      "total": 5000,
+      "alarms": 889,
+      "clean": 5000,
+      "precision": 0.6146626840347126,
+      "p95": 1.5600000023841858,
+      "p99": 2.3449999690055847,
+      "loss": 9.459311140524996,
+      "full": 4,
+      "blankClean": 2,
+      "regressions": 0,
+      "recovered": 6,
+      "leaks": 648,
+      "labels": {
+        "connection": {
+          "covered": 299,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1338,
+          "total": 1500
+        },
+        "password": {
+          "covered": 1554,
+          "total": 2000
+        },
+        "link": {
+          "covered": 200,
+          "total": 200
+        },
+        "bearer": {
+          "covered": 300,
+          "total": 300
+        },
+        "cookie": {
+          "covered": 200,
+          "total": 200
+        },
+        "api_key": {
+          "covered": 461,
+          "total": 500
+        }
+      },
+      "live": null
+    }
+  },
+  {
+    "id": "medium",
+    "bytes": 1331705,
+    "main": {
+      "covered": 520,
+      "total": 520,
+      "alarms": 86,
+      "clean": 640,
+      "precision": 0.6587442355445193,
+      "p95": 2.2199999690055847,
+      "p99": 3.075000047683716,
+      "loss": 10.887741599516554,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 7,
+      "leaks": 0,
+      "labels": {
+        "otp": {
+          "covered": 160,
+          "total": 160
+        },
+        "password": {
+          "covered": 240,
+          "total": 240
+        },
+        "bearer": {
+          "covered": 20,
+          "total": 20
+        },
+        "private_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "api_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "username": {
+          "covered": 18,
+          "total": 20
+        },
+        "cookie": {
+          "covered": 20,
+          "total": 20
+        },
+        "link": {
+          "covered": 20,
+          "total": 20
+        },
+        "connection": {
+          "covered": 20,
+          "total": 20
+        },
+        "finance": {
+          "covered": 20,
+          "total": 20
+        },
+        "address": {
+          "covered": 13,
+          "total": 20
+        },
+        "email": {
+          "covered": 60,
+          "total": 60
+        },
+        "phone": {
+          "covered": 20,
+          "total": 20
+        },
+        "person": {
+          "covered": 5,
+          "total": 20
+        }
+      },
+      "live": null
+    },
+    "target": {
+      "covered": 393,
+      "total": 400,
+      "alarms": 52,
+      "clean": 400,
+      "precision": 0.529166477813534,
+      "p95": 5.055000007152557,
+      "p99": 6.0450000166893005,
+      "loss": 13.918076010113822,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 29,
+      "leaks": 7,
+      "labels": {
+        "otp": {
+          "covered": 42,
+          "total": 42
+        },
+        "password": {
+          "covered": 315,
+          "total": 321
+        },
+        "api_key": {
+          "covered": 36,
+          "total": 37
+        }
+      },
+      "live": null
+    },
+    "previous": {
+      "covered": 2998,
+      "total": 3000,
+      "alarms": 800,
+      "clean": 3000,
+      "precision": 0.589936110671102,
+      "p95": 2.5699999928474426,
+      "p99": 3.525000035762787,
+      "loss": 13.680920445169075,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 2,
+      "recovered": 227,
+      "leaks": 2,
+      "labels": {
+        "bearer": {
+          "covered": 200,
+          "total": 200
+        },
+        "password": {
+          "covered": 1200,
+          "total": 1200
+        },
+        "cookie": {
+          "covered": 100,
+          "total": 100
+        },
+        "api_key": {
+          "covered": 298,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1000,
+          "total": 1000
+        },
+        "link": {
+          "covered": 100,
+          "total": 100
+        },
+        "connection": {
+          "covered": 100,
+          "total": 100
+        }
+      },
+      "live": null
+    },
+    "blind": {
+      "covered": 4335,
+      "total": 5000,
+      "alarms": 859,
+      "clean": 5000,
+      "precision": 0.6376013025600457,
+      "p95": 1.8349999785423279,
+      "p99": 2.215000033378601,
+      "loss": 8.514136725495558,
+      "full": 4,
+      "blankClean": 2,
+      "regressions": 14,
+      "recovered": 3,
+      "leaks": 665,
+      "labels": {
+        "connection": {
+          "covered": 299,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1330,
+          "total": 1500
+        },
+        "password": {
+          "covered": 1554,
+          "total": 2000
+        },
+        "link": {
+          "covered": 200,
+          "total": 200
+        },
+        "bearer": {
+          "covered": 299,
+          "total": 300
+        },
+        "cookie": {
+          "covered": 200,
+          "total": 200
+        },
+        "api_key": {
+          "covered": 453,
+          "total": 500
+        }
+      },
+      "live": null
+    }
+  },
+  {
+    "id": "always",
+    "bytes": 1569075,
+    "main": {
+      "covered": 520,
+      "total": 520,
+      "alarms": 282,
+      "clean": 640,
+      "precision": 0.5840551875514444,
+      "p95": 1.899999976158142,
+      "p99": 2.48499995470047,
+      "loss": 15.062247033380416,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 7,
+      "leaks": 0,
+      "labels": {
+        "otp": {
+          "covered": 160,
+          "total": 160
+        },
+        "password": {
+          "covered": 240,
+          "total": 240
+        },
+        "bearer": {
+          "covered": 20,
+          "total": 20
+        },
+        "private_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "api_key": {
+          "covered": 20,
+          "total": 20
+        },
+        "username": {
+          "covered": 20,
+          "total": 20
+        },
+        "cookie": {
+          "covered": 20,
+          "total": 20
+        },
+        "link": {
+          "covered": 20,
+          "total": 20
+        },
+        "connection": {
+          "covered": 20,
+          "total": 20
+        },
+        "finance": {
+          "covered": 20,
+          "total": 20
+        },
+        "address": {
+          "covered": 13,
+          "total": 20
+        },
+        "email": {
+          "covered": 60,
+          "total": 60
+        },
+        "phone": {
+          "covered": 20,
+          "total": 20
+        },
+        "person": {
+          "covered": 6,
+          "total": 20
+        }
+      },
+      "live": null
+    },
+    "target": {
+      "covered": 395,
+      "total": 400,
+      "alarms": 104,
+      "clean": 400,
+      "precision": 0.49098572740171936,
+      "p95": 4.225000023841858,
+      "p99": 4.9799999594688416,
+      "loss": 16.52478245206208,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 31,
+      "leaks": 5,
+      "labels": {
+        "otp": {
+          "covered": 42,
+          "total": 42
+        },
+        "password": {
+          "covered": 316,
+          "total": 321
+        },
+        "api_key": {
+          "covered": 37,
+          "total": 37
+        }
+      },
+      "live": null
+    },
+    "previous": {
+      "covered": 3000,
+      "total": 3000,
+      "alarms": 1803,
+      "clean": 3000,
+      "precision": 0.4702557675971639,
+      "p95": 1.699999988079071,
+      "p99": 2.2300000190734863,
+      "loss": 23.091159359245562,
+      "full": 0,
+      "blankClean": 0,
+      "regressions": 0,
+      "recovered": 227,
+      "leaks": 0,
+      "labels": {
+        "bearer": {
+          "covered": 200,
+          "total": 200
+        },
+        "password": {
+          "covered": 1200,
+          "total": 1200
+        },
+        "cookie": {
+          "covered": 100,
+          "total": 100
+        },
+        "api_key": {
+          "covered": 300,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1000,
+          "total": 1000
+        },
+        "link": {
+          "covered": 100,
+          "total": 100
+        },
+        "connection": {
+          "covered": 100,
+          "total": 100
+        }
+      },
+      "live": null
+    },
+    "blind": {
+      "covered": 4463,
+      "total": 5000,
+      "alarms": 2718,
+      "clean": 5000,
+      "precision": 0.49017031730065214,
+      "p95": 1.7149999737739563,
+      "p99": 2.840000033378601,
+      "loss": 16.83612482396194,
+      "full": 21,
+      "blankClean": 18,
+      "regressions": 0,
+      "recovered": 117,
+      "leaks": 536,
+      "labels": {
+        "connection": {
+          "covered": 300,
+          "total": 300
+        },
+        "otp": {
+          "covered": 1399,
+          "total": 1500
+        },
+        "password": {
+          "covered": 1566,
+          "total": 2000
+        },
+        "link": {
+          "covered": 200,
+          "total": 200
+        },
+        "bearer": {
+          "covered": 300,
+          "total": 300
+        },
+        "cookie": {
+          "covered": 200,
+          "total": 200
+        },
+        "api_key": {
+          "covered": 498,
+          "total": 500
+        }
+      },
+      "live": null
+    }
+  }
+]

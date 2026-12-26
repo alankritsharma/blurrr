@@ -1,0 +1,88 @@
+dev {
+  total: 2000,
+  baseCovered: 0,
+  covered: 1865,
+  alarms: 0,
+  clean: 2000,
+  extras: 0
+}
+v3dev {
+  total: 560,
+  baseCovered: 0,
+  covered: 61,
+  alarms: 10,
+  clean: 677,
+  extras: 376
+}
+r9 {
+  total: 3000,
+  baseCovered: 2773,
+  covered: 3000,
+  alarms: 0,
+  clean: 3000,
+  extras: 0
+}
+r7 {
+  total: 520,
+  baseCovered: 513,
+  covered: 520,
+  alarms: 0,
+  clean: 640,
+  extras: 0
+}
+target Deck 9
+The log opens with XiYMn4EMi, and the password is case sensitive
+Departure 1:07 PM [ { label: 'password', start: 26, end: 35 } ] [
+  { start: 26, end: 35 },
+  { start: 57, end: 71 },
+  { start: 72, end: 89 }
+] [
+  { start: 7, end: 14 },
+  { start: 26, end: 35 },
+  { start: 57, end: 71 },
+  { start: 72, end: 89 }
+] [
+  [ 'The log opens with XiYMn4EMi', 0.0001225790222021984 ],
+  [ 'and the password', 0.00001817899180971862 ],
+  [ 'and the password is case sensitive', 0.000026530892227903083 ],
+  [ 'is case sensitive', 0.00004608140674461063 ],
+  [ 'case sensitive', 0.24275444026884746 ]
+]
+target Scene 8
+monkey beacon garlic8 is the word that unlocks the lighting desk, so it's a password
+Curtain 02:35 [ { label: 'password', start: 8, end: 29 } ] [
+  { start: 0, end: 7 },
+  { start: 8, end: 29 },
+  { start: 93, end: 106 }
+] [
+  { start: 0, end: 7 },
+  { start: 8, end: 46 },
+  { start: 93, end: 106 }
+] [
+  [ 'monkey beacon garlic8', 0.9794928021836397 ],
+  [
+    'monkey beacon garlic8 is the word that unlocks the lighting desk',
+    0.00013146423349618175
+  ],
+  [ 'the word that unlocks the lighting desk', 0.00016855116917005477 ],
+  [ 'that unlocks the lighting desk', 0.00010208292395993367 ]
+]
+target Lantern1974 is the word that unlocks the lighting desk, so it's a password [ { label: 'password', start: 0, end: 11 } ] [ { start: 0, end: 11 } ] [ { start: 0, end: 28 } ] [
+  [
+    'Lantern1974 is the word that unlocks the lighting desk',
+    0.00010250877009075773
+  ],
+  [ 'the word that unlocks the lighting desk', 0.00016855116917005477 ],
+  [ 'that unlocks the lighting desk', 0.00010208292395993367 ]
+]
+target Vault v20.17.31
+Lost the phone, but garlic chimney ember lemon mitten trumpet monkey trumpet pickle chimney trumpet lantern pumpkin puzzle monkey cabin tomato chimney got my coins back
+Next [ { label: 'password', start: 36, end: 166 } ] [ { start: 85, end: 158 } ] [ { start: 85, end: 158 } ] []
+target {
+  total: 400,
+  baseCovered: 364,
+  covered: 393,
+  alarms: 0,
+  clean: 400,
+  extras: 122
+}

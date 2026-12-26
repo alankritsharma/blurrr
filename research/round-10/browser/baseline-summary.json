@@ -1,0 +1,507 @@
+{
+  "text": {
+    "summary": {
+      "frames": 2000,
+      "private": 1000,
+      "leaks": 420,
+      "cleanAlarms": 392,
+      "missing": 0,
+      "publicInkLoss": 0.22680783697450646
+    },
+    "adapterP95ms": 0,
+    "bySource": {
+      "autocomplete": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 67,
+        "cleanAlarms": 84,
+        "missing": 0,
+        "publicInkLoss": 0.2143915365293575
+      },
+      "aria": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 70,
+        "cleanAlarms": 46,
+        "missing": 0,
+        "publicInkLoss": 0.11096238014952575
+      },
+      "vertical": {
+        "frames": 400,
+        "private": 200,
+        "leaks": 42,
+        "cleanAlarms": 52,
+        "missing": 0,
+        "publicInkLoss": 0.2803812472785331
+      },
+      "inline": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 30,
+        "cleanAlarms": 0,
+        "missing": 0,
+        "publicInkLoss": 0.18151081139604663
+      },
+      "below": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 15,
+        "cleanAlarms": 74,
+        "missing": 0,
+        "publicInkLoss": 0.39728000579272393
+      },
+      "right": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 42,
+        "cleanAlarms": 0,
+        "missing": 0,
+        "publicInkLoss": 0.16920937172823092
+      },
+      "explicit": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 12,
+        "cleanAlarms": 10,
+        "missing": 0,
+        "publicInkLoss": 0.24058248111624958
+      },
+      "assist": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 73,
+        "cleanAlarms": 42,
+        "missing": 0,
+        "publicInkLoss": 0.11894523818342839
+      },
+      "missing": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 69,
+        "cleanAlarms": 84,
+        "missing": 0,
+        "publicInkLoss": 0.20646812049590713
+      }
+    },
+    "unpaced": {
+      "frames": 600,
+      "private": 400,
+      "leaks": 130,
+      "cleanAlarms": 89,
+      "missing": 0,
+      "publicInkLoss": 0.29436569532207024
+    },
+    "replay": {
+      "frames": 60,
+      "private": 40,
+      "leaks": 12,
+      "cleanAlarms": 9,
+      "missing": 3,
+      "publicInkLoss": 0.3254437869822485
+    }
+  },
+  "metadata": {
+    "summary": {
+      "frames": 2000,
+      "private": 1000,
+      "leaks": 198,
+      "cleanAlarms": 392,
+      "missing": 0,
+      "publicInkLoss": 0.22680783697450646
+    },
+    "adapterP95ms": 0.009999990463256836,
+    "bySource": {
+      "autocomplete": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 0,
+        "cleanAlarms": 84,
+        "missing": 0,
+        "publicInkLoss": 0.2143915365293575
+      },
+      "aria": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 0,
+        "cleanAlarms": 46,
+        "missing": 0,
+        "publicInkLoss": 0.11096238014952575
+      },
+      "vertical": {
+        "frames": 400,
+        "private": 200,
+        "leaks": 42,
+        "cleanAlarms": 52,
+        "missing": 0,
+        "publicInkLoss": 0.2803812472785331
+      },
+      "inline": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 30,
+        "cleanAlarms": 0,
+        "missing": 0,
+        "publicInkLoss": 0.18151081139604663
+      },
+      "below": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 15,
+        "cleanAlarms": 74,
+        "missing": 0,
+        "publicInkLoss": 0.39728000579272393
+      },
+      "right": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 42,
+        "cleanAlarms": 0,
+        "missing": 0,
+        "publicInkLoss": 0.16920937172823092
+      },
+      "explicit": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 0,
+        "cleanAlarms": 10,
+        "missing": 0,
+        "publicInkLoss": 0.24058248111624958
+      },
+      "assist": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 0,
+        "cleanAlarms": 42,
+        "missing": 0,
+        "publicInkLoss": 0.11894523818342839
+      },
+      "missing": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 69,
+        "cleanAlarms": 84,
+        "missing": 0,
+        "publicInkLoss": 0.20646812049590713
+      }
+    },
+    "unpaced": {
+      "frames": 600,
+      "private": 400,
+      "leaks": 63,
+      "cleanAlarms": 89,
+      "missing": 0,
+      "publicInkLoss": 0.29436569532207024
+    },
+    "replay": {
+      "frames": 60,
+      "private": 40,
+      "leaks": 5,
+      "cleanAlarms": 9,
+      "missing": 0,
+      "publicInkLoss": 0.30793056788870565
+    }
+  },
+  "layout": {
+    "summary": {
+      "frames": 2000,
+      "private": 1000,
+      "leaks": 126,
+      "cleanAlarms": 392,
+      "missing": 0,
+      "publicInkLoss": 0.22680783697450646
+    },
+    "adapterP95ms": 0.009999990463256836,
+    "bySource": {
+      "autocomplete": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 0,
+        "cleanAlarms": 84,
+        "missing": 0,
+        "publicInkLoss": 0.2143915365293575
+      },
+      "aria": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 0,
+        "cleanAlarms": 46,
+        "missing": 0,
+        "publicInkLoss": 0.11096238014952575
+      },
+      "vertical": {
+        "frames": 400,
+        "private": 200,
+        "leaks": 0,
+        "cleanAlarms": 52,
+        "missing": 0,
+        "publicInkLoss": 0.2803812472785331
+      },
+      "inline": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 0,
+        "cleanAlarms": 0,
+        "missing": 0,
+        "publicInkLoss": 0.18151081139604663
+      },
+      "below": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 15,
+        "cleanAlarms": 74,
+        "missing": 0,
+        "publicInkLoss": 0.39728000579272393
+      },
+      "right": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 42,
+        "cleanAlarms": 0,
+        "missing": 0,
+        "publicInkLoss": 0.16920937172823092
+      },
+      "explicit": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 0,
+        "cleanAlarms": 10,
+        "missing": 0,
+        "publicInkLoss": 0.24058248111624958
+      },
+      "assist": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 0,
+        "cleanAlarms": 42,
+        "missing": 0,
+        "publicInkLoss": 0.11894523818342839
+      },
+      "missing": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 69,
+        "cleanAlarms": 84,
+        "missing": 0,
+        "publicInkLoss": 0.20646812049590713
+      }
+    },
+    "unpaced": {
+      "frames": 600,
+      "private": 400,
+      "leaks": 39,
+      "cleanAlarms": 89,
+      "missing": 0,
+      "publicInkLoss": 0.29436569532207024
+    },
+    "replay": {
+      "frames": 60,
+      "private": 40,
+      "leaks": 3,
+      "cleanAlarms": 9,
+      "missing": 0,
+      "publicInkLoss": 0.30793056788870565
+    }
+  },
+  "tree": {
+    "summary": {
+      "frames": 2000,
+      "private": 1000,
+      "leaks": 69,
+      "cleanAlarms": 392,
+      "missing": 0,
+      "publicInkLoss": 0.22680783697450646
+    },
+    "adapterP95ms": 0.010000050067901611,
+    "bySource": {
+      "autocomplete": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 0,
+        "cleanAlarms": 84,
+        "missing": 0,
+        "publicInkLoss": 0.2143915365293575
+      },
+      "aria": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 0,
+        "cleanAlarms": 46,
+        "missing": 0,
+        "publicInkLoss": 0.11096238014952575
+      },
+      "vertical": {
+        "frames": 400,
+        "private": 200,
+        "leaks": 0,
+        "cleanAlarms": 52,
+        "missing": 0,
+        "publicInkLoss": 0.2803812472785331
+      },
+      "inline": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 0,
+        "cleanAlarms": 0,
+        "missing": 0,
+        "publicInkLoss": 0.18151081139604663
+      },
+      "below": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 0,
+        "cleanAlarms": 74,
+        "missing": 0,
+        "publicInkLoss": 0.39728000579272393
+      },
+      "right": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 0,
+        "cleanAlarms": 0,
+        "missing": 0,
+        "publicInkLoss": 0.16920937172823092
+      },
+      "explicit": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 0,
+        "cleanAlarms": 10,
+        "missing": 0,
+        "publicInkLoss": 0.24058248111624958
+      },
+      "assist": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 0,
+        "cleanAlarms": 42,
+        "missing": 0,
+        "publicInkLoss": 0.11894523818342839
+      },
+      "missing": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 69,
+        "cleanAlarms": 84,
+        "missing": 0,
+        "publicInkLoss": 0.20646812049590713
+      }
+    },
+    "unpaced": {
+      "frames": 600,
+      "private": 400,
+      "leaks": 19,
+      "cleanAlarms": 89,
+      "missing": 0,
+      "publicInkLoss": 0.29436569532207024
+    },
+    "replay": {
+      "frames": 60,
+      "private": 40,
+      "leaks": 3,
+      "cleanAlarms": 9,
+      "missing": 0,
+      "publicInkLoss": 0.30793056788870565
+    }
+  },
+  "graph": {
+    "summary": {
+      "frames": 2000,
+      "private": 1000,
+      "leaks": 69,
+      "cleanAlarms": 392,
+      "missing": 0,
+      "publicInkLoss": 0.22680783697450646
+    },
+    "adapterP95ms": 0.019999980926513672,
+    "bySource": {
+      "autocomplete": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 0,
+        "cleanAlarms": 84,
+        "missing": 0,
+        "publicInkLoss": 0.2143915365293575
+      },
+      "aria": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 0,
+        "cleanAlarms": 46,
+        "missing": 0,
+        "publicInkLoss": 0.11096238014952575
+      },
+      "vertical": {
+        "frames": 400,
+        "private": 200,
+        "leaks": 0,
+        "cleanAlarms": 52,
+        "missing": 0,
+        "publicInkLoss": 0.2803812472785331
+      },
+      "inline": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 0,
+        "cleanAlarms": 0,
+        "missing": 0,
+        "publicInkLoss": 0.18151081139604663
+      },
+      "below": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 0,
+        "cleanAlarms": 74,
+        "missing": 0,
+        "publicInkLoss": 0.39728000579272393
+      },
+      "right": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 0,
+        "cleanAlarms": 0,
+        "missing": 0,
+        "publicInkLoss": 0.16920937172823092
+      },
+      "explicit": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 0,
+        "cleanAlarms": 10,
+        "missing": 0,
+        "publicInkLoss": 0.24058248111624958
+      },
+      "assist": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 0,
+        "cleanAlarms": 42,
+        "missing": 0,
+        "publicInkLoss": 0.11894523818342839
+      },
+      "missing": {
+        "frames": 200,
+        "private": 100,
+        "leaks": 69,
+        "cleanAlarms": 84,
+        "missing": 0,
+        "publicInkLoss": 0.20646812049590713
+      }
+    },
+    "unpaced": {
+      "frames": 600,
+      "private": 400,
+      "leaks": 19,
+      "cleanAlarms": 89,
+      "missing": 0,
+      "publicInkLoss": 0.29436569532207024
+    },
+    "replay": {
+      "frames": 60,
+      "private": 40,
+      "leaks": 3,
+      "cleanAlarms": 9,
+      "missing": 0,
+      "publicInkLoss": 0.30793056788870565
+    }
+  }
+}

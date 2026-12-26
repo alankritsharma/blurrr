@@ -1,0 +1,172 @@
+{
+  "dev": {
+    "rules": {
+      "total": 2000,
+      "baseCovered": 0,
+      "covered": 747,
+      "alarms": 0,
+      "clean": 2000,
+      "extras": 0
+    },
+    "otp": {
+      "total": 2000,
+      "baseCovered": 0,
+      "covered": 894,
+      "alarms": 0,
+      "clean": 2000,
+      "extras": 0
+    },
+    "password": {
+      "total": 2000,
+      "baseCovered": 0,
+      "covered": 971,
+      "alarms": 0,
+      "clean": 2000,
+      "extras": 0
+    },
+    "both": {
+      "total": 2000,
+      "baseCovered": 0,
+      "covered": 1865,
+      "alarms": 0,
+      "clean": 2000,
+      "extras": 0
+    }
+  },
+  "v3dev": {
+    "rules": {
+      "total": 560,
+      "baseCovered": 0,
+      "covered": 8,
+      "alarms": 0,
+      "clean": 677,
+      "extras": 0
+    },
+    "otp": {
+      "total": 560,
+      "baseCovered": 0,
+      "covered": 37,
+      "alarms": 3,
+      "clean": 677,
+      "extras": 71
+    },
+    "password": {
+      "total": 560,
+      "baseCovered": 0,
+      "covered": 24,
+      "alarms": 7,
+      "clean": 677,
+      "extras": 305
+    },
+    "both": {
+      "total": 560,
+      "baseCovered": 0,
+      "covered": 61,
+      "alarms": 10,
+      "clean": 677,
+      "extras": 376
+    }
+  },
+  "r9": {
+    "rules": {
+      "total": 3000,
+      "baseCovered": 2773,
+      "covered": 3000,
+      "alarms": 0,
+      "clean": 3000,
+      "extras": 294
+    },
+    "otp": {
+      "total": 3000,
+      "baseCovered": 2773,
+      "covered": 2857,
+      "alarms": 0,
+      "clean": 3000,
+      "extras": 0
+    },
+    "password": {
+      "total": 3000,
+      "baseCovered": 2773,
+      "covered": 2916,
+      "alarms": 0,
+      "clean": 3000,
+      "extras": 0
+    },
+    "both": {
+      "total": 3000,
+      "baseCovered": 2773,
+      "covered": 3000,
+      "alarms": 0,
+      "clean": 3000,
+      "extras": 0
+    }
+  },
+  "r7": {
+    "rules": {
+      "total": 520,
+      "baseCovered": 513,
+      "covered": 520,
+      "alarms": 0,
+      "clean": 640,
+      "extras": 0
+    },
+    "otp": {
+      "total": 520,
+      "baseCovered": 513,
+      "covered": 520,
+      "alarms": 0,
+      "clean": 640,
+      "extras": 0
+    },
+    "password": {
+      "total": 520,
+      "baseCovered": 513,
+      "covered": 513,
+      "alarms": 0,
+      "clean": 640,
+      "extras": 0
+    },
+    "both": {
+      "total": 520,
+      "baseCovered": 513,
+      "covered": 520,
+      "alarms": 0,
+      "clean": 640,
+      "extras": 0
+    }
+  },
+  "target": {
+    "rules": {
+      "total": 400,
+      "baseCovered": 364,
+      "covered": 390,
+      "alarms": 0,
+      "clean": 400,
+      "extras": 113
+    },
+    "otp": {
+      "total": 400,
+      "baseCovered": 364,
+      "covered": 364,
+      "alarms": 0,
+      "clean": 400,
+      "extras": 0
+    },
+    "password": {
+      "total": 400,
+      "baseCovered": 364,
+      "covered": 393,
+      "alarms": 0,
+      "clean": 400,
+      "extras": 122
+    },
+    "both": {
+      "total": 400,
+      "baseCovered": 364,
+      "covered": 393,
+      "alarms": 0,
+      "clean": 400,
+      "extras": 122
+    }
+  }
+}
