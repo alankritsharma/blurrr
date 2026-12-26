@@ -1,0 +1,15 @@
+import {readFileSync,writeFileSync,existsSync} from 'node:fs';
+import {digest,read} from '../chrome/host.mjs';
+import assert from 'node:assert/strict';
+const p='next/round9/',config=read(p+'config.json'),file=p+'freeze.json';
+const files=['models.mjs','config.json','tree.json','gate.json','large.json','context.mjs','context.json','curves.json','mini/infer.mjs','mini/w48-902.bin','mini/w48-903.bin','spans/index.mjs','spans/boundary.json','verifier/features.mjs','verifier/index.mjs','verifier/tree.json','verifier/lr.json','verifier/nn.json','../round8/models.mjs','../round8/mini/token.mjs','../round7/fits/refit.json','../round7/fits/tree.json','../round7/fits/proposals.mjs','../round7/fits/models.mjs','../round7/protect.mjs','../round6/infer.mjs','../round6/video.mjs','../round7/blind/test.jsonl','../round7/v3/data/test-round4.jsonl',...[48,128,192].flatMap(w=>['bin','wasm'].map(x=>'../round8/mini/w'+w+'.'+x))];
+const hashes=Object.fromEntries(files.map(f=>[f,digest(p+f)]));
+export const finalists=['fixed','hybrid1m','noVerifier','tiny','legacy48','medium','span'];
+export const models=config.models;
+assert.equal(Object.keys(models).length,31);
+assert.ok(models.hybrid1m.bytes<1000000&&models.hybrid1m.bytes>900000);
+const plan={hashes,finalists,holdout:'711e2205d3be785bb2c929a46b3a50fc58fec27588a474fd92b1c4f6f00d42d3',replay:'40a838d99404235b7214efe340fe3ce30dbf0b6bba2c29df49a34dbc59b9a93a',primary:'hybrid1m',release:'No missed credentials, no blank or missing frames, no full masking of public screens, compare readability then latency.'};
+if(!existsSync(file)&&process.argv.includes('--freeze'))writeFileSync(file,JSON.stringify(plan,null,2),{flag:'wx'});
+assert.deepEqual(read(file),plan);
+export const lock=digest(file);
+assert.equal(digest(p+'blind/test.jsonl'),plan.holdout);assert.equal(digest(p+'blind/test-replay.json'),plan.replay);

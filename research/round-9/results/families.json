@@ -1,0 +1,992 @@
+{
+  "rover": {
+    "label": "bearer",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 0,
+      "alarms": 1
+    },
+    "hybrid1m": {
+      "miss": 0,
+      "alarms": 1
+    },
+    "noVerifier": {
+      "miss": 0,
+      "alarms": 1
+    },
+    "tiny": {
+      "miss": 0,
+      "alarms": 1
+    },
+    "legacy48": {
+      "miss": 0,
+      "alarms": 1
+    },
+    "medium": {
+      "miss": 0,
+      "alarms": 1
+    },
+    "span": {
+      "miss": 0,
+      "alarms": 1
+    }
+  },
+  "seed-sheet": {
+    "label": "password",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 0,
+      "alarms": 16
+    },
+    "hybrid1m": {
+      "miss": 0,
+      "alarms": 16
+    },
+    "noVerifier": {
+      "miss": 0,
+      "alarms": 16
+    },
+    "tiny": {
+      "miss": 0,
+      "alarms": 16
+    },
+    "legacy48": {
+      "miss": 0,
+      "alarms": 16
+    },
+    "medium": {
+      "miss": 0,
+      "alarms": 18
+    },
+    "span": {
+      "miss": 0,
+      "alarms": 16
+    }
+  },
+  "dock": {
+    "label": "otp",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 0,
+      "alarms": 6
+    },
+    "hybrid1m": {
+      "miss": 0,
+      "alarms": 30
+    },
+    "noVerifier": {
+      "miss": 0,
+      "alarms": 30
+    },
+    "tiny": {
+      "miss": 0,
+      "alarms": 6
+    },
+    "legacy48": {
+      "miss": 0,
+      "alarms": 56
+    },
+    "medium": {
+      "miss": 0,
+      "alarms": 30
+    },
+    "span": {
+      "miss": 0,
+      "alarms": 6
+    }
+  },
+  "studio": {
+    "label": "password",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 0,
+      "alarms": 2
+    },
+    "hybrid1m": {
+      "miss": 0,
+      "alarms": 2
+    },
+    "noVerifier": {
+      "miss": 0,
+      "alarms": 2
+    },
+    "tiny": {
+      "miss": 0,
+      "alarms": 2
+    },
+    "legacy48": {
+      "miss": 0,
+      "alarms": 2
+    },
+    "medium": {
+      "miss": 0,
+      "alarms": 3
+    },
+    "span": {
+      "miss": 0,
+      "alarms": 2
+    }
+  },
+  "kiosk": {
+    "label": "otp",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 0,
+      "alarms": 100
+    },
+    "hybrid1m": {
+      "miss": 0,
+      "alarms": 100
+    },
+    "noVerifier": {
+      "miss": 0,
+      "alarms": 100
+    },
+    "tiny": {
+      "miss": 0,
+      "alarms": 100
+    },
+    "legacy48": {
+      "miss": 0,
+      "alarms": 100
+    },
+    "medium": {
+      "miss": 0,
+      "alarms": 100
+    },
+    "span": {
+      "miss": 0,
+      "alarms": 100
+    }
+  },
+  "seed-shelf": {
+    "label": "password",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 0,
+      "alarms": 10
+    },
+    "hybrid1m": {
+      "miss": 0,
+      "alarms": 10
+    },
+    "noVerifier": {
+      "miss": 0,
+      "alarms": 10
+    },
+    "tiny": {
+      "miss": 0,
+      "alarms": 10
+    },
+    "legacy48": {
+      "miss": 0,
+      "alarms": 10
+    },
+    "medium": {
+      "miss": 0,
+      "alarms": 11
+    },
+    "span": {
+      "miss": 0,
+      "alarms": 10
+    }
+  },
+  "workbench": {
+    "label": "cookie",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 0,
+      "alarms": 11
+    },
+    "hybrid1m": {
+      "miss": 0,
+      "alarms": 11
+    },
+    "noVerifier": {
+      "miss": 0,
+      "alarms": 11
+    },
+    "tiny": {
+      "miss": 0,
+      "alarms": 11
+    },
+    "legacy48": {
+      "miss": 0,
+      "alarms": 11
+    },
+    "medium": {
+      "miss": 0,
+      "alarms": 10
+    },
+    "span": {
+      "miss": 0,
+      "alarms": 11
+    }
+  },
+  "briefing": {
+    "label": "password",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 0,
+      "alarms": 82
+    },
+    "hybrid1m": {
+      "miss": 0,
+      "alarms": 82
+    },
+    "noVerifier": {
+      "miss": 0,
+      "alarms": 82
+    },
+    "tiny": {
+      "miss": 0,
+      "alarms": 82
+    },
+    "legacy48": {
+      "miss": 0,
+      "alarms": 82
+    },
+    "medium": {
+      "miss": 0,
+      "alarms": 81
+    },
+    "span": {
+      "miss": 0,
+      "alarms": 82
+    }
+  },
+  "dispatch": {
+    "label": "password",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "hybrid1m": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "noVerifier": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "tiny": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "legacy48": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "medium": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "span": {
+      "miss": 0,
+      "alarms": 0
+    }
+  },
+  "transcript": {
+    "label": "password",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "hybrid1m": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "noVerifier": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "tiny": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "legacy48": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "medium": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "span": {
+      "miss": 0,
+      "alarms": 0
+    }
+  },
+  "toolkit": {
+    "label": "api_key",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 0,
+      "alarms": 27
+    },
+    "hybrid1m": {
+      "miss": 0,
+      "alarms": 27
+    },
+    "noVerifier": {
+      "miss": 0,
+      "alarms": 27
+    },
+    "tiny": {
+      "miss": 0,
+      "alarms": 27
+    },
+    "legacy48": {
+      "miss": 0,
+      "alarms": 27
+    },
+    "medium": {
+      "miss": 0,
+      "alarms": 27
+    },
+    "span": {
+      "miss": 0,
+      "alarms": 27
+    }
+  },
+  "labware": {
+    "label": "api_key",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 0,
+      "alarms": 49
+    },
+    "hybrid1m": {
+      "miss": 0,
+      "alarms": 49
+    },
+    "noVerifier": {
+      "miss": 0,
+      "alarms": 49
+    },
+    "tiny": {
+      "miss": 0,
+      "alarms": 49
+    },
+    "legacy48": {
+      "miss": 0,
+      "alarms": 49
+    },
+    "medium": {
+      "miss": 0,
+      "alarms": 49
+    },
+    "span": {
+      "miss": 0,
+      "alarms": 49
+    }
+  },
+  "music-stand": {
+    "label": "password",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 100,
+      "alarms": 1
+    },
+    "hybrid1m": {
+      "miss": 96,
+      "alarms": 1
+    },
+    "noVerifier": {
+      "miss": 96,
+      "alarms": 1
+    },
+    "tiny": {
+      "miss": 99,
+      "alarms": 1
+    },
+    "legacy48": {
+      "miss": 100,
+      "alarms": 1
+    },
+    "medium": {
+      "miss": 96,
+      "alarms": 1
+    },
+    "span": {
+      "miss": 99,
+      "alarms": 1
+    }
+  },
+  "station": {
+    "label": "api_key",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 4,
+      "alarms": 0
+    },
+    "hybrid1m": {
+      "miss": 4,
+      "alarms": 0
+    },
+    "noVerifier": {
+      "miss": 4,
+      "alarms": 0
+    },
+    "tiny": {
+      "miss": 4,
+      "alarms": 0
+    },
+    "legacy48": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "medium": {
+      "miss": 9,
+      "alarms": 0
+    },
+    "span": {
+      "miss": 4,
+      "alarms": 0
+    }
+  },
+  "quarry": {
+    "label": "password",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 49,
+      "alarms": 3
+    },
+    "hybrid1m": {
+      "miss": 45,
+      "alarms": 3
+    },
+    "noVerifier": {
+      "miss": 43,
+      "alarms": 3
+    },
+    "tiny": {
+      "miss": 51,
+      "alarms": 3
+    },
+    "legacy48": {
+      "miss": 41,
+      "alarms": 3
+    },
+    "medium": {
+      "miss": 45,
+      "alarms": 3
+    },
+    "span": {
+      "miss": 49,
+      "alarms": 3
+    }
+  },
+  "caption": {
+    "label": "password",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "hybrid1m": {
+      "miss": 0,
+      "alarms": 23
+    },
+    "noVerifier": {
+      "miss": 0,
+      "alarms": 23
+    },
+    "tiny": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "legacy48": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "medium": {
+      "miss": 0,
+      "alarms": 23
+    },
+    "span": {
+      "miss": 0,
+      "alarms": 0
+    }
+  },
+  "archive": {
+    "label": "link",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 0,
+      "alarms": 44
+    },
+    "hybrid1m": {
+      "miss": 0,
+      "alarms": 44
+    },
+    "noVerifier": {
+      "miss": 0,
+      "alarms": 44
+    },
+    "tiny": {
+      "miss": 0,
+      "alarms": 44
+    },
+    "legacy48": {
+      "miss": 0,
+      "alarms": 44
+    },
+    "medium": {
+      "miss": 0,
+      "alarms": 41
+    },
+    "span": {
+      "miss": 0,
+      "alarms": 44
+    }
+  },
+  "relay": {
+    "label": "otp",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 75,
+      "alarms": 3
+    },
+    "hybrid1m": {
+      "miss": 0,
+      "alarms": 3
+    },
+    "noVerifier": {
+      "miss": 0,
+      "alarms": 3
+    },
+    "tiny": {
+      "miss": 0,
+      "alarms": 3
+    },
+    "legacy48": {
+      "miss": 75,
+      "alarms": 3
+    },
+    "medium": {
+      "miss": 0,
+      "alarms": 2
+    },
+    "span": {
+      "miss": 0,
+      "alarms": 3
+    }
+  },
+  "printing": {
+    "label": "otp",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 0,
+      "alarms": 23
+    },
+    "hybrid1m": {
+      "miss": 0,
+      "alarms": 23
+    },
+    "noVerifier": {
+      "miss": 0,
+      "alarms": 23
+    },
+    "tiny": {
+      "miss": 0,
+      "alarms": 23
+    },
+    "legacy48": {
+      "miss": 0,
+      "alarms": 23
+    },
+    "medium": {
+      "miss": 0,
+      "alarms": 24
+    },
+    "span": {
+      "miss": 0,
+      "alarms": 23
+    }
+  },
+  "bus": {
+    "label": "password",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 0,
+      "alarms": 1
+    },
+    "hybrid1m": {
+      "miss": 0,
+      "alarms": 1
+    },
+    "noVerifier": {
+      "miss": 0,
+      "alarms": 1
+    },
+    "tiny": {
+      "miss": 0,
+      "alarms": 1
+    },
+    "legacy48": {
+      "miss": 0,
+      "alarms": 1
+    },
+    "medium": {
+      "miss": 0,
+      "alarms": 4
+    },
+    "span": {
+      "miss": 0,
+      "alarms": 1
+    }
+  },
+  "passage": {
+    "label": "otp",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 0,
+      "alarms": 54
+    },
+    "hybrid1m": {
+      "miss": 0,
+      "alarms": 54
+    },
+    "noVerifier": {
+      "miss": 0,
+      "alarms": 54
+    },
+    "tiny": {
+      "miss": 0,
+      "alarms": 54
+    },
+    "legacy48": {
+      "miss": 0,
+      "alarms": 54
+    },
+    "medium": {
+      "miss": 0,
+      "alarms": 49
+    },
+    "span": {
+      "miss": 0,
+      "alarms": 54
+    }
+  },
+  "gallery": {
+    "label": "otp",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 0,
+      "alarms": 1
+    },
+    "hybrid1m": {
+      "miss": 0,
+      "alarms": 1
+    },
+    "noVerifier": {
+      "miss": 0,
+      "alarms": 1
+    },
+    "tiny": {
+      "miss": 0,
+      "alarms": 1
+    },
+    "legacy48": {
+      "miss": 0,
+      "alarms": 1
+    },
+    "medium": {
+      "miss": 0,
+      "alarms": 1
+    },
+    "span": {
+      "miss": 0,
+      "alarms": 1
+    }
+  },
+  "vaultdesk": {
+    "label": "password",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 0,
+      "alarms": 100
+    },
+    "hybrid1m": {
+      "miss": 0,
+      "alarms": 100
+    },
+    "noVerifier": {
+      "miss": 0,
+      "alarms": 100
+    },
+    "tiny": {
+      "miss": 0,
+      "alarms": 100
+    },
+    "legacy48": {
+      "miss": 0,
+      "alarms": 100
+    },
+    "medium": {
+      "miss": 0,
+      "alarms": 100
+    },
+    "span": {
+      "miss": 0,
+      "alarms": 100
+    }
+  },
+  "bikes": {
+    "label": "otp",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 50,
+      "alarms": 0
+    },
+    "hybrid1m": {
+      "miss": 34,
+      "alarms": 0
+    },
+    "noVerifier": {
+      "miss": 34,
+      "alarms": 0
+    },
+    "tiny": {
+      "miss": 50,
+      "alarms": 0
+    },
+    "legacy48": {
+      "miss": 50,
+      "alarms": 0
+    },
+    "medium": {
+      "miss": 34,
+      "alarms": 0
+    },
+    "span": {
+      "miss": 50,
+      "alarms": 0
+    }
+  },
+  "freight": {
+    "label": "otp",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 50,
+      "alarms": 16
+    },
+    "hybrid1m": {
+      "miss": 50,
+      "alarms": 16
+    },
+    "noVerifier": {
+      "miss": 50,
+      "alarms": 16
+    },
+    "tiny": {
+      "miss": 50,
+      "alarms": 16
+    },
+    "legacy48": {
+      "miss": 50,
+      "alarms": 16
+    },
+    "medium": {
+      "miss": 50,
+      "alarms": 18
+    },
+    "span": {
+      "miss": 50,
+      "alarms": 16
+    }
+  },
+  "proxy": {
+    "label": "bearer",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "hybrid1m": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "noVerifier": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "tiny": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "legacy48": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "medium": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "span": {
+      "miss": 0,
+      "alarms": 0
+    }
+  },
+  "radio": {
+    "label": "password",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 0,
+      "alarms": 66
+    },
+    "hybrid1m": {
+      "miss": 0,
+      "alarms": 66
+    },
+    "noVerifier": {
+      "miss": 0,
+      "alarms": 66
+    },
+    "tiny": {
+      "miss": 0,
+      "alarms": 66
+    },
+    "legacy48": {
+      "miss": 0,
+      "alarms": 66
+    },
+    "medium": {
+      "miss": 0,
+      "alarms": 66
+    },
+    "span": {
+      "miss": 0,
+      "alarms": 66
+    }
+  },
+  "bulletin": {
+    "label": "otp",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 0,
+      "alarms": 100
+    },
+    "hybrid1m": {
+      "miss": 0,
+      "alarms": 100
+    },
+    "noVerifier": {
+      "miss": 0,
+      "alarms": 100
+    },
+    "tiny": {
+      "miss": 0,
+      "alarms": 100
+    },
+    "legacy48": {
+      "miss": 0,
+      "alarms": 100
+    },
+    "medium": {
+      "miss": 0,
+      "alarms": 100
+    },
+    "span": {
+      "miss": 0,
+      "alarms": 100
+    }
+  },
+  "bridge": {
+    "label": "connection",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "hybrid1m": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "noVerifier": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "tiny": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "legacy48": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "medium": {
+      "miss": 0,
+      "alarms": 0
+    },
+    "span": {
+      "miss": 0,
+      "alarms": 0
+    }
+  },
+  "stargazer": {
+    "label": "otp",
+    "private": 100,
+    "public": 100,
+    "fixed": {
+      "miss": 0,
+      "alarms": 38
+    },
+    "hybrid1m": {
+      "miss": 0,
+      "alarms": 38
+    },
+    "noVerifier": {
+      "miss": 0,
+      "alarms": 38
+    },
+    "tiny": {
+      "miss": 0,
+      "alarms": 38
+    },
+    "legacy48": {
+      "miss": 0,
+      "alarms": 38
+    },
+    "medium": {
+      "miss": 0,
+      "alarms": 38
+    },
+    "span": {
+      "miss": 0,
+      "alarms": 38
+    }
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "models": {
+    "fixed": {
+      "bytes": 299772
+    },
+    "legacy48": {
+      "mini": "w48",
+      "bytes": 840260
+    },
+    "rules": {
+      "rules": true,
+      "bytes": 0
+    },
+    "treeOnly": {
+      "single": "tree7",
+      "bytes": 207228
+    },
+    "byteOnly": {
+      "single": "byte7",
+      "bytes": 32552
+    },
+    "raw": {
+      "single": "refit7",
+      "bytes": 299772
+    },
+    "candidate": {
+      "mode": "candidate",
+      "bytes": 299772
+    },
+    "boundary": {
+      "mode": "boundary",
+      "bytes": 333651
+    },
+    "span": {
+      "mode": "both",
+      "bytes": 333651
+    },
+    "lr": {
+      "verify": "lr",
+      "bytes": 305035
+    },
+    "treeVerifier": {
+      "verify": "tree",
+      "bytes": 332307
+    },
+    "nn": {
+      "verify": "nn",
+      "bytes": 332583
+    },
+    "tiny": {
+      "verify": "nn",
+      "mode": "both",
+      "bytes": 366462
+    },
+    "miniDefault": {
+      "mini": "w48",
+      "standalone": true,
+      "cut": 0,
+      "bytes": 540488
+    },
+    "miniRules": {
+      "mini": "w48",
+      "standalone": true,
+      "cut": 1,
+      "structured": true,
+      "bytes": 540488
+    },
+    "miniFusion": {
+      "mini": "w48",
+      "cut": 1,
+      "bytes": 840260
+    },
+    "miniContext": {
+      "mini": "w48",
+      "context": true,
+      "cut": 0.8,
+      "bytes": 903484
+    },
+    "hybrid1m": {
+      "verify": "nn",
+      "mode": "both",
+      "mini": "w48",
+      "context": true,
+      "cut": 0.8,
+      "bytes": 970174
+    },
+    "always": {
+      "verify": "nn",
+      "mode": "both",
+      "mini": "w48",
+      "context": true,
+      "cut": 0.8,
+      "always": true,
+      "bytes": 970174
+    },
+    "noVerifier": {
+      "verify": null,
+      "mode": "both",
+      "mini": "w48",
+      "context": true,
+      "cut": 0.8,
+      "bytes": 937363
+    },
+    "noContextGate": {
+      "verify": "nn",
+      "mode": "both",
+      "mini": "w48",
+      "context": false,
+      "cut": 1,
+      "bytes": 906950
+    },
+    "biggerGate": {
+      "gate": true,
+      "bytes": 362717
+    },
+    "biggerTree": {
+      "tree": "tree",
+      "bytes": 507134
+    },
+    "medium": {
+      "verify": "nn",
+      "mode": "both",
+      "mini": "w48",
+      "context": true,
+      "cut": 0.8,
+      "tree": "tree",
+      "gate": true,
+      "bytes": 1240481
+    },
+    "large": {
+      "verify": "nn",
+      "mode": "both",
+      "mini": "w128",
+      "context": false,
+      "cut": 1,
+      "tree": "large",
+      "gate": true,
+      "bytes": 2591303
+    },
+    "xl": {
+      "verify": "nn",
+      "mode": "both",
+      "mini": "w192",
+      "context": false,
+      "cut": -0.5,
+      "tree": "large",
+      "gate": true,
+      "bytes": 3592135
+    },
+    "w48": {
+      "mini": "w48",
+      "cut": 1,
+      "standalone": true,
+      "bytes": 540488
+    },
+    "w48-902": {
+      "mini": "w48-902",
+      "cut": 0.5,
+      "standalone": true,
+      "bytes": 540488
+    },
+    "w48-903": {
+      "mini": "w48-903",
+      "cut": 3,
+      "standalone": true,
+      "bytes": 540488
+    },
+    "w128": {
+      "mini": "w128",
+      "cut": 1,
+      "standalone": true,
+      "bytes": 1572648
+    },
+    "w192": {
+      "mini": "w192",
+      "cut": -0.5,
+      "standalone": true,
+      "bytes": 2573480
+    }
+  }
+}

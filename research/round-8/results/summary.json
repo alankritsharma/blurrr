@@ -1,0 +1,892 @@
+{
+  "table": [
+    {
+      "id": "original",
+      "bytes": 299772,
+      "covered": 481,
+      "alarms": 91,
+      "rx": 39,
+      "loss": 9.96,
+      "p95": 1.42,
+      "liveLeaks": 10,
+      "unavailable": 0,
+      "target": 341,
+      "targetFP": 52,
+      "stressLeaks": 72,
+      "stressFP": 12,
+      "stressLoss": 2.84
+    },
+    {
+      "id": "fixed",
+      "bytes": 299772,
+      "covered": 501,
+      "alarms": 91,
+      "rx": 19,
+      "loss": 9.96,
+      "p95": 1.375,
+      "liveLeaks": 9,
+      "unavailable": 0,
+      "target": 341,
+      "targetFP": 52,
+      "stressLeaks": 0,
+      "stressFP": 12,
+      "stressLoss": 2.84
+    },
+    {
+      "id": "w48",
+      "bytes": 840260,
+      "covered": 501,
+      "alarms": 100,
+      "rx": 19,
+      "loss": 11.45,
+      "p95": 1.54,
+      "liveLeaks": 9,
+      "unavailable": 0,
+      "target": 376,
+      "targetFP": 60,
+      "stressLeaks": 0,
+      "stressFP": 19,
+      "stressLoss": 3.74
+    },
+    {
+      "id": "w128",
+      "bytes": 1872420,
+      "covered": 501,
+      "alarms": 101,
+      "rx": 19,
+      "loss": 11.85,
+      "p95": 2.65,
+      "liveLeaks": 9,
+      "unavailable": 0,
+      "target": 365,
+      "targetFP": 59,
+      "stressLeaks": 0,
+      "stressFP": 20,
+      "stressLoss": 7.06
+    },
+    {
+      "id": "w192",
+      "bytes": 2873252,
+      "covered": 503,
+      "alarms": 101,
+      "rx": 17,
+      "loss": 33.72,
+      "p95": 4.17,
+      "liveLeaks": 9,
+      "unavailable": 0,
+      "target": 388,
+      "targetFP": 69,
+      "stressLeaks": 0,
+      "stressFP": 24,
+      "stressLoss": 33.22
+    }
+  ],
+  "errors": {
+    "original": [
+      {
+        "id": "r7-0228-private",
+        "app": "wrapped",
+        "label": [
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0322-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0320-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0382-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0223-private",
+        "app": "wrapped",
+        "label": [
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0221-private",
+        "app": "wrapped",
+        "label": [
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0381-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0229-private",
+        "app": "wrapped",
+        "label": [
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0231-private",
+        "app": "wrapped",
+        "label": [
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0226-private",
+        "app": "wrapped",
+        "label": [
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0323-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0324-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0378-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0235-private",
+        "app": "wrapped",
+        "label": [
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0379-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0377-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0050-private",
+        "app": "drama-prompt",
+        "label": [
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0233-private",
+        "app": "wrapped",
+        "label": [
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0327-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0321-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0090-private",
+        "app": "shape-school",
+        "label": [
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0383-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0236-private",
+        "app": "wrapped",
+        "label": [
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0380-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0326-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0225-private",
+        "app": "wrapped",
+        "label": [
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0376-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0230-private",
+        "app": "wrapped",
+        "label": [
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0325-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0237-private",
+        "app": "wrapped",
+        "label": [
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0234-private",
+        "app": "wrapped",
+        "label": [
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0227-private",
+        "app": "wrapped",
+        "label": [
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0222-private",
+        "app": "wrapped",
+        "label": [
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0170-private",
+        "app": "lantern-guild",
+        "label": [
+          "email",
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0224-private",
+        "app": "wrapped",
+        "label": [
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0232-private",
+        "app": "wrapped",
+        "label": [
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0220-private",
+        "app": "wrapped",
+        "label": [
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0239-private",
+        "app": "wrapped",
+        "label": [
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0238-private",
+        "app": "wrapped",
+        "label": [
+          "password"
+        ]
+      }
+    ],
+    "fixed": [
+      {
+        "id": "r7-0322-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0320-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0382-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0381-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0323-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0324-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0378-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0379-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0377-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0050-private",
+        "app": "drama-prompt",
+        "label": [
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0327-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0321-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0090-private",
+        "app": "shape-school",
+        "label": [
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0383-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0380-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0326-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0376-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0325-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0170-private",
+        "app": "lantern-guild",
+        "label": [
+          "email",
+          "password"
+        ]
+      }
+    ],
+    "w48": [
+      {
+        "id": "r7-0322-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0320-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0382-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0381-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0323-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0324-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0378-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0379-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0377-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0050-private",
+        "app": "drama-prompt",
+        "label": [
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0327-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0321-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0090-private",
+        "app": "shape-school",
+        "label": [
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0383-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0380-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0326-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0376-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0325-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0170-private",
+        "app": "lantern-guild",
+        "label": [
+          "email",
+          "password"
+        ]
+      }
+    ],
+    "w128": [
+      {
+        "id": "r7-0322-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0320-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0382-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0381-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0323-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0324-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0378-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0379-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0377-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0050-private",
+        "app": "drama-prompt",
+        "label": [
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0327-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0321-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0090-private",
+        "app": "shape-school",
+        "label": [
+          "password"
+        ]
+      },
+      {
+        "id": "r7-0383-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0380-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0326-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0376-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0325-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0170-private",
+        "app": "lantern-guild",
+        "label": [
+          "email",
+          "password"
+        ]
+      }
+    ],
+    "w192": [
+      {
+        "id": "r7-0322-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0320-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0382-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0381-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0323-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0324-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0378-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0379-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0377-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0327-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0321-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0383-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0380-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0326-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0376-private",
+        "app": "shelter-rota",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0325-private",
+        "app": "letterpress",
+        "label": [
+          "otp"
+        ]
+      },
+      {
+        "id": "r7-0170-private",
+        "app": "lantern-guild",
+        "label": [
+          "email",
+          "password"
+        ]
+      }
+    ]
+  }
+}
