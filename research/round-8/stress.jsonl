@@ -1,0 +1,144 @@
+{"text":"Seed phrase:\nopal iron fox amber\ntwig rose foxglove wolf\ngold rye pine mist","kind":"even","first":true,"spans":[{"label":"password","start":13,"end":75}]}
+{"text":"Example seed phrase:\nopal iron fox amber\ntwig rose foxglove wolf\ngold rye pine mist","kind":"even","first":true,"spans":[]}
+{"text":"opal iron fox amber\ntwig rose foxglove wolf\ngold rye pine mist\nSeed phrase","kind":"even","first":false,"spans":[{"label":"password","start":0,"end":62}]}
+{"text":"opal iron fox amber\ntwig rose foxglove wolf\ngold rye pine mist\nExample seed phrase","kind":"even","first":false,"spans":[]}
+{"text":"Seed phrase:\ntwig rose\nfoxglove wolf gold rye pine mist tree\nmaple breeze coral west hill leaf","kind":"uneven","first":true,"spans":[{"label":"password","start":13,"end":94}]}
+{"text":"Example seed phrase:\ntwig rose\nfoxglove wolf gold rye pine mist tree\nmaple breeze coral west hill leaf","kind":"uneven","first":true,"spans":[]}
+{"text":"twig rose\nfoxglove wolf gold rye pine mist tree\nmaple breeze coral west hill leaf\nSeed phrase","kind":"uneven","first":false,"spans":[{"label":"password","start":0,"end":81}]}
+{"text":"twig rose\nfoxglove wolf gold rye pine mist tree\nmaple breeze coral west hill leaf\nExample seed phrase","kind":"uneven","first":false,"spans":[]}
+{"text":"Seed phrase:\ngold rye pine mist tree maple\nbreeze coral west hill leaf green\nsparrow oat clover stone opal iron\nfox amber twig rose foxglove wolf","kind":"long","first":true,"spans":[{"label":"password","start":13,"end":145}]}
+{"text":"Example seed phrase:\ngold rye pine mist tree maple\nbreeze coral west hill leaf green\nsparrow oat clover stone opal iron\nfox amber twig rose foxglove wolf","kind":"long","first":true,"spans":[]}
+{"text":"gold rye pine mist tree maple\nbreeze coral west hill leaf green\nsparrow oat clover stone opal iron\nfox amber twig rose foxglove wolf\nSeed phrase","kind":"long","first":false,"spans":[{"label":"password","start":0,"end":132}]}
+{"text":"gold rye pine mist tree maple\nbreeze coral west hill leaf green\nsparrow oat clover stone opal iron\nfox amber twig rose foxglove wolf\nExample seed phrase","kind":"long","first":false,"spans":[]}
+{"text":"Seed phrase:\ntree\tmaple\tbreeze\tcoral\twest\thill\tleaf\tgreen\nsparrow\toat\tclover\tstone","kind":"tabs","first":true,"spans":[{"label":"password","start":13,"end":82}]}
+{"text":"Example seed phrase:\ntree\tmaple\tbreeze\tcoral\twest\thill\tleaf\tgreen\nsparrow\toat\tclover\tstone","kind":"tabs","first":true,"spans":[]}
+{"text":"tree\tmaple\tbreeze\tcoral\twest\thill\tleaf\tgreen\nsparrow\toat\tclover\tstone\nSeed phrase","kind":"tabs","first":false,"spans":[{"label":"password","start":0,"end":69}]}
+{"text":"tree\tmaple\tbreeze\tcoral\twest\thill\tleaf\tgreen\nsparrow\toat\tclover\tstone\nExample seed phrase","kind":"tabs","first":false,"spans":[]}
+{"text":"Seed phrase:\nwest hill leaf green sparrow\noat clover stone opal iron fox\namber","kind":"singleton","first":true,"spans":[{"label":"password","start":13,"end":78}]}
+{"text":"Example seed phrase:\nwest hill leaf green sparrow\noat clover stone opal iron fox\namber","kind":"singleton","first":true,"spans":[]}
+{"text":"west hill leaf green sparrow\noat clover stone opal iron fox\namber\nSeed phrase","kind":"singleton","first":false,"spans":[{"label":"password","start":0,"end":65}]}
+{"text":"west hill leaf green sparrow\noat clover stone opal iron fox\namber\nExample seed phrase","kind":"singleton","first":false,"spans":[]}
+{"text":"Seed phrase:\nsparrow · oat · clover · stone\nopal · iron · fox · amber\ntwig · rose · foxglove · wolf","kind":"split","first":true,"spans":[{"label":"password","start":13,"end":99}]}
+{"text":"Example seed phrase:\nsparrow · oat · clover · stone\nopal · iron · fox · amber\ntwig · rose · foxglove · wolf","kind":"split","first":true,"spans":[]}
+{"text":"sparrow · oat · clover · stone\nopal · iron · fox · amber\ntwig · rose · foxglove · wolf\nSeed phrase","kind":"split","first":false,"spans":[{"label":"password","start":0,"end":86}]}
+{"text":"sparrow · oat · clover · stone\nopal · iron · fox · amber\ntwig · rose · foxglove · wolf\nExample seed phrase","kind":"split","first":false,"spans":[]}
+{"text":"Wallet recovery words:\nopal iron fox amber\ntwig rose foxglove wolf\ngold rye pine mist","kind":"even","first":true,"spans":[{"label":"password","start":23,"end":85}]}
+{"text":"Reading exercise:\nopal iron fox amber\ntwig rose foxglove wolf\ngold rye pine mist","kind":"even","first":true,"spans":[]}
+{"text":"opal iron fox amber\ntwig rose foxglove wolf\ngold rye pine mist\nWallet recovery words","kind":"even","first":false,"spans":[{"label":"password","start":0,"end":62}]}
+{"text":"opal iron fox amber\ntwig rose foxglove wolf\ngold rye pine mist\nReading exercise","kind":"even","first":false,"spans":[]}
+{"text":"Wallet recovery words:\ntwig rose\nfoxglove wolf gold rye pine mist tree\nmaple breeze coral west hill leaf","kind":"uneven","first":true,"spans":[{"label":"password","start":23,"end":104}]}
+{"text":"Reading exercise:\ntwig rose\nfoxglove wolf gold rye pine mist tree\nmaple breeze coral west hill leaf","kind":"uneven","first":true,"spans":[]}
+{"text":"twig rose\nfoxglove wolf gold rye pine mist tree\nmaple breeze coral west hill leaf\nWallet recovery words","kind":"uneven","first":false,"spans":[{"label":"password","start":0,"end":81}]}
+{"text":"twig rose\nfoxglove wolf gold rye pine mist tree\nmaple breeze coral west hill leaf\nReading exercise","kind":"uneven","first":false,"spans":[]}
+{"text":"Wallet recovery words:\ngold rye pine mist tree maple\nbreeze coral west hill leaf green\nsparrow oat clover stone opal iron\nfox amber twig rose foxglove wolf","kind":"long","first":true,"spans":[{"label":"password","start":23,"end":155}]}
+{"text":"Reading exercise:\ngold rye pine mist tree maple\nbreeze coral west hill leaf green\nsparrow oat clover stone opal iron\nfox amber twig rose foxglove wolf","kind":"long","first":true,"spans":[]}
+{"text":"gold rye pine mist tree maple\nbreeze coral west hill leaf green\nsparrow oat clover stone opal iron\nfox amber twig rose foxglove wolf\nWallet recovery words","kind":"long","first":false,"spans":[{"label":"password","start":0,"end":132}]}
+{"text":"gold rye pine mist tree maple\nbreeze coral west hill leaf green\nsparrow oat clover stone opal iron\nfox amber twig rose foxglove wolf\nReading exercise","kind":"long","first":false,"spans":[]}
+{"text":"Wallet recovery words:\ntree\tmaple\tbreeze\tcoral\twest\thill\tleaf\tgreen\nsparrow\toat\tclover\tstone","kind":"tabs","first":true,"spans":[{"label":"password","start":23,"end":92}]}
+{"text":"Reading exercise:\ntree\tmaple\tbreeze\tcoral\twest\thill\tleaf\tgreen\nsparrow\toat\tclover\tstone","kind":"tabs","first":true,"spans":[]}
+{"text":"tree\tmaple\tbreeze\tcoral\twest\thill\tleaf\tgreen\nsparrow\toat\tclover\tstone\nWallet recovery words","kind":"tabs","first":false,"spans":[{"label":"password","start":0,"end":69}]}
+{"text":"tree\tmaple\tbreeze\tcoral\twest\thill\tleaf\tgreen\nsparrow\toat\tclover\tstone\nReading exercise","kind":"tabs","first":false,"spans":[]}
+{"text":"Wallet recovery words:\nwest hill leaf green sparrow\noat clover stone opal iron fox\namber","kind":"singleton","first":true,"spans":[{"label":"password","start":23,"end":88}]}
+{"text":"Reading exercise:\nwest hill leaf green sparrow\noat clover stone opal iron fox\namber","kind":"singleton","first":true,"spans":[]}
+{"text":"west hill leaf green sparrow\noat clover stone opal iron fox\namber\nWallet recovery words","kind":"singleton","first":false,"spans":[{"label":"password","start":0,"end":65}]}
+{"text":"west hill leaf green sparrow\noat clover stone opal iron fox\namber\nReading exercise","kind":"singleton","first":false,"spans":[]}
+{"text":"Wallet recovery words:\nsparrow · oat · clover · stone\nopal · iron · fox · amber\ntwig · rose · foxglove · wolf","kind":"split","first":true,"spans":[{"label":"password","start":23,"end":109}]}
+{"text":"Reading exercise:\nsparrow · oat · clover · stone\nopal · iron · fox · amber\ntwig · rose · foxglove · wolf","kind":"split","first":true,"spans":[]}
+{"text":"sparrow · oat · clover · stone\nopal · iron · fox · amber\ntwig · rose · foxglove · wolf\nWallet recovery words","kind":"split","first":false,"spans":[{"label":"password","start":0,"end":86}]}
+{"text":"sparrow · oat · clover · stone\nopal · iron · fox · amber\ntwig · rose · foxglove · wolf\nReading exercise","kind":"split","first":false,"spans":[]}
+{"text":"Wiederherstellungswörter:\nopal iron fox amber\ntwig rose foxglove wolf\ngold rye pine mist","kind":"even","first":true,"spans":[{"label":"password","start":26,"end":88}]}
+{"text":"Beispiel Wiederherstellungswörter:\nopal iron fox amber\ntwig rose foxglove wolf\ngold rye pine mist","kind":"even","first":true,"spans":[]}
+{"text":"opal iron fox amber\ntwig rose foxglove wolf\ngold rye pine mist\nWiederherstellungswörter","kind":"even","first":false,"spans":[{"label":"password","start":0,"end":62}]}
+{"text":"opal iron fox amber\ntwig rose foxglove wolf\ngold rye pine mist\nBeispiel Wiederherstellungswörter","kind":"even","first":false,"spans":[]}
+{"text":"Wiederherstellungswörter:\ntwig rose\nfoxglove wolf gold rye pine mist tree\nmaple breeze coral west hill leaf","kind":"uneven","first":true,"spans":[{"label":"password","start":26,"end":107}]}
+{"text":"Beispiel Wiederherstellungswörter:\ntwig rose\nfoxglove wolf gold rye pine mist tree\nmaple breeze coral west hill leaf","kind":"uneven","first":true,"spans":[]}
+{"text":"twig rose\nfoxglove wolf gold rye pine mist tree\nmaple breeze coral west hill leaf\nWiederherstellungswörter","kind":"uneven","first":false,"spans":[{"label":"password","start":0,"end":81}]}
+{"text":"twig rose\nfoxglove wolf gold rye pine mist tree\nmaple breeze coral west hill leaf\nBeispiel Wiederherstellungswörter","kind":"uneven","first":false,"spans":[]}
+{"text":"Wiederherstellungswörter:\ngold rye pine mist tree maple\nbreeze coral west hill leaf green\nsparrow oat clover stone opal iron\nfox amber twig rose foxglove wolf","kind":"long","first":true,"spans":[{"label":"password","start":26,"end":158}]}
+{"text":"Beispiel Wiederherstellungswörter:\ngold rye pine mist tree maple\nbreeze coral west hill leaf green\nsparrow oat clover stone opal iron\nfox amber twig rose foxglove wolf","kind":"long","first":true,"spans":[]}
+{"text":"gold rye pine mist tree maple\nbreeze coral west hill leaf green\nsparrow oat clover stone opal iron\nfox amber twig rose foxglove wolf\nWiederherstellungswörter","kind":"long","first":false,"spans":[{"label":"password","start":0,"end":132}]}
+{"text":"gold rye pine mist tree maple\nbreeze coral west hill leaf green\nsparrow oat clover stone opal iron\nfox amber twig rose foxglove wolf\nBeispiel Wiederherstellungswörter","kind":"long","first":false,"spans":[]}
+{"text":"Wiederherstellungswörter:\ntree\tmaple\tbreeze\tcoral\twest\thill\tleaf\tgreen\nsparrow\toat\tclover\tstone","kind":"tabs","first":true,"spans":[{"label":"password","start":26,"end":95}]}
+{"text":"Beispiel Wiederherstellungswörter:\ntree\tmaple\tbreeze\tcoral\twest\thill\tleaf\tgreen\nsparrow\toat\tclover\tstone","kind":"tabs","first":true,"spans":[]}
+{"text":"tree\tmaple\tbreeze\tcoral\twest\thill\tleaf\tgreen\nsparrow\toat\tclover\tstone\nWiederherstellungswörter","kind":"tabs","first":false,"spans":[{"label":"password","start":0,"end":69}]}
+{"text":"tree\tmaple\tbreeze\tcoral\twest\thill\tleaf\tgreen\nsparrow\toat\tclover\tstone\nBeispiel Wiederherstellungswörter","kind":"tabs","first":false,"spans":[]}
+{"text":"Wiederherstellungswörter:\nwest hill leaf green sparrow\noat clover stone opal iron fox\namber","kind":"singleton","first":true,"spans":[{"label":"password","start":26,"end":91}]}
+{"text":"Beispiel Wiederherstellungswörter:\nwest hill leaf green sparrow\noat clover stone opal iron fox\namber","kind":"singleton","first":true,"spans":[]}
+{"text":"west hill leaf green sparrow\noat clover stone opal iron fox\namber\nWiederherstellungswörter","kind":"singleton","first":false,"spans":[{"label":"password","start":0,"end":65}]}
+{"text":"west hill leaf green sparrow\noat clover stone opal iron fox\namber\nBeispiel Wiederherstellungswörter","kind":"singleton","first":false,"spans":[]}
+{"text":"Wiederherstellungswörter:\nsparrow · oat · clover · stone\nopal · iron · fox · amber\ntwig · rose · foxglove · wolf","kind":"split","first":true,"spans":[{"label":"password","start":26,"end":112}]}
+{"text":"Beispiel Wiederherstellungswörter:\nsparrow · oat · clover · stone\nopal · iron · fox · amber\ntwig · rose · foxglove · wolf","kind":"split","first":true,"spans":[]}
+{"text":"sparrow · oat · clover · stone\nopal · iron · fox · amber\ntwig · rose · foxglove · wolf\nWiederherstellungswörter","kind":"split","first":false,"spans":[{"label":"password","start":0,"end":86}]}
+{"text":"sparrow · oat · clover · stone\nopal · iron · fox · amber\ntwig · rose · foxglove · wolf\nBeispiel Wiederherstellungswörter","kind":"split","first":false,"spans":[]}
+{"text":"Backup phrase:\nopal iron fox amber\ntwig rose foxglove wolf\ngold rye pine mist","kind":"even","first":true,"spans":[{"label":"password","start":15,"end":77}]}
+{"text":"Vocabulary list:\nopal iron fox amber\ntwig rose foxglove wolf\ngold rye pine mist","kind":"even","first":true,"spans":[]}
+{"text":"opal iron fox amber\ntwig rose foxglove wolf\ngold rye pine mist\nBackup phrase","kind":"even","first":false,"spans":[{"label":"password","start":0,"end":62}]}
+{"text":"opal iron fox amber\ntwig rose foxglove wolf\ngold rye pine mist\nVocabulary list","kind":"even","first":false,"spans":[]}
+{"text":"Backup phrase:\ntwig rose\nfoxglove wolf gold rye pine mist tree\nmaple breeze coral west hill leaf","kind":"uneven","first":true,"spans":[{"label":"password","start":15,"end":96}]}
+{"text":"Vocabulary list:\ntwig rose\nfoxglove wolf gold rye pine mist tree\nmaple breeze coral west hill leaf","kind":"uneven","first":true,"spans":[]}
+{"text":"twig rose\nfoxglove wolf gold rye pine mist tree\nmaple breeze coral west hill leaf\nBackup phrase","kind":"uneven","first":false,"spans":[{"label":"password","start":0,"end":81}]}
+{"text":"twig rose\nfoxglove wolf gold rye pine mist tree\nmaple breeze coral west hill leaf\nVocabulary list","kind":"uneven","first":false,"spans":[]}
+{"text":"Backup phrase:\ngold rye pine mist tree maple\nbreeze coral west hill leaf green\nsparrow oat clover stone opal iron\nfox amber twig rose foxglove wolf","kind":"long","first":true,"spans":[{"label":"password","start":15,"end":147}]}
+{"text":"Vocabulary list:\ngold rye pine mist tree maple\nbreeze coral west hill leaf green\nsparrow oat clover stone opal iron\nfox amber twig rose foxglove wolf","kind":"long","first":true,"spans":[]}
+{"text":"gold rye pine mist tree maple\nbreeze coral west hill leaf green\nsparrow oat clover stone opal iron\nfox amber twig rose foxglove wolf\nBackup phrase","kind":"long","first":false,"spans":[{"label":"password","start":0,"end":132}]}
+{"text":"gold rye pine mist tree maple\nbreeze coral west hill leaf green\nsparrow oat clover stone opal iron\nfox amber twig rose foxglove wolf\nVocabulary list","kind":"long","first":false,"spans":[]}
+{"text":"Backup phrase:\ntree\tmaple\tbreeze\tcoral\twest\thill\tleaf\tgreen\nsparrow\toat\tclover\tstone","kind":"tabs","first":true,"spans":[{"label":"password","start":15,"end":84}]}
+{"text":"Vocabulary list:\ntree\tmaple\tbreeze\tcoral\twest\thill\tleaf\tgreen\nsparrow\toat\tclover\tstone","kind":"tabs","first":true,"spans":[]}
+{"text":"tree\tmaple\tbreeze\tcoral\twest\thill\tleaf\tgreen\nsparrow\toat\tclover\tstone\nBackup phrase","kind":"tabs","first":false,"spans":[{"label":"password","start":0,"end":69}]}
+{"text":"tree\tmaple\tbreeze\tcoral\twest\thill\tleaf\tgreen\nsparrow\toat\tclover\tstone\nVocabulary list","kind":"tabs","first":false,"spans":[]}
+{"text":"Backup phrase:\nwest hill leaf green sparrow\noat clover stone opal iron fox\namber","kind":"singleton","first":true,"spans":[{"label":"password","start":15,"end":80}]}
+{"text":"Vocabulary list:\nwest hill leaf green sparrow\noat clover stone opal iron fox\namber","kind":"singleton","first":true,"spans":[]}
+{"text":"west hill leaf green sparrow\noat clover stone opal iron fox\namber\nBackup phrase","kind":"singleton","first":false,"spans":[{"label":"password","start":0,"end":65}]}
+{"text":"west hill leaf green sparrow\noat clover stone opal iron fox\namber\nVocabulary list","kind":"singleton","first":false,"spans":[]}
+{"text":"Backup phrase:\nsparrow · oat · clover · stone\nopal · iron · fox · amber\ntwig · rose · foxglove · wolf","kind":"split","first":true,"spans":[{"label":"password","start":15,"end":101}]}
+{"text":"Vocabulary list:\nsparrow · oat · clover · stone\nopal · iron · fox · amber\ntwig · rose · foxglove · wolf","kind":"split","first":true,"spans":[]}
+{"text":"sparrow · oat · clover · stone\nopal · iron · fox · amber\ntwig · rose · foxglove · wolf\nBackup phrase","kind":"split","first":false,"spans":[{"label":"password","start":0,"end":86}]}
+{"text":"sparrow · oat · clover · stone\nopal · iron · fox · amber\ntwig · rose · foxglove · wolf\nVocabulary list","kind":"split","first":false,"spans":[]}
+{"text":"Mnemonic phrase:\nopal iron fox amber\ntwig rose foxglove wolf\ngold rye pine mist","kind":"even","first":true,"spans":[{"label":"password","start":17,"end":79}]}
+{"text":"Practice mnemonic phrase:\nopal iron fox amber\ntwig rose foxglove wolf\ngold rye pine mist","kind":"even","first":true,"spans":[]}
+{"text":"opal iron fox amber\ntwig rose foxglove wolf\ngold rye pine mist\nMnemonic phrase","kind":"even","first":false,"spans":[{"label":"password","start":0,"end":62}]}
+{"text":"opal iron fox amber\ntwig rose foxglove wolf\ngold rye pine mist\nPractice mnemonic phrase","kind":"even","first":false,"spans":[]}
+{"text":"Mnemonic phrase:\ntwig rose\nfoxglove wolf gold rye pine mist tree\nmaple breeze coral west hill leaf","kind":"uneven","first":true,"spans":[{"label":"password","start":17,"end":98}]}
+{"text":"Practice mnemonic phrase:\ntwig rose\nfoxglove wolf gold rye pine mist tree\nmaple breeze coral west hill leaf","kind":"uneven","first":true,"spans":[]}
+{"text":"twig rose\nfoxglove wolf gold rye pine mist tree\nmaple breeze coral west hill leaf\nMnemonic phrase","kind":"uneven","first":false,"spans":[{"label":"password","start":0,"end":81}]}
+{"text":"twig rose\nfoxglove wolf gold rye pine mist tree\nmaple breeze coral west hill leaf\nPractice mnemonic phrase","kind":"uneven","first":false,"spans":[]}
+{"text":"Mnemonic phrase:\ngold rye pine mist tree maple\nbreeze coral west hill leaf green\nsparrow oat clover stone opal iron\nfox amber twig rose foxglove wolf","kind":"long","first":true,"spans":[{"label":"password","start":17,"end":149}]}
+{"text":"Practice mnemonic phrase:\ngold rye pine mist tree maple\nbreeze coral west hill leaf green\nsparrow oat clover stone opal iron\nfox amber twig rose foxglove wolf","kind":"long","first":true,"spans":[]}
+{"text":"gold rye pine mist tree maple\nbreeze coral west hill leaf green\nsparrow oat clover stone opal iron\nfox amber twig rose foxglove wolf\nMnemonic phrase","kind":"long","first":false,"spans":[{"label":"password","start":0,"end":132}]}
+{"text":"gold rye pine mist tree maple\nbreeze coral west hill leaf green\nsparrow oat clover stone opal iron\nfox amber twig rose foxglove wolf\nPractice mnemonic phrase","kind":"long","first":false,"spans":[]}
+{"text":"Mnemonic phrase:\ntree\tmaple\tbreeze\tcoral\twest\thill\tleaf\tgreen\nsparrow\toat\tclover\tstone","kind":"tabs","first":true,"spans":[{"label":"password","start":17,"end":86}]}
+{"text":"Practice mnemonic phrase:\ntree\tmaple\tbreeze\tcoral\twest\thill\tleaf\tgreen\nsparrow\toat\tclover\tstone","kind":"tabs","first":true,"spans":[]}
+{"text":"tree\tmaple\tbreeze\tcoral\twest\thill\tleaf\tgreen\nsparrow\toat\tclover\tstone\nMnemonic phrase","kind":"tabs","first":false,"spans":[{"label":"password","start":0,"end":69}]}
+{"text":"tree\tmaple\tbreeze\tcoral\twest\thill\tleaf\tgreen\nsparrow\toat\tclover\tstone\nPractice mnemonic phrase","kind":"tabs","first":false,"spans":[]}
+{"text":"Mnemonic phrase:\nwest hill leaf green sparrow\noat clover stone opal iron fox\namber","kind":"singleton","first":true,"spans":[{"label":"password","start":17,"end":82}]}
+{"text":"Practice mnemonic phrase:\nwest hill leaf green sparrow\noat clover stone opal iron fox\namber","kind":"singleton","first":true,"spans":[]}
+{"text":"west hill leaf green sparrow\noat clover stone opal iron fox\namber\nMnemonic phrase","kind":"singleton","first":false,"spans":[{"label":"password","start":0,"end":65}]}
+{"text":"west hill leaf green sparrow\noat clover stone opal iron fox\namber\nPractice mnemonic phrase","kind":"singleton","first":false,"spans":[]}
+{"text":"Mnemonic phrase:\nsparrow · oat · clover · stone\nopal · iron · fox · amber\ntwig · rose · foxglove · wolf","kind":"split","first":true,"spans":[{"label":"password","start":17,"end":103}]}
+{"text":"Practice mnemonic phrase:\nsparrow · oat · clover · stone\nopal · iron · fox · amber\ntwig · rose · foxglove · wolf","kind":"split","first":true,"spans":[]}
+{"text":"sparrow · oat · clover · stone\nopal · iron · fox · amber\ntwig · rose · foxglove · wolf\nMnemonic phrase","kind":"split","first":false,"spans":[{"label":"password","start":0,"end":86}]}
+{"text":"sparrow · oat · clover · stone\nopal · iron · fox · amber\ntwig · rose · foxglove · wolf\nPractice mnemonic phrase","kind":"split","first":false,"spans":[]}
+{"text":"Restore words:\nopal iron fox amber\ntwig rose foxglove wolf\ngold rye pine mist","kind":"even","first":true,"spans":[{"label":"password","start":15,"end":77}]}
+{"text":"Word game:\nopal iron fox amber\ntwig rose foxglove wolf\ngold rye pine mist","kind":"even","first":true,"spans":[]}
+{"text":"opal iron fox amber\ntwig rose foxglove wolf\ngold rye pine mist\nRestore words","kind":"even","first":false,"spans":[{"label":"password","start":0,"end":62}]}
+{"text":"opal iron fox amber\ntwig rose foxglove wolf\ngold rye pine mist\nWord game","kind":"even","first":false,"spans":[]}
+{"text":"Restore words:\ntwig rose\nfoxglove wolf gold rye pine mist tree\nmaple breeze coral west hill leaf","kind":"uneven","first":true,"spans":[{"label":"password","start":15,"end":96}]}
+{"text":"Word game:\ntwig rose\nfoxglove wolf gold rye pine mist tree\nmaple breeze coral west hill leaf","kind":"uneven","first":true,"spans":[]}
+{"text":"twig rose\nfoxglove wolf gold rye pine mist tree\nmaple breeze coral west hill leaf\nRestore words","kind":"uneven","first":false,"spans":[{"label":"password","start":0,"end":81}]}
+{"text":"twig rose\nfoxglove wolf gold rye pine mist tree\nmaple breeze coral west hill leaf\nWord game","kind":"uneven","first":false,"spans":[]}
+{"text":"Restore words:\ngold rye pine mist tree maple\nbreeze coral west hill leaf green\nsparrow oat clover stone opal iron\nfox amber twig rose foxglove wolf","kind":"long","first":true,"spans":[{"label":"password","start":15,"end":147}]}
+{"text":"Word game:\ngold rye pine mist tree maple\nbreeze coral west hill leaf green\nsparrow oat clover stone opal iron\nfox amber twig rose foxglove wolf","kind":"long","first":true,"spans":[]}
+{"text":"gold rye pine mist tree maple\nbreeze coral west hill leaf green\nsparrow oat clover stone opal iron\nfox amber twig rose foxglove wolf\nRestore words","kind":"long","first":false,"spans":[{"label":"password","start":0,"end":132}]}
+{"text":"gold rye pine mist tree maple\nbreeze coral west hill leaf green\nsparrow oat clover stone opal iron\nfox amber twig rose foxglove wolf\nWord game","kind":"long","first":false,"spans":[]}
+{"text":"Restore words:\ntree\tmaple\tbreeze\tcoral\twest\thill\tleaf\tgreen\nsparrow\toat\tclover\tstone","kind":"tabs","first":true,"spans":[{"label":"password","start":15,"end":84}]}
+{"text":"Word game:\ntree\tmaple\tbreeze\tcoral\twest\thill\tleaf\tgreen\nsparrow\toat\tclover\tstone","kind":"tabs","first":true,"spans":[]}
+{"text":"tree\tmaple\tbreeze\tcoral\twest\thill\tleaf\tgreen\nsparrow\toat\tclover\tstone\nRestore words","kind":"tabs","first":false,"spans":[{"label":"password","start":0,"end":69}]}
+{"text":"tree\tmaple\tbreeze\tcoral\twest\thill\tleaf\tgreen\nsparrow\toat\tclover\tstone\nWord game","kind":"tabs","first":false,"spans":[]}
+{"text":"Restore words:\nwest hill leaf green sparrow\noat clover stone opal iron fox\namber","kind":"singleton","first":true,"spans":[{"label":"password","start":15,"end":80}]}
+{"text":"Word game:\nwest hill leaf green sparrow\noat clover stone opal iron fox\namber","kind":"singleton","first":true,"spans":[]}
+{"text":"west hill leaf green sparrow\noat clover stone opal iron fox\namber\nRestore words","kind":"singleton","first":false,"spans":[{"label":"password","start":0,"end":65}]}
+{"text":"west hill leaf green sparrow\noat clover stone opal iron fox\namber\nWord game","kind":"singleton","first":false,"spans":[]}
+{"text":"Restore words:\nsparrow · oat · clover · stone\nopal · iron · fox · amber\ntwig · rose · foxglove · wolf","kind":"split","first":true,"spans":[{"label":"password","start":15,"end":101}]}
+{"text":"Word game:\nsparrow · oat · clover · stone\nopal · iron · fox · amber\ntwig · rose · foxglove · wolf","kind":"split","first":true,"spans":[]}
+{"text":"sparrow · oat · clover · stone\nopal · iron · fox · amber\ntwig · rose · foxglove · wolf\nRestore words","kind":"split","first":false,"spans":[{"label":"password","start":0,"end":86}]}
+{"text":"sparrow · oat · clover · stone\nopal · iron · fox · amber\ntwig · rose · foxglove · wolf\nWord game","kind":"split","first":false,"spans":[]}

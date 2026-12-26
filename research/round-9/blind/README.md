@@ -1,0 +1,12 @@
+# Round 9 synthetic holdout
+
+These assets were generated separately from detector development, without reading training data, detector source or predictions. The generator uses the historical test record schema and the browser paint module to check rendered bounds. Use only after freezing model choices and thresholds. Future experiments that use these examples for tuning should treat this set as regression data.
+
+Run `node validate.mjs` to verify the two file hashes, unique strings and payloads, private/public pairing, grapheme-aligned half-open UTF-16 offsets, paint layout and replay references. Run `node generate.mjs` to overwrite the fixtures and hash manifest deterministically from the embedded seed. Original SHA-256 of SHA256SUMS is `ef7047c988e7f922443df1549a3742700b69b8429270a5f35ca669c262d5905d`.
+
+## Design
+
+- 3,000 private screens with one annotated credential each, each accompanied by one clean screen using the same synthetic value in a public role. All 6,000 screen strings are unique. Each language contributes 1,500 pairs, with 50 pairs per language per layout family. Technical labels may remain in English.
+- Thirty authored paired families cover OTPs, passwords and recovery phrases, API keys, bearer tokens, cookie assignments, password reset link tokens and embedded connection passwords. Each varies its payload and may vary the title, distractors, or separators. Recovery words are invented sample lists. The protected region includes the entire cookie assignment, but only the secret within a URI or bearer header. All values are synthetic. Labels define a narrow credential-only policy, including public references that might be sensitive under other policies.
+- Test records are shuffled. The replay file indexes 20 different families using zero-based row indices. Each episode has two clean frames, a private state lasting 1, 2, 3, 6 or 30 frames, then one clean frame. A total of 168 private and 60 public frames exercise transitions in which the value remains the same and its role changes.
+- Repetition within families makes errors correlated. Report raw counts and family-level variation. These are not 3,000 independent natural-world draws. The replay reuses rows and provides no additional independent cases. A success here cannot establish production safety, unseen browser extraction behavior or support for arbitrary languages. No collision check against development material was performed to maintain separation.

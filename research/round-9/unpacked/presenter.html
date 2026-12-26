@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>blurrr • Private presenter</title>
+<link rel="stylesheet" href="style.css"><script type="module" src="presenter.mjs"></script></head>
+<body>
+<header><strong><i></i>blurrr</strong><span>Private presenter</span><em>Round 9 Hybrid 1M · synthetic only &nbsp; / &nbsp; Local only</em></header>
+<main>
+ <div class="top">
+   <div><small>ROUND 7 · SYNTHETIC REHEARSAL</small><h1>Field privacy lab</h1></div>
+   <div><button id="open">Open audience window ↗</button> <button id="pause" disabled>Black out</button></div>
+ </div>
+ <div class="layout">
+  <article>
+   <h2>Presenter view <span id="scene"></span></h2>
+   <p>Right-click a value to change what the audience sees. Select part of a value to change just that part.</p>
+   <section id="fields"></section>
+   <div id="lab">
+     <small>CHANGING MESSAGE</small>
+     <div id="choices"><button data-branch="0">Password</button><button data-branch="1">Project title</button><button data-branch="2">Unresolved</button></div>
+     <label for="update">Update <strong id="step"></strong></label>
+     <input type="range" min="1" max="4" value="3" id="update">
+     <div class="observation"><label id="field-label" for="entry">Note</label><input id="entry" readonly autocomplete="off"></div>
+     <p id="reason"></p>
+   </div>
+   <footer><button id="next">Switch project</button><button id="reset">Reset all masks</button></footer>
+  </article>
+  <aside>
+    <h2>Outgoing preview</h2>
+    <canvas id="preview" width="1280" height="720"></canvas>
+    <strong id="status" role="status">Loading local model…</strong>
+    <p id="hint">Only share the window titled “blurrr Audience”. Sharing this page or the whole screen exposes the original text.</p>
+    <button id="start" disabled>I see the test card · Start</button>
+  </aside>
+ </div>
+ <div class="keys"><span><b>Shift F10</b> Field menu</span><span><b>Esc</b> Black out</span><span>Demo data only · No live tab capture</span></div>
+</main>
+<div id="menu" hidden role="menu">
+ <button data-do="reveal">Show this occurrence</button>
+ <button data-do="mask">Redact again</button>
+ <button data-do="auto">Return to automatic</button>
+ <button data-do="show">Show selection</button>
+ <button data-do="hide">Redact selection</button>
+ <button data-do="whole">Hide whole field</button>
+</div>
+</body></html>

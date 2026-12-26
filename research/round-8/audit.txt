@@ -1,0 +1,28 @@
+main w48 -2.5 true covered 501 alarms 100 expanded 180 newly fully masked 0 extra public/private chars 1043 15
+main w48 -2.5 false covered 501 alarms 100 expanded 178 newly fully masked 0 extra public/private chars 1038 9
+main w48 0 true covered 501 alarms 99 expanded 132 newly fully masked 0 extra public/private chars 758 11
+main w128 -2.5 true covered 501 alarms 101 expanded 160 newly fully masked 0 extra public/private chars 1307 29
+main w128 -2.5 false covered 501 alarms 101 expanded 157 newly fully masked 0 extra public/private chars 1298 21
+main w128 0 true covered 501 alarms 100 expanded 130 newly fully masked 0 extra public/private chars 882 29
+main w192 -2.5 true covered 503 alarms 101 expanded 421 newly fully masked 404 extra public/private chars 16176 22
+[
+  'Microphone test\nSMS: “63723”\nPaste this OTP to sign in.',
+  [ { start: 16, end: 28 }, { start: 47, end: 55 } ],
+  [ { start: 0, end: 55 } ]
+]
+main w192 -2.5 false covered 503 alarms 101 expanded 418 newly fully masked 404 extra public/private chars 16163 22
+main w192 0 true covered 501 alarms 97 expanded 57 newly fully masked 0 extra public/private chars 400 0
+target w48 -2.5 true covered 376 alarms 60 expanded 126 newly fully masked 0 extra public/private chars 737 882
+target w48 -2.5 false covered 376 alarms 60 expanded 126 newly fully masked 0 extra public/private chars 736 882
+target w48 0 true covered 372 alarms 59 expanded 91 newly fully masked 0 extra public/private chars 463 821
+target w128 -2.5 true covered 365 alarms 59 expanded 97 newly fully masked 0 extra public/private chars 455 730
+target w128 -2.5 false covered 365 alarms 59 expanded 96 newly fully masked 0 extra public/private chars 448 730
+target w128 0 true covered 360 alarms 54 expanded 65 newly fully masked 0 extra public/private chars 229 654
+target w192 -2.5 true covered 388 alarms 69 expanded 436 newly fully masked 436 extra public/private chars 16716 1099
+[
+  'Erst 2K6-RK7, dann Stern, so schaltet man den Alarm mit der PIN aus',
+  [ { start: 5, end: 12 }, { start: 64, end: 67 } ],
+  [ { start: 0, end: 67 } ]
+]
+target w192 -2.5 false covered 388 alarms 69 expanded 436 newly fully masked 436 extra public/private chars 16716 1099
+target w192 0 true covered 354 alarms 62 expanded 101 newly fully masked 0 extra public/private chars 680 316

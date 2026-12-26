@@ -1,0 +1,182 @@
+{
+  "text": {
+    "summary": {
+      "frames": 240,
+      "private": 160,
+      "leaks": 99,
+      "cleanAlarms": 8,
+      "missing": 0,
+      "publicInkLoss": 0.12441538145647013
+    },
+    "bySource": {
+      "metadata": {
+        "frames": 60,
+        "private": 40,
+        "leaks": 36,
+        "cleanAlarms": 2,
+        "missing": 0,
+        "publicInkLoss": 0.031642907221313354
+      },
+      "geometry": {
+        "frames": 60,
+        "private": 40,
+        "leaks": 14,
+        "cleanAlarms": 2,
+        "missing": 0,
+        "publicInkLoss": 0.21607166733520522
+      },
+      "visible": {
+        "frames": 60,
+        "private": 40,
+        "leaks": 13,
+        "cleanAlarms": 2,
+        "missing": 0,
+        "publicInkLoss": 0.2096871239470517
+      },
+      "missing": {
+        "frames": 60,
+        "private": 40,
+        "leaks": 36,
+        "cleanAlarms": 2,
+        "missing": 0,
+        "publicInkLoss": 0.031642907221313354
+      }
+    },
+    "replay": {
+      "frames": 60,
+      "private": 40,
+      "leaks": 26,
+      "cleanAlarms": 2,
+      "missing": 0,
+      "publicInkLoss": 0.09900397506549818
+    },
+    "unpaced": {
+      "frames": 60,
+      "private": 40,
+      "leaks": 26,
+      "cleanAlarms": 2,
+      "missing": 0,
+      "publicInkLoss": 0.09900397506549818
+    }
+  },
+  "metadata": {
+    "summary": {
+      "frames": 240,
+      "private": 160,
+      "leaks": 63,
+      "cleanAlarms": 8,
+      "missing": 0,
+      "publicInkLoss": 0.12441538145647013
+    },
+    "bySource": {
+      "metadata": {
+        "frames": 60,
+        "private": 40,
+        "leaks": 0,
+        "cleanAlarms": 2,
+        "missing": 0,
+        "publicInkLoss": 0.031642907221313354
+      },
+      "geometry": {
+        "frames": 60,
+        "private": 40,
+        "leaks": 14,
+        "cleanAlarms": 2,
+        "missing": 0,
+        "publicInkLoss": 0.21607166733520522
+      },
+      "visible": {
+        "frames": 60,
+        "private": 40,
+        "leaks": 13,
+        "cleanAlarms": 2,
+        "missing": 0,
+        "publicInkLoss": 0.2096871239470517
+      },
+      "missing": {
+        "frames": 60,
+        "private": 40,
+        "leaks": 36,
+        "cleanAlarms": 2,
+        "missing": 0,
+        "publicInkLoss": 0.031642907221313354
+      }
+    },
+    "replay": {
+      "frames": 60,
+      "private": 40,
+      "leaks": 8,
+      "cleanAlarms": 2,
+      "missing": 0,
+      "publicInkLoss": 0.09900397506549818
+    },
+    "unpaced": {
+      "frames": 60,
+      "private": 40,
+      "leaks": 8,
+      "cleanAlarms": 2,
+      "missing": 0,
+      "publicInkLoss": 0.09900397506549818
+    }
+  },
+  "layout": {
+    "summary": {
+      "frames": 240,
+      "private": 160,
+      "leaks": 36,
+      "cleanAlarms": 8,
+      "missing": 0,
+      "publicInkLoss": 0.12441538145647013
+    },
+    "bySource": {
+      "metadata": {
+        "frames": 60,
+        "private": 40,
+        "leaks": 0,
+        "cleanAlarms": 2,
+        "missing": 0,
+        "publicInkLoss": 0.031642907221313354
+      },
+      "geometry": {
+        "frames": 60,
+        "private": 40,
+        "leaks": 0,
+        "cleanAlarms": 2,
+        "missing": 0,
+        "publicInkLoss": 0.21607166733520522
+      },
+      "visible": {
+        "frames": 60,
+        "private": 40,
+        "leaks": 0,
+        "cleanAlarms": 2,
+        "missing": 0,
+        "publicInkLoss": 0.2096871239470517
+      },
+      "missing": {
+        "frames": 60,
+        "private": 40,
+        "leaks": 36,
+        "cleanAlarms": 2,
+        "missing": 0,
+        "publicInkLoss": 0.031642907221313354
+      }
+    },
+    "replay": {
+      "frames": 60,
+      "private": 40,
+      "leaks": 0,
+      "cleanAlarms": 2,
+      "missing": 0,
+      "publicInkLoss": 0.09900397506549818
+    },
+    "unpaced": {
+      "frames": 60,
+      "private": 40,
+      "leaks": 0,
+      "cleanAlarms": 2,
+      "missing": 0,
+      "publicInkLoss": 0.09900397506549818
+    }
+  }
+}

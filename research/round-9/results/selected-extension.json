@@ -1,0 +1,517 @@
+{
+  "chrome": "158.0.8127.108",
+  "frozen": false,
+  "checks": [
+    {
+      "label": "initial masks",
+      "pre": {
+        "all": 10895,
+        "project": 540,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 275
+      },
+      "decoded": {
+        "all": 10822,
+        "project": 537,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 269
+      }
+    },
+    {
+      "label": "branch 0 MASK",
+      "pre": {
+        "all": 11865,
+        "project": 540,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 275
+      },
+      "decoded": {
+        "all": 12038,
+        "project": 553,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 281
+      }
+    },
+    {
+      "label": "branch 2 HOLD",
+      "pre": {
+        "all": 10895,
+        "project": 540,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 275
+      },
+      "decoded": {
+        "all": 11043,
+        "project": 553,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 281
+      }
+    },
+    {
+      "label": "branch 1 SHOW",
+      "pre": {
+        "all": 12728,
+        "project": 540,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 684,
+        "release": 275
+      },
+      "decoded": {
+        "all": 12906,
+        "project": 553,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 702,
+        "release": 281
+      }
+    },
+    {
+      "label": "scoped message reveal",
+      "pre": {
+        "all": 12549,
+        "project": 540,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 684,
+        "release": 275
+      },
+      "decoded": {
+        "all": 12739,
+        "project": 553,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 702,
+        "release": 281
+      }
+    },
+    {
+      "label": "message update revokes reveal",
+      "pre": {
+        "all": 10895,
+        "project": 540,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 275
+      },
+      "decoded": {
+        "all": 11043,
+        "project": 553,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 281
+      }
+    },
+    {
+      "label": "selected domain",
+      "pre": {
+        "all": 11750,
+        "project": 540,
+        "key": 0,
+        "user": 0,
+        "domain": 855,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 275
+      },
+      "decoded": {
+        "all": 11909,
+        "project": 553,
+        "key": 0,
+        "user": 0,
+        "domain": 866,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 281
+      }
+    },
+    {
+      "label": "redact again",
+      "pre": {
+        "all": 10895,
+        "project": 540,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 275
+      },
+      "decoded": {
+        "all": 11043,
+        "project": 553,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 281
+      }
+    },
+    {
+      "label": "first occurrence",
+      "pre": {
+        "all": 12115,
+        "project": 540,
+        "key": 0,
+        "user": 365,
+        "domain": 855,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 275
+      },
+      "decoded": {
+        "all": 12277,
+        "project": 553,
+        "key": 0,
+        "user": 372,
+        "domain": 862,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 281
+      }
+    },
+    {
+      "label": "recycled field cancels reveal",
+      "pre": {
+        "all": 11015,
+        "project": 572,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 275
+      },
+      "decoded": {
+        "all": 11155,
+        "project": 576,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 281
+      }
+    },
+    {
+      "label": "manual whole field",
+      "pre": {
+        "all": 9852,
+        "project": 0,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 275
+      },
+      "decoded": {
+        "all": 9968,
+        "project": 0,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 281
+      }
+    },
+    {
+      "label": "return to automatic",
+      "pre": {
+        "all": 10895,
+        "project": 540,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 275
+      },
+      "decoded": {
+        "all": 11043,
+        "project": 553,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 281
+      }
+    },
+    {
+      "label": "credential rejected",
+      "pre": {
+        "all": 10895,
+        "project": 540,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 275
+      },
+      "decoded": {
+        "all": 11043,
+        "project": 553,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 281
+      }
+    },
+    {
+      "label": "credential approved",
+      "pre": {
+        "all": 11760,
+        "project": 540,
+        "key": 865,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 275
+      },
+      "decoded": {
+        "all": 11926,
+        "project": 553,
+        "key": 883,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 281
+      }
+    },
+    {
+      "label": "emergency blackout",
+      "pre": {
+        "all": 0,
+        "project": 0,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 0
+      },
+      "decoded": {
+        "all": 0,
+        "project": 0,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 0
+      }
+    },
+    {
+      "label": "resume with masks",
+      "pre": {
+        "all": 10895,
+        "project": 540,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 275
+      },
+      "decoded": {
+        "all": 11043,
+        "project": 553,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 281
+      }
+    },
+    {
+      "label": "20 reveal cycles",
+      "pre": {
+        "all": 10895,
+        "project": 540,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 275
+      },
+      "decoded": {
+        "all": 11043,
+        "project": 553,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 281
+      }
+    },
+    {
+      "label": "missing heartbeat",
+      "pre": {
+        "all": 0,
+        "project": 0,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 0
+      },
+      "decoded": {
+        "all": 0,
+        "project": 0,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 0
+      }
+    },
+    {
+      "label": "navigation",
+      "pre": {
+        "all": 0,
+        "project": 0,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 0
+      },
+      "decoded": {
+        "all": 0,
+        "project": 0,
+        "key": 0,
+        "user": 0,
+        "domain": 0,
+        "copy": 0,
+        "password": 0,
+        "message": 0,
+        "release": 0
+      }
+    }
+  ],
+  "remask": [
+    7.5,
+    7.199999988079071,
+    7.300000011920929,
+    7.199999988079071,
+    7.5,
+    8.199999988079071,
+    9.5,
+    7.200000047683716,
+    9.100000023841858,
+    8.300000011920929,
+    7.199999988079071,
+    10.300000011920929,
+    10.5,
+    7.399999976158142,
+    7.699999988079071,
+    9.100000023841858,
+    11.899999976158142,
+    8.099999964237213,
+    7.900000035762787,
+    10.899999976158142
+  ],
+  "states": [
+    {
+      "branch": 0,
+      "state": "MASK"
+    },
+    {
+      "branch": 2,
+      "state": "HOLD"
+    },
+    {
+      "branch": 1,
+      "state": "SHOW"
+    }
+  ]
+}
