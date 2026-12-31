@@ -1,0 +1,46 @@
+{
+  "chrome": "159.0.8154.113",
+  "model": "medium",
+  "results": [
+    {
+      "name": "developer",
+      "fullWidth": true,
+      "covers": 2
+    },
+    {
+      "name": "console",
+      "fullWidth": true,
+      "covers": 1
+    },
+    {
+      "name": "payments",
+      "fullWidth": true,
+      "covers": 1
+    },
+    {
+      "name": "chat",
+      "fullWidth": true,
+      "covers": 1
+    },
+    {
+      "name": "docs",
+      "fullWidth": true,
+      "covers": 1
+    },
+    {
+      "name": "login",
+      "fullWidth": true,
+      "covers": 1
+    },
+    {
+      "name": "shadow",
+      "fullWidth": true,
+      "covers": 1
+    },
+    {
+      "name": "embedded",
+      "fullWidth": true,
+      "covers": 1
+    }
+  ]
+}

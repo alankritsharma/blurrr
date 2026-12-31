@@ -14,6 +14,14 @@
 
 Right-click a selection or element for manual hiding, a temporary reveal or automatic masking. A reveal is visible to viewers. Use **Emergency cover** or **Alt/Option + Shift + B** on an accessible page to toggle a page-wide cover. Check shortcut assignments in chrome://extensions/shortcuts. Deactivate only after ending the presentation.
 
+![Chrome source tab with the fictional email and password covered](tests/evidence/full/02-medium.png)
+
+## Chrome validation
+
+Full passed 14/14 and Lite 13/13 checks on Chrome 159 in isolated profiles. Both builds also passed eight additional Medium layout checks. [Full results](tests/evidence/full/report.json) · [Lite results](tests/evidence/lite/report.json) · [Method](tests/README.md)
+
+The extension uses field metadata and extra contact patterns alongside the selected model. A standalone international phone number missed by Medium in the SDK triggered the browser fallback. Category counts are informational. The extension covers embedded frames as a precaution. No OCR is performed. The browser probes sampled three and five frames after a credential change, with the first observations around 23 and 27 ms. Earlier frames and real calls remain unverified.
+
 ## Compare models
 
 | Model | Weight size | Complete credentials | Clean texts flagged | Public characters covered |

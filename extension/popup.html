@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>blurrr</title>
+  <link rel="stylesheet" href="popup.css">
+  <script type="module" src="popup.mjs"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand"><strong>blurrr<span>.</span></strong><span class="release">ALPHA</span></div>
+      <h1>Screen share redaction</h1>
+    </header>
+
+    <section class="summary" aria-label="Protection overview">
+      <div class="status-line">
+        <span class="status-dot" aria-hidden="true"></span>
+        <p id="status" role="status" data-state="off">Redaction is off</p>
+      </div>
+      <div class="count-line">
+        <span id="count">0</span>
+        <span class="count-label">covers<br>in view</span>
+      </div>
+      <ul id="categories" aria-label="Masked categories" hidden></ul>
+    </section>
+
+    <div class="model-control">
+      <label for="model">Detection model</label>
+      <select id="model">
+        <option value="small">Small · R8 Fixed</option>
+        <option value="medium" selected>Medium · R10 Language</option>
+        <option value="large">Large · MiniLM + specialists</option>
+      </select>
+    </div>
+
+    <button id="toggle" type="button" disabled>Activate on this tab</button>
+    <button id="emergency" type="button" disabled><span class="cover-icon" aria-hidden="true"></span><span id="emergency-label">Emergency cover</span></button>
+
+    <footer>
+      <p>Right-click on the page for manual controls.</p>
+      <p>Runs locally. Check what’s visible before sharing.</p>
+    </footer>
+  </main>
+</body>
+</html>

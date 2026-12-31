@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Juniper Mail · Inbox</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: #eaf0f6; color: #172945; font: 16px system-ui, sans-serif }
+    header { background: #17304c; color: white; padding: 18px 28px; font-size: 19px; font-weight: 700 }
+    main { display: grid; grid-template-columns: 195px 1fr; min-height: 100vh }
+    aside { padding: 22px; background: #dce5ef }
+    aside p { padding: 7px 0 }
+    article { padding: 27px 38px; background: white; min-width: 0 }
+    footer { border-top: 1px solid #d5dfe9; padding: 10px 0 170px }
+    h1 { margin: 0 0 13px; font-size: 27px }
+    p { margin: 12px 0 }
+    form { border: 1px solid #b2c2d5; border-radius: 6px; padding: 16px; max-width: 570px }
+    .field-spacer { margin-top: 12px }
+    label { display: block; font-size: 14px; font-weight: 700; margin: 0 0 7px }
+    input { font: 17px system-ui, sans-serif; border: 1px solid #758ba6; border-radius: 4px; background: #fff; color: #122541; padding: 7px 10px; width: min(100%, 300px) }
+    button { padding: 7px 13px; border: 1px solid #7d96b2; border-radius: 4px; background: #ecf4ff; color: #172945; font: inherit; cursor: pointer }
+    .chip { font-size: 14px; background: #e8f1ff; padding: 4px 9px; border-radius: 20px }
+    .sample { color: #273951; font-size: 24px; font-weight: 600 }
+    .spacer { height: 83vh }
+    @media (max-width: 800px) {
+      main { grid-template-columns: 112px 1fr }
+      article { padding-inline: 21px }
+      aside { padding-inline: 14px }
+    }
+  </style>
+</head>
+<body>
+  <header>Juniper Mail</header>
+  <main>
+    <aside aria-label="Folders"><strong>Inbox</strong><p>Starred</p><p>Sent</p><p>Drafts</p></aside>
+    <article>
+      <h1>Account access rehearsal</h1>
+      <p><span class="chip">Help desk</span> <span id="public" class="sample">Juniper onboarding</span></p>
+      <p>Reply to <span id="email" class="sample">marisol@example.com</span></p>
+      <p id="credential-row">Password: <span id="credential" class="sample">Juniper-Fiction-621!</span></p>
+      <form>
+        <label for="field">Account password</label>
+        <input id="field" type="password" value="SampleAccount000">
+        <button id="rotate" type="button">Rotate credential</button>
+        <label class="field-spacer" for="otp-field">Verification code</label>
+        <input id="otp-field" type="text" inputmode="numeric" autocomplete="one-time-code" value="108591">
+      </form>
+      <div id="notifications"></div>
+      <div class="spacer"></div>
+      <footer>
+        <p>Case review notes</p>
+        <p>Verification code: <span id="scroll-secret" class="sample">571903</span></p>
+      </footer>
+    </article>
+  </main>
+  <script>
+    document.querySelector('#rotate').addEventListener('click', () => {
+      document.querySelector('#credential').firstChild.data = 'Juniper-Fiction-842!';
+      document.querySelector('#notifications').insertAdjacentHTML('beforeend',
+        '<p>Escalate to <span id="new-email" class="sample">casey@example.net</span></p>');
+    });
+  </script>
+</body>
+</html>
