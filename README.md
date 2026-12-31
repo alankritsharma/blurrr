@@ -10,7 +10,9 @@
 
 > **Use fictional data for rehearsals.** Redaction can miss sensitive content, and newly rendered text can appear before detection. Check the source tab before sharing and after navigation. Live conferencing output has yet to be verified.
 
-![blurrr covers fictional account details directly in the Chrome source tab](tests/evidence/full/02-medium.png)
+![A Gmail message in Chrome on a Mac. Black covers hide the names, email addresses, password, verification code, API key and phone number, and the blurrr panel says "Redaction is on, 9 covers in view".](docs/gmail.png)
+
+<sub>Large model on a recreated Gmail page with made-up mail. The covers and the panel are real blurrr output.</sub>
 
 ## Try it in Chrome
 
