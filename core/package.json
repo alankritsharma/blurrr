@@ -1,0 +1,28 @@
+{
+  "name": "@blurrr/core",
+  "version": "0.1.0-alpha",
+  "description": "Local text detection and redaction for blurrr",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.mts",
+      "default": "./index.mjs"
+    }
+  },
+  "types": "./index.d.mts",
+  "files": [
+    "index.mjs",
+    "index.d.mts",
+    "classify.mjs",
+    "models/",
+    "NOTICE.md",
+    "MODEL-CARDS.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "Apache-2.0"
+}

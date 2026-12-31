@@ -1,0 +1,8 @@
+# Reading the results
+Run `node benchmarks/run.mjs` from the release root for a local replay of all three SDK tiers. The fictional Round 10 confirmation corpus has 40 English/German scenario families, 500 password pairs, 325 OTP pairs and 175 key pairs. Each positive has one secret and a public twin with the same value. Offsets count UTF-16 positions. Complete recall requires every position covered. A clean alarm means any span on a public example. Public character loss includes surrounding public text on private examples. F1 uses character-level overlap.
+
+This corpus is a regression set. Its repeated templates and prior use for analysis limit inference. It is not representative of live pages. Do not use it to tune thresholds. See sdk-results.txt for replay totals. The score for the shipped SDK excludes extension-specific rules and UI rendering.
+
+comparison.csv holds 31 historical Chrome 159 configurations on Apple M2, excluding the first 20 timing samples. fixed, broad and Vinayak v3 correspond to Small, Medium and Large. The v3 row is a separate run. nano used Newmean Nano Q4 through @newmean-ai/pii 1.7.3 with default settings, built-in runtime and optional patterns disabled. Its broader multilingual policy can flag text labeled public here. No Newmean code or weights are bundled. Do not infer general superiority. No Horizon, OpenAI or Rampart benchmark was run in this release.
+
+historical.csv contains 31 Round 9 and 26 Round 10 configurations on different suites. Compare only within the same round. Pixel loss and text loss have different units. Training data is not shipped. The fictional confirmation file is supplied solely to reproduce these results.

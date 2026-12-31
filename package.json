@@ -1,0 +1,1 @@
+{"name":"blurrr-alpha","version":"0.1.0-alpha","private":true,"type":"module","scripts":{"build":"node scripts/build.mjs","test":"node --test core/test/*.mjs","benchmark":"node benchmarks/run.mjs","lab":"node scripts/check-lab.mjs"},"devDependencies":{"playwright-core":"1.66.1"}}

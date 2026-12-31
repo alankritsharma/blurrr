@@ -1,0 +1,2 @@
+# Contributing
+Use fictional data only. Install development tools with npm ci. Run npm test, npm run benchmark, npm run lab and npm run build. Verify the unpacked build in a clean Chrome profile. Include before/after counts of complete secrets, clean alarms and latency on the same fixtures, plus a minimal reproduction for any rendering change. Keep future evaluation families separate from training.

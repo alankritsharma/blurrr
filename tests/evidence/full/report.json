@@ -1,0 +1,1959 @@
+{
+  "checks": [
+    {
+      "label": "Inactive by default in real action popup",
+      "pass": true,
+      "evidence": {
+        "ui": {
+          "model": "medium",
+          "models": [
+            "small",
+            "medium",
+            "large"
+          ],
+          "toggle": "Activate on this tab",
+          "status": "Redaction is off"
+        },
+        "expectations": {
+          "#public": false,
+          "#email": false,
+          "#credential": false,
+          "#field": false,
+          "#otp-field": false
+        },
+        "bytes": 16336,
+        "width": 1100,
+        "height": 760,
+        "frames": [
+          {
+            "raw": [
+              {
+                "selector": "#public",
+                "lit": 3786,
+                "dark": 1126,
+                "pixels": 4992,
+                "max": 255
+              },
+              {
+                "selector": "#email",
+                "lit": 4420,
+                "dark": 1278,
+                "pixels": 5784,
+                "max": 255
+              },
+              {
+                "selector": "#credential",
+                "lit": 4145,
+                "dark": 1115,
+                "pixels": 5304,
+                "max": 255
+              },
+              {
+                "selector": "#field",
+                "lit": 9364,
+                "dark": 108,
+                "pixels": 9472,
+                "max": 255
+              },
+              {
+                "selector": "#otp-field",
+                "lit": 9287,
+                "dark": 172,
+                "pixels": 9472,
+                "max": 255
+              }
+            ],
+            "vp8": [
+              {
+                "selector": "#public",
+                "lit": 3742,
+                "dark": 1192,
+                "pixels": 4992,
+                "max": 255
+              },
+              {
+                "selector": "#email",
+                "lit": 4371,
+                "dark": 1357,
+                "pixels": 5784,
+                "max": 255
+              },
+              {
+                "selector": "#credential",
+                "lit": 4093,
+                "dark": 1162,
+                "pixels": 5304,
+                "max": 255
+              },
+              {
+                "selector": "#field",
+                "lit": 9353,
+                "dark": 109,
+                "pixels": 9472,
+                "max": 255
+              },
+              {
+                "selector": "#otp-field",
+                "lit": 9275,
+                "dark": 184,
+                "pixels": 9472,
+                "max": 255
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Activate Medium and cover visible credentials on the source tab",
+      "pass": true,
+      "evidence": {
+        "ui": {
+          "count": "4",
+          "status": "Redaction is on",
+          "toggle": "Deactivate"
+        },
+        "visibleTabs": 1,
+        "expectations": {
+          "#public": false,
+          "#email": true,
+          "#credential": true,
+          "#field": true,
+          "#otp-field": true
+        },
+        "bytes": 12147,
+        "width": 1100,
+        "height": 760,
+        "frames": [
+          {
+            "raw": [
+              {
+                "selector": "#public",
+                "lit": 3786,
+                "dark": 1126,
+                "pixels": 4992,
+                "max": 255
+              },
+              {
+                "selector": "#email",
+                "lit": 0,
+                "dark": 5784,
+                "pixels": 5784,
+                "max": 19
+              },
+              {
+                "selector": "#credential",
+                "lit": 0,
+                "dark": 5304,
+                "pixels": 5304,
+                "max": 19
+              },
+              {
+                "selector": "#field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 19
+              },
+              {
+                "selector": "#otp-field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 19
+              }
+            ],
+            "vp8": [
+              {
+                "selector": "#public",
+                "lit": 3742,
+                "dark": 1192,
+                "pixels": 4992,
+                "max": 255
+              },
+              {
+                "selector": "#email",
+                "lit": 0,
+                "dark": 5784,
+                "pixels": 5784,
+                "max": 5
+              },
+              {
+                "selector": "#credential",
+                "lit": 0,
+                "dark": 5304,
+                "pixels": 5304,
+                "max": 4
+              },
+              {
+                "selector": "#field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 4
+              },
+              {
+                "selector": "#otp-field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 3
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Switch to small through the action popup",
+      "pass": true,
+      "evidence": {
+        "elapsedMs": 254,
+        "expectations": {
+          "#public": false,
+          "#email": true,
+          "#credential": true,
+          "#field": true,
+          "#otp-field": true
+        },
+        "bytes": 12147,
+        "width": 1100,
+        "height": 760,
+        "frames": [
+          {
+            "raw": [
+              {
+                "selector": "#public",
+                "lit": 3786,
+                "dark": 1126,
+                "pixels": 4992,
+                "max": 255
+              },
+              {
+                "selector": "#email",
+                "lit": 0,
+                "dark": 5784,
+                "pixels": 5784,
+                "max": 19
+              },
+              {
+                "selector": "#credential",
+                "lit": 0,
+                "dark": 5304,
+                "pixels": 5304,
+                "max": 19
+              },
+              {
+                "selector": "#field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 19
+              },
+              {
+                "selector": "#otp-field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 19
+              }
+            ],
+            "vp8": [
+              {
+                "selector": "#public",
+                "lit": 3742,
+                "dark": 1192,
+                "pixels": 4992,
+                "max": 255
+              },
+              {
+                "selector": "#email",
+                "lit": 0,
+                "dark": 5784,
+                "pixels": 5784,
+                "max": 5
+              },
+              {
+                "selector": "#credential",
+                "lit": 0,
+                "dark": 5304,
+                "pixels": 5304,
+                "max": 4
+              },
+              {
+                "selector": "#field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 4
+              },
+              {
+                "selector": "#otp-field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 3
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Switch to large through the action popup",
+      "pass": true,
+      "evidence": {
+        "elapsedMs": 446,
+        "expectations": {
+          "#public": false,
+          "#email": true,
+          "#credential": true,
+          "#field": true,
+          "#otp-field": true
+        },
+        "bytes": 12147,
+        "width": 1100,
+        "height": 760,
+        "frames": [
+          {
+            "raw": [
+              {
+                "selector": "#public",
+                "lit": 3786,
+                "dark": 1126,
+                "pixels": 4992,
+                "max": 255
+              },
+              {
+                "selector": "#email",
+                "lit": 0,
+                "dark": 5784,
+                "pixels": 5784,
+                "max": 19
+              },
+              {
+                "selector": "#credential",
+                "lit": 0,
+                "dark": 5304,
+                "pixels": 5304,
+                "max": 19
+              },
+              {
+                "selector": "#field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 19
+              },
+              {
+                "selector": "#otp-field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 19
+              }
+            ],
+            "vp8": [
+              {
+                "selector": "#public",
+                "lit": 3742,
+                "dark": 1192,
+                "pixels": 4992,
+                "max": 255
+              },
+              {
+                "selector": "#email",
+                "lit": 0,
+                "dark": 5784,
+                "pixels": 5784,
+                "max": 5
+              },
+              {
+                "selector": "#credential",
+                "lit": 0,
+                "dark": 5304,
+                "pixels": 5304,
+                "max": 4
+              },
+              {
+                "selector": "#field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 4
+              },
+              {
+                "selector": "#otp-field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 3
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Switch to medium through the action popup",
+      "pass": true,
+      "evidence": {
+        "elapsedMs": 253,
+        "expectations": {
+          "#public": false,
+          "#email": true,
+          "#credential": true,
+          "#field": true,
+          "#otp-field": true
+        },
+        "bytes": 12147,
+        "width": 1100,
+        "height": 760,
+        "frames": [
+          {
+            "raw": [
+              {
+                "selector": "#public",
+                "lit": 3786,
+                "dark": 1126,
+                "pixels": 4992,
+                "max": 255
+              },
+              {
+                "selector": "#email",
+                "lit": 0,
+                "dark": 5784,
+                "pixels": 5784,
+                "max": 19
+              },
+              {
+                "selector": "#credential",
+                "lit": 0,
+                "dark": 5304,
+                "pixels": 5304,
+                "max": 19
+              },
+              {
+                "selector": "#field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 19
+              },
+              {
+                "selector": "#otp-field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 19
+              }
+            ],
+            "vp8": [
+              {
+                "selector": "#public",
+                "lit": 3742,
+                "dark": 1192,
+                "pixels": 4992,
+                "max": 255
+              },
+              {
+                "selector": "#email",
+                "lit": 0,
+                "dark": 5784,
+                "pixels": 5784,
+                "max": 5
+              },
+              {
+                "selector": "#credential",
+                "lit": 0,
+                "dark": 5304,
+                "pixels": 5304,
+                "max": 4
+              },
+              {
+                "selector": "#field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 4
+              },
+              {
+                "selector": "#otp-field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 3
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "List cover categories in the action popup",
+      "pass": true,
+      "evidence": {
+        "categories": "Passwords · 2\nOne-time codes · 1\nContact · 1"
+      }
+    },
+    {
+      "label": "Rerender updated credential and inserted email",
+      "pass": true,
+      "evidence": {
+        "expectations": {
+          "#public": false,
+          "#email": true,
+          "#credential": true,
+          "#field": true,
+          "#otp-field": true,
+          "#new-email": true
+        },
+        "bytes": 12674,
+        "width": 1100,
+        "height": 760,
+        "frames": [
+          {
+            "raw": [
+              {
+                "selector": "#public",
+                "lit": 3786,
+                "dark": 1126,
+                "pixels": 4992,
+                "max": 255
+              },
+              {
+                "selector": "#email",
+                "lit": 0,
+                "dark": 5784,
+                "pixels": 5784,
+                "max": 19
+              },
+              {
+                "selector": "#credential",
+                "lit": 0,
+                "dark": 5400,
+                "pixels": 5400,
+                "max": 19
+              },
+              {
+                "selector": "#field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 19
+              },
+              {
+                "selector": "#otp-field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 19
+              },
+              {
+                "selector": "#new-email",
+                "lit": 0,
+                "dark": 5136,
+                "pixels": 5136,
+                "max": 19
+              }
+            ],
+            "vp8": [
+              {
+                "selector": "#public",
+                "lit": 3742,
+                "dark": 1192,
+                "pixels": 4992,
+                "max": 255
+              },
+              {
+                "selector": "#email",
+                "lit": 0,
+                "dark": 5784,
+                "pixels": 5784,
+                "max": 5
+              },
+              {
+                "selector": "#credential",
+                "lit": 0,
+                "dark": 5400,
+                "pixels": 5400,
+                "max": 4
+              },
+              {
+                "selector": "#field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 4
+              },
+              {
+                "selector": "#otp-field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 3
+              },
+              {
+                "selector": "#new-email",
+                "lit": 0,
+                "dark": 5136,
+                "pixels": 5136,
+                "max": 2
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Password and verification fields remain covered while typing",
+      "pass": true,
+      "evidence": {
+        "expectations": {
+          "#field": true,
+          "#otp-field": true
+        },
+        "bytes": 12674,
+        "width": 1100,
+        "height": 760,
+        "frames": [
+          {
+            "raw": [
+              {
+                "selector": "#field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 19
+              },
+              {
+                "selector": "#otp-field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 19
+              }
+            ],
+            "vp8": [
+              {
+                "selector": "#field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 4
+              },
+              {
+                "selector": "#otp-field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 3
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Scroll to a lower-page verification code and return",
+      "pass": true,
+      "evidence": {
+        "lower": {
+          "expectations": {
+            "#scroll-secret": true
+          },
+          "bytes": 3417,
+          "width": 1100,
+          "height": 760,
+          "frames": [
+            {
+              "raw": [
+                {
+                  "selector": "#scroll-secret",
+                  "lit": 0,
+                  "dark": 1863,
+                  "pixels": 1863,
+                  "max": 19
+                }
+              ],
+              "vp8": [
+                {
+                  "selector": "#scroll-secret",
+                  "lit": 0,
+                  "dark": 1863,
+                  "pixels": 1863,
+                  "max": 4
+                }
+              ]
+            }
+          ]
+        },
+        "return": {
+          "expectations": {
+            "#public": false,
+            "#email": true,
+            "#credential": true,
+            "#field": true,
+            "#otp-field": true
+          },
+          "bytes": 12674,
+          "width": 1100,
+          "height": 760,
+          "frames": [
+            {
+              "raw": [
+                {
+                  "selector": "#public",
+                  "lit": 3786,
+                  "dark": 1126,
+                  "pixels": 4992,
+                  "max": 255
+                },
+                {
+                  "selector": "#email",
+                  "lit": 0,
+                  "dark": 5784,
+                  "pixels": 5784,
+                  "max": 19
+                },
+                {
+                  "selector": "#credential",
+                  "lit": 0,
+                  "dark": 5400,
+                  "pixels": 5400,
+                  "max": 19
+                },
+                {
+                  "selector": "#field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 19
+                },
+                {
+                  "selector": "#otp-field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 19
+                }
+              ],
+              "vp8": [
+                {
+                  "selector": "#public",
+                  "lit": 3742,
+                  "dark": 1192,
+                  "pixels": 4992,
+                  "max": 255
+                },
+                {
+                  "selector": "#email",
+                  "lit": 0,
+                  "dark": 5784,
+                  "pixels": 5784,
+                  "max": 5
+                },
+                {
+                  "selector": "#credential",
+                  "lit": 0,
+                  "dark": 5400,
+                  "pixels": 5400,
+                  "max": 4
+                },
+                {
+                  "selector": "#field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 4
+                },
+                {
+                  "selector": "#otp-field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 3
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "label": "Resize and recalculate covers across a responsive breakpoint",
+      "pass": true,
+      "evidence": {
+        "expectations": {
+          "#public": false,
+          "#email": true,
+          "#credential": true,
+          "#field": true,
+          "#otp-field": true
+        },
+        "bytes": 15880,
+        "width": 720,
+        "height": 640,
+        "frames": [
+          {
+            "raw": [
+              {
+                "selector": "#public",
+                "lit": 3786,
+                "dark": 1126,
+                "pixels": 4992,
+                "max": 255
+              },
+              {
+                "selector": "#email",
+                "lit": 0,
+                "dark": 5784,
+                "pixels": 5784,
+                "max": 19
+              },
+              {
+                "selector": "#credential",
+                "lit": 0,
+                "dark": 5400,
+                "pixels": 5400,
+                "max": 19
+              },
+              {
+                "selector": "#field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 19
+              },
+              {
+                "selector": "#otp-field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 19
+              }
+            ],
+            "vp8": [
+              {
+                "selector": "#public",
+                "lit": 3749,
+                "dark": 1197,
+                "pixels": 4992,
+                "max": 255
+              },
+              {
+                "selector": "#email",
+                "lit": 0,
+                "dark": 5784,
+                "pixels": 5784,
+                "max": 2
+              },
+              {
+                "selector": "#credential",
+                "lit": 0,
+                "dark": 5400,
+                "pixels": 5400,
+                "max": 2
+              },
+              {
+                "selector": "#field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 4
+              },
+              {
+                "selector": "#otp-field",
+                "lit": 0,
+                "dark": 9472,
+                "pixels": 9472,
+                "max": 4
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Manually hide, temporarily reveal, expire, and return to automatic",
+      "pass": true,
+      "evidence": {
+        "hidden": {
+          "expectations": {
+            "#public": true,
+            "#email": true,
+            "#credential": true,
+            "#field": true,
+            "#otp-field": true
+          },
+          "bytes": 11233,
+          "width": 1100,
+          "height": 760,
+          "frames": [
+            {
+              "raw": [
+                {
+                  "selector": "#public",
+                  "lit": 0,
+                  "dark": 4992,
+                  "pixels": 4992,
+                  "max": 19
+                },
+                {
+                  "selector": "#email",
+                  "lit": 0,
+                  "dark": 5784,
+                  "pixels": 5784,
+                  "max": 19
+                },
+                {
+                  "selector": "#credential",
+                  "lit": 0,
+                  "dark": 5400,
+                  "pixels": 5400,
+                  "max": 19
+                },
+                {
+                  "selector": "#field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 19
+                },
+                {
+                  "selector": "#otp-field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 19
+                }
+              ],
+              "vp8": [
+                {
+                  "selector": "#public",
+                  "lit": 0,
+                  "dark": 4992,
+                  "pixels": 4992,
+                  "max": 5
+                },
+                {
+                  "selector": "#email",
+                  "lit": 0,
+                  "dark": 5784,
+                  "pixels": 5784,
+                  "max": 5
+                },
+                {
+                  "selector": "#credential",
+                  "lit": 0,
+                  "dark": 5400,
+                  "pixels": 5400,
+                  "max": 4
+                },
+                {
+                  "selector": "#field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 4
+                },
+                {
+                  "selector": "#otp-field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 3
+                }
+              ]
+            }
+          ]
+        },
+        "canceled": {
+          "expectations": {
+            "#public": true,
+            "#email": true,
+            "#credential": true,
+            "#field": true,
+            "#otp-field": true
+          },
+          "bytes": 11233,
+          "width": 1100,
+          "height": 760,
+          "frames": [
+            {
+              "raw": [
+                {
+                  "selector": "#public",
+                  "lit": 0,
+                  "dark": 4992,
+                  "pixels": 4992,
+                  "max": 19
+                },
+                {
+                  "selector": "#email",
+                  "lit": 0,
+                  "dark": 5784,
+                  "pixels": 5784,
+                  "max": 19
+                },
+                {
+                  "selector": "#credential",
+                  "lit": 0,
+                  "dark": 5400,
+                  "pixels": 5400,
+                  "max": 19
+                },
+                {
+                  "selector": "#field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 19
+                },
+                {
+                  "selector": "#otp-field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 19
+                }
+              ],
+              "vp8": [
+                {
+                  "selector": "#public",
+                  "lit": 0,
+                  "dark": 4992,
+                  "pixels": 4992,
+                  "max": 5
+                },
+                {
+                  "selector": "#email",
+                  "lit": 0,
+                  "dark": 5784,
+                  "pixels": 5784,
+                  "max": 5
+                },
+                {
+                  "selector": "#credential",
+                  "lit": 0,
+                  "dark": 5400,
+                  "pixels": 5400,
+                  "max": 4
+                },
+                {
+                  "selector": "#field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 4
+                },
+                {
+                  "selector": "#otp-field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 3
+                }
+              ]
+            }
+          ]
+        },
+        "revealed": {
+          "expectations": {
+            "#public": false,
+            "#email": true,
+            "#credential": true,
+            "#field": true,
+            "#otp-field": true
+          },
+          "bytes": 12705,
+          "width": 1100,
+          "height": 760,
+          "frames": [
+            {
+              "raw": [
+                {
+                  "selector": "#public",
+                  "lit": 3786,
+                  "dark": 1126,
+                  "pixels": 4992,
+                  "max": 255
+                },
+                {
+                  "selector": "#email",
+                  "lit": 0,
+                  "dark": 5784,
+                  "pixels": 5784,
+                  "max": 19
+                },
+                {
+                  "selector": "#credential",
+                  "lit": 0,
+                  "dark": 5400,
+                  "pixels": 5400,
+                  "max": 19
+                },
+                {
+                  "selector": "#field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 19
+                },
+                {
+                  "selector": "#otp-field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 19
+                }
+              ],
+              "vp8": [
+                {
+                  "selector": "#public",
+                  "lit": 3776,
+                  "dark": 1133,
+                  "pixels": 4992,
+                  "max": 255
+                },
+                {
+                  "selector": "#email",
+                  "lit": 0,
+                  "dark": 5784,
+                  "pixels": 5784,
+                  "max": 5
+                },
+                {
+                  "selector": "#credential",
+                  "lit": 0,
+                  "dark": 5400,
+                  "pixels": 5400,
+                  "max": 4
+                },
+                {
+                  "selector": "#field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 4
+                },
+                {
+                  "selector": "#otp-field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 3
+                }
+              ]
+            }
+          ]
+        },
+        "expired": {
+          "expectations": {
+            "#public": true,
+            "#email": true,
+            "#credential": true,
+            "#field": true,
+            "#otp-field": true
+          },
+          "bytes": 11233,
+          "width": 1100,
+          "height": 760,
+          "frames": [
+            {
+              "raw": [
+                {
+                  "selector": "#public",
+                  "lit": 0,
+                  "dark": 4992,
+                  "pixels": 4992,
+                  "max": 19
+                },
+                {
+                  "selector": "#email",
+                  "lit": 0,
+                  "dark": 5784,
+                  "pixels": 5784,
+                  "max": 19
+                },
+                {
+                  "selector": "#credential",
+                  "lit": 0,
+                  "dark": 5400,
+                  "pixels": 5400,
+                  "max": 19
+                },
+                {
+                  "selector": "#field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 19
+                },
+                {
+                  "selector": "#otp-field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 19
+                }
+              ],
+              "vp8": [
+                {
+                  "selector": "#public",
+                  "lit": 0,
+                  "dark": 4992,
+                  "pixels": 4992,
+                  "max": 5
+                },
+                {
+                  "selector": "#email",
+                  "lit": 0,
+                  "dark": 5784,
+                  "pixels": 5784,
+                  "max": 5
+                },
+                {
+                  "selector": "#credential",
+                  "lit": 0,
+                  "dark": 5400,
+                  "pixels": 5400,
+                  "max": 4
+                },
+                {
+                  "selector": "#field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 4
+                },
+                {
+                  "selector": "#otp-field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 3
+                }
+              ]
+            }
+          ]
+        },
+        "automatic": {
+          "expectations": {
+            "#public": false,
+            "#email": true,
+            "#credential": true,
+            "#field": true,
+            "#otp-field": true
+          },
+          "bytes": 12705,
+          "width": 1100,
+          "height": 760,
+          "frames": [
+            {
+              "raw": [
+                {
+                  "selector": "#public",
+                  "lit": 3786,
+                  "dark": 1126,
+                  "pixels": 4992,
+                  "max": 255
+                },
+                {
+                  "selector": "#email",
+                  "lit": 0,
+                  "dark": 5784,
+                  "pixels": 5784,
+                  "max": 19
+                },
+                {
+                  "selector": "#credential",
+                  "lit": 0,
+                  "dark": 5400,
+                  "pixels": 5400,
+                  "max": 19
+                },
+                {
+                  "selector": "#field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 19
+                },
+                {
+                  "selector": "#otp-field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 19
+                }
+              ],
+              "vp8": [
+                {
+                  "selector": "#public",
+                  "lit": 3776,
+                  "dark": 1133,
+                  "pixels": 4992,
+                  "max": 255
+                },
+                {
+                  "selector": "#email",
+                  "lit": 0,
+                  "dark": 5784,
+                  "pixels": 5784,
+                  "max": 5
+                },
+                {
+                  "selector": "#credential",
+                  "lit": 0,
+                  "dark": 5400,
+                  "pixels": 5400,
+                  "max": 4
+                },
+                {
+                  "selector": "#field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 4
+                },
+                {
+                  "selector": "#otp-field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 3
+                }
+              ]
+            }
+          ]
+        },
+        "elapsedMs": 5032,
+        "prompts": [
+          {
+            "message": "Reveal this area for 5 seconds? Anyone viewing the shared tab may see it.",
+            "type": "confirm",
+            "accepted": false
+          },
+          {
+            "message": "Reveal this area for 5 seconds? Anyone viewing the shared tab may see it.",
+            "type": "confirm",
+            "accepted": true
+          }
+        ]
+      }
+    },
+    {
+      "label": "Emergency blackout covers public and sensitive content",
+      "pass": true,
+      "evidence": {
+        "black": {
+          "expectations": {
+            "#public": true,
+            "#email": true,
+            "#credential": true,
+            "#field": true,
+            "#otp-field": true,
+            "$viewport": true
+          },
+          "bytes": 1450,
+          "width": 1100,
+          "height": 760,
+          "frames": [
+            {
+              "raw": [
+                {
+                  "selector": "#public",
+                  "lit": 0,
+                  "dark": 4992,
+                  "pixels": 4992,
+                  "max": 13
+                },
+                {
+                  "selector": "#email",
+                  "lit": 0,
+                  "dark": 5784,
+                  "pixels": 5784,
+                  "max": 13
+                },
+                {
+                  "selector": "#credential",
+                  "lit": 0,
+                  "dark": 5400,
+                  "pixels": 5400,
+                  "max": 13
+                },
+                {
+                  "selector": "#field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 13
+                },
+                {
+                  "selector": "#otp-field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 13
+                },
+                {
+                  "selector": "$viewport",
+                  "lit": 0,
+                  "dark": 828576,
+                  "pixels": 828576,
+                  "max": 13
+                }
+              ],
+              "vp8": [
+                {
+                  "selector": "#public",
+                  "lit": 0,
+                  "dark": 4992,
+                  "pixels": 4992,
+                  "max": 0
+                },
+                {
+                  "selector": "#email",
+                  "lit": 0,
+                  "dark": 5784,
+                  "pixels": 5784,
+                  "max": 0
+                },
+                {
+                  "selector": "#credential",
+                  "lit": 0,
+                  "dark": 5400,
+                  "pixels": 5400,
+                  "max": 0
+                },
+                {
+                  "selector": "#field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 0
+                },
+                {
+                  "selector": "#otp-field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 0
+                },
+                {
+                  "selector": "$viewport",
+                  "lit": 0,
+                  "dark": 828576,
+                  "pixels": 828576,
+                  "max": 0
+                }
+              ]
+            }
+          ]
+        },
+        "resumed": {
+          "expectations": {
+            "#public": false,
+            "#email": true,
+            "#credential": true,
+            "#field": true,
+            "#otp-field": true
+          },
+          "bytes": 12705,
+          "width": 1100,
+          "height": 760,
+          "frames": [
+            {
+              "raw": [
+                {
+                  "selector": "#public",
+                  "lit": 3786,
+                  "dark": 1126,
+                  "pixels": 4992,
+                  "max": 255
+                },
+                {
+                  "selector": "#email",
+                  "lit": 0,
+                  "dark": 5784,
+                  "pixels": 5784,
+                  "max": 19
+                },
+                {
+                  "selector": "#credential",
+                  "lit": 0,
+                  "dark": 5400,
+                  "pixels": 5400,
+                  "max": 19
+                },
+                {
+                  "selector": "#field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 19
+                },
+                {
+                  "selector": "#otp-field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 19
+                }
+              ],
+              "vp8": [
+                {
+                  "selector": "#public",
+                  "lit": 3776,
+                  "dark": 1133,
+                  "pixels": 4992,
+                  "max": 255
+                },
+                {
+                  "selector": "#email",
+                  "lit": 0,
+                  "dark": 5784,
+                  "pixels": 5784,
+                  "max": 5
+                },
+                {
+                  "selector": "#credential",
+                  "lit": 0,
+                  "dark": 5400,
+                  "pixels": 5400,
+                  "max": 4
+                },
+                {
+                  "selector": "#field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 4
+                },
+                {
+                  "selector": "#otp-field",
+                  "lit": 0,
+                  "dark": 9472,
+                  "pixels": 9472,
+                  "max": 3
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "label": "Disable removes covers and restores visible content",
+      "pass": true,
+      "evidence": {
+        "expectations": {
+          "#public": false,
+          "#email": false,
+          "#credential": false,
+          "#field": false,
+          "#otp-field": false
+        },
+        "bytes": 18767,
+        "width": 1100,
+        "height": 760,
+        "frames": [
+          {
+            "raw": [
+              {
+                "selector": "#public",
+                "lit": 3786,
+                "dark": 1126,
+                "pixels": 4992,
+                "max": 255
+              },
+              {
+                "selector": "#email",
+                "lit": 4420,
+                "dark": 1278,
+                "pixels": 5784,
+                "max": 255
+              },
+              {
+                "selector": "#credential",
+                "lit": 4188,
+                "dark": 1153,
+                "pixels": 5400,
+                "max": 255
+              },
+              {
+                "selector": "#field",
+                "lit": 9351,
+                "dark": 121,
+                "pixels": 9472,
+                "max": 255
+              },
+              {
+                "selector": "#otp-field",
+                "lit": 9303,
+                "dark": 158,
+                "pixels": 9472,
+                "max": 255
+              }
+            ],
+            "vp8": [
+              {
+                "selector": "#public",
+                "lit": 3776,
+                "dark": 1133,
+                "pixels": 4992,
+                "max": 255
+              },
+              {
+                "selector": "#email",
+                "lit": 4371,
+                "dark": 1357,
+                "pixels": 5784,
+                "max": 255
+              },
+              {
+                "selector": "#credential",
+                "lit": 4136,
+                "dark": 1208,
+                "pixels": 5400,
+                "max": 255
+              },
+              {
+                "selector": "#field",
+                "lit": 9338,
+                "dark": 122,
+                "pixels": 9472,
+                "max": 255
+              },
+              {
+                "selector": "#otp-field",
+                "lit": 9286,
+                "dark": 178,
+                "pixels": 9472,
+                "max": 255
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Navigation clears activation and directory can start separately",
+      "pass": true,
+      "evidence": {
+        "baseline": {
+          "expectations": {
+            "#admin-public": false,
+            "#admin-email": false,
+            "#admin-phone": false
+          },
+          "bytes": 12075,
+          "width": 1100,
+          "height": 760,
+          "frames": [
+            {
+              "raw": [
+                {
+                  "selector": "#admin-public",
+                  "lit": 3341,
+                  "dark": 663,
+                  "pixels": 4095,
+                  "max": 255
+                },
+                {
+                  "selector": "#admin-email",
+                  "lit": 3035,
+                  "dark": 703,
+                  "pixels": 3822,
+                  "max": 255
+                },
+                {
+                  "selector": "#admin-phone",
+                  "lit": 2925,
+                  "dark": 573,
+                  "pixels": 3549,
+                  "max": 255
+                }
+              ],
+              "vp8": [
+                {
+                  "selector": "#admin-public",
+                  "lit": 3339,
+                  "dark": 706,
+                  "pixels": 4095,
+                  "max": 255
+                },
+                {
+                  "selector": "#admin-email",
+                  "lit": 3029,
+                  "dark": 742,
+                  "pixels": 3822,
+                  "max": 255
+                },
+                {
+                  "selector": "#admin-phone",
+                  "lit": 2899,
+                  "dark": 592,
+                  "pixels": 3549,
+                  "max": 255
+                }
+              ]
+            }
+          ]
+        },
+        "medium": {
+          "expectations": {
+            "#admin-public": false,
+            "#admin-email": true,
+            "#admin-phone": true
+          },
+          "bytes": 9282,
+          "width": 1100,
+          "height": 760,
+          "frames": [
+            {
+              "raw": [
+                {
+                  "selector": "#admin-public",
+                  "lit": 3341,
+                  "dark": 663,
+                  "pixels": 4095,
+                  "max": 255
+                },
+                {
+                  "selector": "#admin-email",
+                  "lit": 0,
+                  "dark": 3822,
+                  "pixels": 3822,
+                  "max": 19
+                },
+                {
+                  "selector": "#admin-phone",
+                  "lit": 0,
+                  "dark": 3549,
+                  "pixels": 3549,
+                  "max": 19
+                }
+              ],
+              "vp8": [
+                {
+                  "selector": "#admin-public",
+                  "lit": 3339,
+                  "dark": 706,
+                  "pixels": 4095,
+                  "max": 255
+                },
+                {
+                  "selector": "#admin-email",
+                  "lit": 0,
+                  "dark": 3822,
+                  "pixels": 3822,
+                  "max": 6
+                },
+                {
+                  "selector": "#admin-phone",
+                  "lit": 0,
+                  "dark": 3549,
+                  "pixels": 3549,
+                  "max": 6
+                }
+              ]
+            }
+          ]
+        },
+        "large": {
+          "expectations": {
+            "#admin-public": false,
+            "#admin-email": true,
+            "#admin-phone": true
+          },
+          "bytes": 9282,
+          "width": 1100,
+          "height": 760,
+          "frames": [
+            {
+              "raw": [
+                {
+                  "selector": "#admin-public",
+                  "lit": 3341,
+                  "dark": 663,
+                  "pixels": 4095,
+                  "max": 255
+                },
+                {
+                  "selector": "#admin-email",
+                  "lit": 0,
+                  "dark": 3822,
+                  "pixels": 3822,
+                  "max": 19
+                },
+                {
+                  "selector": "#admin-phone",
+                  "lit": 0,
+                  "dark": 3549,
+                  "pixels": 3549,
+                  "max": 19
+                }
+              ],
+              "vp8": [
+                {
+                  "selector": "#admin-public",
+                  "lit": 3339,
+                  "dark": 706,
+                  "pixels": 4095,
+                  "max": 255
+                },
+                {
+                  "selector": "#admin-email",
+                  "lit": 0,
+                  "dark": 3822,
+                  "pixels": 3822,
+                  "max": 6
+                },
+                {
+                  "selector": "#admin-phone",
+                  "lit": 0,
+                  "dark": 3549,
+                  "pixels": 3549,
+                  "max": 6
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "transitions": [
+    {
+      "start": 1798746903885.5,
+      "mutationAt": 1798746903889.6,
+      "totalFrames": 3,
+      "postMutationFrames": 3,
+      "frames": [
+        {
+          "afterMutationMs": 22.64404296875,
+          "raw": [
+            {
+              "selector": "#credential",
+              "lit": 0,
+              "dark": 5400,
+              "pixels": 5400,
+              "max": 19
+            },
+            {
+              "selector": "#new-email",
+              "lit": 0,
+              "dark": 5136,
+              "pixels": 5136,
+              "max": 19
+            }
+          ],
+          "vp8": [
+            {
+              "selector": "#credential",
+              "lit": 0,
+              "dark": 5400,
+              "pixels": 5400,
+              "max": 4
+            },
+            {
+              "selector": "#new-email",
+              "lit": 0,
+              "dark": 5136,
+              "pixels": 5136,
+              "max": 2
+            }
+          ]
+        },
+        {
+          "afterMutationMs": 39.30908203125,
+          "raw": [
+            {
+              "selector": "#credential",
+              "lit": 0,
+              "dark": 5400,
+              "pixels": 5400,
+              "max": 19
+            },
+            {
+              "selector": "#new-email",
+              "lit": 0,
+              "dark": 5136,
+              "pixels": 5136,
+              "max": 19
+            }
+          ],
+          "vp8": [
+            {
+              "selector": "#credential",
+              "lit": 0,
+              "dark": 5400,
+              "pixels": 5400,
+              "max": 4
+            },
+            {
+              "selector": "#new-email",
+              "lit": 0,
+              "dark": 5136,
+              "pixels": 5136,
+              "max": 2
+            }
+          ]
+        },
+        {
+          "afterMutationMs": 372.631103515625,
+          "raw": [
+            {
+              "selector": "#credential",
+              "lit": 0,
+              "dark": 5400,
+              "pixels": 5400,
+              "max": 19
+            },
+            {
+              "selector": "#new-email",
+              "lit": 0,
+              "dark": 5136,
+              "pixels": 5136,
+              "max": 19
+            }
+          ],
+          "vp8": [
+            {
+              "selector": "#credential",
+              "lit": 0,
+              "dark": 5400,
+              "pixels": 5400,
+              "max": 4
+            },
+            {
+              "selector": "#new-email",
+              "lit": 0,
+              "dark": 5136,
+              "pixels": 5136,
+              "max": 2
+            }
+          ]
+        }
+      ],
+      "brightCredentialFrames": 0,
+      "brightInsertedEmailFrames": 0
+    }
+  ],
+  "network": [
+    {
+      "url": "https://juniper-mail.test/",
+      "fixture": true
+    },
+    {
+      "url": "https://willow-desk.test/",
+      "fixture": true
+    }
+  ],
+  "chrome": "159.0.8154.113",
+  "release": "0.1.0-alpha",
+  "extension": "blurrr · Screen Share Redaction"
+}

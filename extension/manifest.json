@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "blurrr · Screen Share Redaction",
+  "short_name": "blurrr",
+  "description": "Locally cover sensitive text in the tab you're sharing. Experimental alpha.",
+  "version": "0.1.1",
+  "version_name": "0.1.1-alpha",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "contextMenus",
+    "offscreen"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "blurrr",
+    "default_popup": "popup.html"
+  },
+  "commands": {
+    "blurrr-emergency": {
+      "suggested_key": {
+        "default": "Alt+Shift+B"
+      },
+      "description": "Toggle the emergency page cover"
+    }
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'none'; connect-src 'self'"
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  }
+}
