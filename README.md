@@ -1,69 +1,97 @@
-# blurrr · v0.1.0-alpha
+<div align="center">
+  <img src="extension/icons/128.png" width="72" alt="blurrr icon">
+  <h1>blurrr</h1>
+  <p><strong>On-device redaction for Chrome and JavaScript.</strong></p>
+  <p>Cover sensitive text directly on the Chrome tab you share, or detect and redact it in your own application.</p>
+  <p><code>Chrome 116+</code> · <code>Node.js 20+</code> · <code>Apache-2.0</code> · <code>Experimental alpha</code></p>
+</div>
 
-**Cover sensitive text directly on a Chrome page.** The presenter and viewers see the same opaque masks. A local JavaScript SDK powers the extension and the comparison playground. No separate audience window, API key or cloud inference.
+[Chrome quick start](#try-it-in-chrome) · [JavaScript SDK](#javascript-sdk) · [Models](#choose-a-model) · [Benchmarks](#benchmark) · [Playground](#playground)
 
-> **Experimental. Use fictional data only.** All three detectors miss credentials. A change can be visible before a mask appears. This extension cannot control a meeting client's capture pipeline. Stop presenting before navigating, revealing text or changing settings.
+> **Use fictional data for rehearsals.** Redaction can miss sensitive content, and newly rendered text can appear before detection. Check the source tab before sharing and after navigation. Live conferencing output has yet to be verified.
+
+![blurrr covers fictional account details directly in the Chrome source tab](tests/evidence/full/02-medium.png)
 
 ## Try it in Chrome
 
-1. Disable any earlier blurrr demos. Download and extract **blurrr-chrome-0.1.1-alpha.zip** for all models, or **blurrr-chrome-lite-0.1.1-alpha.zip** for Small and Medium. Install just one. From a source checkout, run `npm run build` and use `dist/chrome` or `dist/chrome-lite`.
-2. In Google Chrome 116 or later, open `chrome://extensions`, enable **Developer mode**, click **Load unpacked** and select the extracted directory containing manifest.json. Pin the green blurrr icon from the Extensions menu.
-3. For a local practice page, run `python3 scripts/rehearsal.py` from the source directory with Python 3.9+. On macOS, double-click **Try blurrr.command** to start it and open Chrome. The server listens only on 127.0.0.1. Stop it with Control-C. The separate playground ZIP also includes a rehearsal page and START.txt.
-4. Open [the fictional inbox](http://127.0.0.1:8791/) in Chrome. Click blurrr **on the source page**, choose Medium, and click **Activate on this tab**. Wait for the scan. Verify the password, email and input are covered. Click **Rotate credential** and scroll down to try a changing page.
-5. For a rehearsal in a call, share **only the already checked source tab**, keeping the meeting in another tab. Ask a friend to verify the fictional content. Pages and tabs require their own activation. Always check after a reload. Browser UI, notifications and other apps remain outside coverage.
+| Build | Includes | Download file |
+| --- | --- | --- |
+| Lite | Small and Medium | `blurrr-chrome-lite-0.1.1-alpha.zip` |
+| Full | Small, Medium and Large | `blurrr-chrome-0.1.1-alpha.zip` |
 
-Right-click a selection or element for manual hiding, a temporary reveal or automatic masking. A reveal is visible to viewers. Use **Emergency cover** or **Alt/Option + Shift + B** on an accessible page to toggle a page-wide cover. Check shortcut assignments in chrome://extensions/shortcuts. Deactivate only after ending the presentation.
+1. Extract one build from [Releases](../../releases). To build from source, run `npm run build` and use `dist/chrome-lite` or `dist/chrome`.
+2. Open `chrome://extensions`, enable **Developer mode**, and choose **Load unpacked**. Select the directory containing `manifest.json`.
+3. Open a tab with fictional content. Click blurrr, select **Medium**, and choose **Activate on this tab**. Once scanning finishes, check the page for exposed values.
+4. For a rehearsal in a call, share that source tab. Both you and your viewers see the same covers. Activate and recheck each new page before presenting.
 
-![Chrome source tab with the fictional email and password covered](tests/evidence/full/02-medium.png)
+Right-click to hide an element, reveal it for five seconds, or restore automatic masking. A reveal is visible to viewers. Use **Emergency cover** in the popup for a page-wide cover. Stop presenting before changing settings, revealing text, or navigating.
 
-## Chrome validation
+## JavaScript SDK
 
-Full passed 14/14 and Lite 13/13 checks on Chrome 159 in isolated profiles. Both builds also passed eight additional Medium layout checks. [Full results](tests/evidence/full/report.json) · [Lite results](tests/evidence/lite/report.json) · [Method](tests/README.md)
+Download the SDK archive from [Releases](../../releases) and install it in a Node.js 20+ project.
 
-The extension uses field metadata and extra contact patterns alongside the selected model. A standalone international phone number missed by Medium in the SDK triggered the browser fallback. Category counts are informational. The extension covers embedded frames as a precaution. No OCR is performed. The browser probes sampled three and five frames after a credential change, with the first observations around 23 and 27 ms. Earlier frames and real calls remain unverified.
-
-## Compare models
-
-| Model | Weight size | Complete credentials | Clean texts flagged | Public characters covered |
-|---|---:|---:|---:|---:|
-| Small · Round 8 Fixed | 300 KB | 589/1,000 | 86/1,000 | 8.21% |
-| Medium · Adaptive Language | 1.11 MB | 782/1,000 | 99/1,000 | 9.40% |
-| Large · Vinayak v3 | 23.19 MB | 781/1,000 | 53/1,000 | 0.95% |
-
-Medium is the fast default. Large preserved more surrounding text on the synthetic regression set. The one-credential difference does not establish a winner. Weight counts exclude runtime code and tokenizer assets. [Architecture and provenance](models/README.md) · [Benchmark methods](benchmarks/README.md) · [31 configurations](benchmarks/comparison.csv).
-
-[Compare examples locally](http://127.0.0.1:8791/playground/) while the rehearsal server is running. Keep the extension off on the playground to see unmodified SDK predictions.
-
-![Playground showing three local previews of a fictional sign-in](docs/playground.png)
-
-## Developer quick start
-
-Install the local archive with `npm install ./blurrr-core-0.1.0-alpha.tgz` in a Node 20+ project, then use an ES module.
+```sh
+npm install ./blurrr-core-0.1.0-alpha.tgz
+```
 
 ```js
 import { createDetector } from '@blurrr/core';
+
 const detector = await createDetector({ model: 'medium' });
-console.log(detector.redact('Password: Tulip-A7!'));
+const text = 'Password: Tulip-A7!';
+
+detector.detect(text); // [{ start: 10, end: 19, type: 'password' }]
+detector.redact(text); // 'Password: █████████'
 ```
 
-[SDK documentation](core/README.md) · [Model cards](core/MODEL-CARDS.md) · [Attribution](core/NOTICE.md)
+The SDK returns half-open UTF-16 ranges for use with JavaScript string offsets. The models load from bundled files and run locally in Node.js or a browser. The package includes TypeScript declarations. [SDK reference](core/README.md)
 
-## Rebuild and verify
+## Choose a model
 
-Use Node 20+, npm, zip, unzip, tar and Chrome on macOS. Run from this directory.
+| Model | Learned weights | Architecture | When to try it |
+| --- | ---: | --- | --- |
+| **Small** | 300 KB | Decision trees, byte-level network, and span rules | Lowest weight footprint |
+| **Medium** | 1.11 MB | Contextual network with credential specialists and language rules | Default for interactive use |
+| **Large** | 23.19 MB | Quantized MiniLM token classifier with credential specialists | Finer span boundaries on our confirmation suite |
+
+All three tiers were evaluated on English and German text. Sizes exclude tokenizers, runtime code, and memory used during inference. [Model cards](core/MODEL-CARDS.md) · [Upstream attribution](core/NOTICE.md)
+
+## Benchmark
+
+The same 2,000 fictional English and German texts were used for all four rows. The suite contains 1,000 credentials and 1,000 clean lookalikes. A credential counts as protected only when every character is covered. An alarm is any mask on a clean example.
+
+| Detector | Complete credentials ↑ | Clean alarms ↓ | Public text covered ↓ | Character F1 ↑ | Chrome p95 ↓ |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Small | 589/1,000 | 86/1,000 | 8.21% | 50.59% | 1.40 ms |
+| Medium | **782/1,000** | 99/1,000 | 9.40% | 60.33% | 1.85 ms |
+| Large | 781/1,000 | **53/1,000** | **0.95%** | **83.76%** | 23.90 ms |
+| Newmean Nano Q4 | 627/1,000 | 890/1,000 | 11.26% | 56.69% | 15.67 ms |
+
+The benchmark uses a credential-focused policy and reused synthetic families. Newmean Nano ran with default settings under its broader PII policy. Latency is per text on an Apple M2, and the Large measurements came from a separate Chrome session. [Methodology](benchmarks/README.md) · [Full comparison](benchmarks/comparison.csv) · [Newmean Nano model card](https://huggingface.co/newmean-ai/pii-nano)
+
+The Chrome extension adds field metadata and contact rules. Full passed **15/15** and Lite **14/14** packaged browser checks. Both kept the tested text covered at four scroll positions with viewport overlays disabled, including after VP8 decoding. [Full Chrome results](tests/evidence/scroll-0.1.1/full.json) · [Lite Chrome results](tests/evidence/scroll-0.1.1/lite.json)
+
+## Playground
+
+Run `python3 scripts/rehearsal.py` from the repo root. Open [the fictional inbox](http://127.0.0.1:8791/) to try the extension or [the playground](http://127.0.0.1:8791/playground/) to compare all three SDK tiers side by side. The server binds to loopback.
+
+![Local playground with three redacted previews](docs/playground.png)
+
+## Build and verify
 
 ```sh
 npm ci
 npm test
 npm run benchmark
-npm run lab
 npm run build
 node scripts/verify-packages.mjs
-node tests/sites.mjs
-node tests/sites.mjs --lite
 BLURRR_EXTENSION_DIR=dist/chrome node tests/chrome.mjs
 ```
 
-The Chrome tests use disposable profiles and fictional inputs. The build writes archives and SHA-256 checksums under dist. No publishing is performed.
+Use Node.js 20+, Chrome, zip, unzip, and tar. Build outputs and checksums are written to `dist/`. [Browser test guide](tests/README.md)
 
-[Privacy](PRIVACY.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Apache 2.0](LICENSE)
+## Privacy and coverage
+
+The extension reads supported webpage content in the tab you activate and performs inference on-device. Its covers affect the visible page. The underlying text can still be accessed by the site and browser tools. Screenshots embedded in pages, canvas, video, browser chrome, and other apps are outside reliable coverage. [Privacy](PRIVACY.md) · [Security](SECURITY.md)
+
+[Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Apache 2.0 license](LICENSE)
