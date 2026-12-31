@@ -77,7 +77,9 @@ The Chrome extension adds field metadata and contact rules. Full passed **15/15*
 
 Run `python3 scripts/rehearsal.py` from the repo root. Open [the fictional inbox](http://127.0.0.1:8791/) to try the extension or [the playground](http://127.0.0.1:8791/playground/) to compare all three SDK tiers side by side. The server binds to loopback.
 
-![Local playground with three redacted previews](docs/playground.png)
+[![Launch video: twelve people on a call can read a password in a shared Gmail tab, then blurrr covers it.](docs/blurrr-launch.webp)](docs/blurrr-launch.mp4)
+
+<sub>Click to open the full video with sound. Recreated Gmail page with made-up mail.</sub>
 
 ## Build and verify
 
