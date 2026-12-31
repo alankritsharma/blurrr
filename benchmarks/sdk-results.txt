@@ -1,0 +1,21 @@
+{
+  model: 'small',
+  covered: 589,
+  alarms: 86,
+  publicLoss: 0.08213468149042942,
+  f1: 0.5059376986649714
+}
+{
+  model: 'medium',
+  covered: 782,
+  alarms: 99,
+  publicLoss: 0.0940354487767413,
+  f1: 0.6033413748788131
+}
+{
+  model: 'large',
+  covered: 781,
+  alarms: 53,
+  publicLoss: 0.009469908805523865,
+  f1: 0.83755218047784
+}

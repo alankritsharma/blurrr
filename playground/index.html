@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>blurrr · Local playground</title>
+<link rel="stylesheet" href="style.css">
+<header><strong>blurrr<span>.</span></strong><small>LOCAL PLAYGROUND　/　0.1 ALPHA</small></header>
+<main><h1>What would you share?</h1><p>Compare the same fictional text across three on-device models. This lab shows the SDK's raw predictions. Never paste real secrets.</p>
+<nav aria-label="Examples"><button>Sign-in</button><button>Developer</button><button>Deutsch</button><button>Public lookalike</button></nav>
+<label for="source">Original text</label><textarea id="source" spellcheck="false" maxlength="1500"></textarea>
+<div class="row"><h2>Redacted previews</h2><button id="run">Compare all ↗</button></div>
+<div id="cards" aria-live="polite"></div>
+<footer>Timing excludes model loading. Opaque bars indicate detected spans. Missed text stays visible. <a href="../benchmarks/comparison.csv">Download benchmark CSV</a></footer>
+</main><script type="module" src="lab.mjs"></script></html>
