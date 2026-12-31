@@ -10,6 +10,42 @@
     /[A-Z0-9.!#$%&'*+/=?^_`{|}~-]+@(?:[A-Z0-9](?:[A-Z0-9-]*[A-Z0-9])?\.)+[A-Z]{2,63}\b/giu,
     /(?<![\p{L}\p{N}+])\+[1-9](?:[ .()\u00a0-]{0,3}\d){7,14}(?![\p{L}\p{N}])/gu,
   ];
+  // Chrome paints custom highlights with the source text, including during
+  // compositor scrolling when JavaScript has not received a scroll event.
+  const MASK_COLOR = "#101113";
+  const highlightName = "blurrr-redacted";
+  const hiddenAttribute = "data-blurrr-element-cover";
+  const maskSheet = new CSSStyleSheet();
+  maskSheet.replaceSync(`
+    ::highlight(${highlightName}) {
+      color: ${MASK_COLOR} !important;
+      background-color: ${MASK_COLOR} !important;
+      text-shadow: none !important;
+      text-decoration: none !important;
+      -webkit-text-stroke-color: ${MASK_COLOR} !important;
+      forced-color-adjust: none;
+    }
+    [${hiddenAttribute}] { opacity: 0 !important; }
+  `);
+  const styledRoots = new Set();
+  let concealedElements = new Set();
+
+  function installMaskSheet(root) {
+    if (styledRoots.has(root)) return;
+    root.adoptedStyleSheets = [...root.adoptedStyleSheets, maskSheet];
+    styledRoots.add(root);
+  }
+
+  function clearSourceMasks() {
+    CSS.highlights.delete(highlightName);
+    for (const element of concealedElements) element.removeAttribute(hiddenAttribute);
+    concealedElements.clear();
+    for (const root of styledRoots) {
+      root.adoptedStyleSheets = root.adoptedStyleSheets.filter(sheet => sheet !== maskSheet);
+    }
+    styledRoots.clear();
+  }
+
   const MAX_RUN = 640;
   const BATCH_SIZE = 24;
   const SHOW_MS = 5_000;
@@ -181,6 +217,7 @@
     clearInterval(poll);
     cancelAnimationFrame(repaintId);
     repaintId = undefined;
+    clearSourceMasks();
     host?.remove();
     host = undefined;
     layer = undefined;
@@ -254,6 +291,12 @@
     fields = [];
     frames = [];
     observer.disconnect();
+    for (const root of styledRoots) {
+      if (root !== document && !root.host.isConnected) {
+        root.adoptedStyleSheets = root.adoptedStyleSheets.filter(sheet => sheet !== maskSheet);
+        styledRoots.delete(root);
+      }
+    }
     observe(document.documentElement);
     if (!document.body) return;
     let group;
@@ -575,6 +618,15 @@
     const categories = {};
     let pending = false;
     const boundsCache = new Map();
+    const sourceHighlight = new Highlight();
+    sourceHighlight.priority = 1000;
+    const elementsToConceal = new Set();
+    installMaskSheet(document);
+
+    function addRange(range) {
+      installMaskSheet(range.startContainer.getRootNode());
+      sourceHighlight.add(range);
+    }
 
     function appendMask(rects, element, kind, type) {
       const bounds = clippedBounds(parentElement(element), boundsCache);
@@ -602,6 +654,8 @@
 
     function addElement(element, kind, type) {
       if (!element.isConnected || known.some((scope) => scope.element && containsElement(scope.element, element))) return;
+      installMaskSheet(element.getRootNode());
+      elementsToConceal.add(element);
       const painted = appendMask(element.getClientRects(), element, kind, type);
       if (painted && type) categories[type] = (categories[type] || 0) + 1;
     }
@@ -635,6 +689,7 @@
             const range = element && rangeForPiece(piece, run.start + span.start, run.start + span.end);
             if (!range) continue;
             for (const cover of remainingRanges(range, element, known)) {
+              addRange(cover);
               painted = appendMask(cover.getClientRects(), element, matches ? "detected" : "pending", span.type) || painted;
             }
           }
@@ -648,12 +703,22 @@
       if (scope.range) {
         const element = scope.range.commonAncestorContainer instanceof Element
           ? scope.range.commonAncestorContainer : parentElement(scope.range.commonAncestorContainer);
-        const rects = element ? remainingRanges(scope.range, element, known).flatMap((range) => [...range.getClientRects()]) : [];
+        const parts = element ? remainingRanges(scope.range, element, known) : [];
+        const rects = parts.flatMap((range) => {
+          addRange(range);
+          return [...range.getClientRects()];
+        });
         if (element && appendMask(rects, element, "manual", "manual")) {
           categories.manual = (categories.manual || 0) + 1;
         }
       }
     }
+    CSS.highlights.set(highlightName, sourceHighlight);
+    for (const element of elementsToConceal) element.setAttribute(hiddenAttribute, "");
+    for (const element of concealedElements) {
+      if (!elementsToConceal.has(element)) element.removeAttribute(hiddenAttribute);
+    }
+    concealedElements = elementsToConceal;
     layer.replaceChildren(fragment);
     shareStatus(categories, pending);
     if (document.getAnimations().some(({ playState }) => playState === "running")) schedulePaint();

@@ -6,7 +6,7 @@
 
 ## Try it in Chrome
 
-1. Disable any earlier blurrr demos. Download and extract **blurrr-chrome-0.1.0-alpha.zip** for all models, or **blurrr-chrome-lite-0.1.0-alpha.zip** for Small and Medium. Install just one. From a source checkout, run `npm run build` and use `dist/chrome` or `dist/chrome-lite`.
+1. Disable any earlier blurrr demos. Download and extract **blurrr-chrome-0.1.1-alpha.zip** for all models, or **blurrr-chrome-lite-0.1.1-alpha.zip** for Small and Medium. Install just one. From a source checkout, run `npm run build` and use `dist/chrome` or `dist/chrome-lite`.
 2. In Google Chrome 116 or later, open `chrome://extensions`, enable **Developer mode**, click **Load unpacked** and select the extracted directory containing manifest.json. Pin the green blurrr icon from the Extensions menu.
 3. For a local practice page, run `python3 scripts/rehearsal.py` from the source directory with Python 3.9+. On macOS, double-click **Try blurrr.command** to start it and open Chrome. The server listens only on 127.0.0.1. Stop it with Control-C. The separate playground ZIP also includes a rehearsal page and START.txt.
 4. Open [the fictional inbox](http://127.0.0.1:8791/) in Chrome. Click blurrr **on the source page**, choose Medium, and click **Activate on this tab**. Wait for the scan. Verify the password, email and input are covered. Click **Rotate credential** and scroll down to try a changing page.

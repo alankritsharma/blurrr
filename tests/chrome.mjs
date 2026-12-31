@@ -390,6 +390,31 @@ try {
     return { lower, return: await capture('08-scroll-return', publicAndPrivate) };
   });
 
+  await step('Detected text stays masked during scrolling without viewport covers', async () => {
+    const evidence = [];
+    // Disable the viewport overlay to model a compositor frame drawn before it catches up.
+    await page.evaluate(() => {
+      const layer = document.querySelector('blurrr-overlay').shadowRoot.querySelector('#layer');
+      layer.style.setProperty('display', 'none', 'important');
+      if (getComputedStyle(layer).display !== 'none') throw Error('Viewport covers still visible');
+    });
+    try {
+      for (const [label, offset, selector] of [
+        ['top', 0, '#credential'], ['down', 130, '#credential'],
+        ['bottom', 10000, '#scroll-secret'], ['back', 80, '#credential'],
+      ]) {
+        await page.evaluate(value => scrollTo(0, value), offset);
+        evidence.push(await capture('scroll-source-' + label, { [selector]: true }));
+      }
+      return evidence;
+    } finally {
+      await page.evaluate(() => {
+        document.querySelector('blurrr-overlay').shadowRoot.querySelector('#layer').style.removeProperty('display');
+        scrollTo(0, 0);
+      });
+    }
+  });
+
   await step('Resize and recalculate covers across a responsive breakpoint', async () => {
     await page.setViewportSize({ width: 720, height: 640 });
     await state();

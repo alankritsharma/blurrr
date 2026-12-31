@@ -5,12 +5,13 @@ import {createHash} from 'node:crypto';
 import {tmpdir} from 'node:os';
 import {pathToFileURL} from 'node:url';
 const version=JSON.parse(readFileSync('core/package.json')).version;
+const chromeVersion=JSON.parse(readFileSync('extension/manifest.json')).version_name;
 const dest=resolve('dist'),stage=mkdtempSync(tmpdir()+'/blurrr-build-');
 mkdirSync(dest,{recursive:true});
 const artifacts=[];
 function copy(a,b){cpSync(a,b,{recursive:true,filter:f=>!['.DS_Store','node_modules','PLAN.md'].includes(basename(f))})}
 function zip(dir,name){
- const file='blurrr-'+name+'-'+version+'.zip';
+ const file='blurrr-'+name+'-'+(name.startsWith('chrome')?chromeVersion:version)+'.zip';
  execFileSync('zip',['-q','-r',resolve(stage,file),'.'],{cwd:dir,env:{...process.env,COPYFILE_DISABLE:'1'}});
  execFileSync('unzip',['-tq',resolve(stage,file)]);
  copy(resolve(stage,file),resolve(dest,file));artifacts.push(file);

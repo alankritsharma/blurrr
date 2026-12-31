@@ -3,8 +3,8 @@
   "name": "blurrr · Screen Share Redaction",
   "short_name": "blurrr",
   "description": "Locally cover sensitive text in the tab you're sharing. Experimental alpha.",
-  "version": "0.1.0",
-  "version_name": "0.1.0-alpha",
+  "version": "0.1.1",
+  "version_name": "0.1.1-alpha",
   "minimum_chrome_version": "116",
   "permissions": [
     "activeTab",
